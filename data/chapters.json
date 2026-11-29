@@ -14,7 +14,16 @@
           "title": "Con đường về khu Uchiha",
           "theme": "Tuổi thơ và gia tộc",
           "summary": "Karashi lớn lên giữa gia đình mình và nhà Sasuke. Một lần dắt em họ về muộn cho cậu thấy cùng một con phố, người Uchiha và dân làng có thể kể hai câu chuyện rất khác nhau.",
-          "episodes": []
+          "episodes": [
+            {
+              "id": "arc-01-tap-01",
+              "number": 1,
+              "title": "Con đường về nhà",
+              "updated": "2026-11-29",
+              "status": "published",
+              "file": "novels/main/arc-01-tap-01.md"
+            }
+          ]
         },
         {
           "id": "arc-02",
