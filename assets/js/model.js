@@ -85,10 +85,12 @@ export function indexCatalog(data) {
   return {data, parts, groups, byId, main, extras, examples};
 }
 
-async function fetchAsset(path, type) {
+async function fetchAsset(path, type, fresh = false) {
   let response;
   try {
-    response = await fetch(new URL(path, root));
+    const url = new URL(path, root);
+    if (fresh) url.searchParams.set('fresh', Date.now().toString(36));
+    response = await fetch(url, {cache: 'no-cache'});
   } catch {
     throw new Error('Không thể kết nối để tải ' + path + '.');
   }
@@ -100,8 +102,8 @@ async function fetchAsset(path, type) {
   }
 }
 
-export const loadCatalog = async () => indexCatalog(await fetchAsset('data/chapters.json', 'json'));
-export const loadEpisode = episode => fetchAsset(episodeFile(episode.file), 'text');
+export const loadCatalog = async (fresh = false) => indexCatalog(await fetchAsset('data/chapters.json', 'json', fresh));
+export const loadEpisode = (episode, fresh = false) => fetchAsset(episodeFile(episode.file), 'text', fresh);
 export async function loadNovel() {
   const data = await fetchAsset('data/novel.json', 'json');
   const fields = ['title', 'subtitle', 'author', 'format', 'status', 'description', 'coverAlt', 'footer'];

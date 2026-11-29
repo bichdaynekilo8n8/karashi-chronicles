@@ -1,5 +1,5 @@
 import {loadCatalog, loadEpisode, validId, episodeFile, episodeUrl, readingState, saveReading, settings,
-  saveState, isPublished, two, formatDate} from './model.js';
+  saveState, isPublished, two, formatDate} from './model.js?v=web-upload';
 import {esc, icon, main, showError} from './ui.js';
 import {markdownFragment, countWords} from './markdown.js';
 
@@ -14,11 +14,27 @@ function navLink(episode, direction) {
 
 try {
   const ids = new URLSearchParams(location.search).getAll('id');
-  const id = ids[0];
-  if (ids.length !== 1 || !validId(id)) throw new Error('Đường dẫn tập không hợp lệ. Hãy chọn một tập từ mục lục.');
-  const index = await loadCatalog();
-  const episode = index.byId.get(id);
-  if (!episode || episode.status === 'draft') throw new Error('Không tìm thấy tập đã xuất bản với ID này.');
+  const requested = ids[0];
+  if (ids.length !== 1 || !validId(requested)) throw new Error('Đường dẫn tập không hợp lệ. Hãy chọn một tập từ mục lục.');
+  let index = await loadCatalog();
+  if (!index.byId.has(requested) || index.byId.get(requested).status === 'draft') {
+    index = await loadCatalog(true);
+  }
+  let episode = index.byId.get(requested);
+  if (!episode) {
+    const ordinal = /^arc-(\d+)-tap-(\d+)$/.exec(requested);
+    if (ordinal) {
+      const matchingArcs = index.parts.flatMap(part => part.arcs).filter(arc => arc.number === Number(ordinal[1]));
+      if (matchingArcs.length === 1) {
+        episode = index.main.find(entry => entry.arc.id === matchingArcs[0].id && entry.number === Number(ordinal[2]));
+      }
+    }
+  }
+  if (!episode || episode.status === 'draft') {
+    throw new Error('Tập này chưa có trên website hoặc chưa xuất bản. Bạn có thể thử lại sau khi trang cập nhật.');
+  }
+  const id = episode.id;
+  if (id !== requested) history.replaceState(null, '', episodeUrl(id));
   const series = episode.kind === 'main' ? index.main.filter(isPublished) :
     episode.kind === 'extra' ? index.extras.filter(item => item.group.id === episode.group.id && isPublished(item)) :
     index.examples;
@@ -27,7 +43,7 @@ try {
   const next = series[slot + 1];
   const back = episode.arc ? 'catalog.html#entry-' + episode.id :
     episode.group ? 'extras.html#' + episode.group.id : 'catalog.html';
-  const markdown = await loadEpisode(episode);
+  const markdown = await loadEpisode(episode).catch(() => loadEpisode(episode, true));
   if (!markdown.trim()) throw new Error('Tệp Markdown của tập này đang trống.');
   const fragment = markdownFragment(markdown, episodeFile(episode.file));
   if (!fragment.childElementCount && !fragment.textContent.trim()) throw new Error('Tập này chưa có nội dung để hiển thị.');

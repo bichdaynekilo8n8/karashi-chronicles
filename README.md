@@ -40,27 +40,15 @@ Tham khảo [tài liệu GitHub Pages](https://docs.github.com/en/pages/getting-
 | `assets/css/`, `assets/js/`, `assets/fonts/`, `assets/vendor/` | Giao diện, chức năng, font và thư viện |
 | `templates/` | Mẫu Markdown và cấu trúc JSON |
 
-## Upload một nút
+## Upload trực tiếp trên web
 
-Dùng công cụ này trên Windows để đưa một tập và mục lục lên GitHub trong cùng một commit.
+1. Mở [Soạn tập](https://bichdaynekilo8n8.github.io/karashi-chronicles/author.html). Trong **Kết nối GitHub**, mở **Tạo mã GitHub**.
+2. Ở GitHub, chọn **Only select repositories**, đánh dấu **karashi-chronicles**, xác nhận quyền **Contents → Read and write**, rồi tạo mã.
+3. Dán mã vào ô **Mã truy cập GitHub** trong trang Soạn tập và bấm **Kết nối**. Mã được giữ trong tab hiện tại, có thể xóa bằng **Ngắt kết nối**. Không đưa mã vào tệp hay commit.
+4. Chọn ARC hoặc nhóm, nhập tiêu đề và dán nội dung hoặc mở tệp Markdown. Trang tự điền số tập, ID và ngày.
+5. Bấm **Upload lên GitHub**. Tập và mục lục được cập nhật trong cùng một commit. Trang báo khi cả hai tệp đã có trên GitHub Pages và hiện **Mở tập truyện**.
 
-1. Cài Git for Windows và Python 3.10 trở lên. Thiết lập tên và email Git như khi bạn push lần đầu.
-2. Trong bản clone hiện có của repository, chạy `git pull --ff-only origin main` một lần để lấy công cụ mới. Nếu chưa clone, chạy `git clone https://github.com/bichdaynekilo8n8/karashi-chronicles.git` rồi mở thư mục vừa tạo.
-3. Bấm đúp `Start-Upload.cmd`. Công cụ sẽ lấy mục lục mới nhất và mở trang Soạn tập trên máy tại `http://127.0.0.1:8765/author.html`. Giữ cửa sổ lệnh mở trong lúc dùng. Nếu Git mở cửa sổ đăng nhập, chọn tài khoản có quyền push lên repo.
-4. Chọn ARC hoặc nhóm ngoại truyện, nhập ID, số tập và tiêu đề, rồi dán nội dung hoặc mở một tệp Markdown.
-5. Bấm **Upload lên GitHub**. Khi hiện **Đã tải lên GitHub**, bạn có thể mở commit hoặc đợi GitHub Pages triển khai rồi mở tập trên website.
-
-Công cụ xử lý trong một bản clone tạm. Thư mục làm việc của bạn giữ nguyên, nên dùng `git pull --ff-only origin main` trước khi chỉnh tay hoặc push từ bản clone đó. Mỗi lần Upload đều đọc mục lục mới nhất và kiểm tra ID, số tập, đường dẫn để tránh ghi đè tập cũ. Nếu mất kết nối sau khi push, bạn có thể bấm lại với cùng nội dung và ID.
-
-Trang Soạn tập trên GitHub Pages có lối mở công cụ trên máy và bộ nút tải tệp thủ công. Nút push chỉ xuất hiện khi chạy công cụ local. Công cụ dùng quyền Git trên máy của bạn và website công khai vẫn được phục vụ tĩnh. Để giữ bản thảo riêng, chọn **Bản nháp** rồi tải Markdown về thay vì xuất bản.
-
-## Thêm tập qua trang Soạn tập
-
-1. Mở **Soạn tập** ở cuối website. Nếu đã chỉnh mục lục ngoài website hoặc đang thêm nhiều tập, nhập bản `chapters.json` mới nhất để xuất trên đúng phiên bản.
-2. Chọn truyện chính hay ngoại truyện và chọn ARC hoặc nhóm. Nhập ID toàn cục, số tập, tiêu đề, ngày cập nhật và Markdown. Dùng chữ thường, số và dấu gạch nối cho ID, ví dụ `arc-01-tap-01`.
-3. Xem trước Markdown. Tải cả tệp **Markdown** và **chapters.json** qua hai nút riêng. Đặt Markdown tại đường dẫn hiện ở biểu mẫu và thay `data/chapters.json` bằng bản mới.
-4. Trên GitHub, đưa hai tệp và ảnh liên quan lên nhánh triển khai. Có thể dùng một commit bằng Git để tệp và dữ liệu cùng có mặt. Nếu tải từng tệp trên web, đưa Markdown và ảnh lên trước khi thay JSON.
-5. Khi soạn tập tiếp theo trước lúc website cập nhật, nhập lại bản JSON vừa tải xuống ở bước 1.
+Trong **Chi tiết tập**, bạn có thể sửa số tập, ID và ngày, hoặc tải riêng tệp Markdown để lưu bản nháp. Mã truy cập cấp quyền ghi vào repo công khai. Các lần đăng thành công đều đưa nội dung lên nhánh `main`.
 
 ## Sửa mục lục bằng tay
 

@@ -276,13 +276,20 @@ body[data-reader-font="sans"] { --reader-font: var(--sans); }
 .image-viewer img { width: auto; max-height: 73vh; max-width: min(90vw, 1450px); object-fit: contain; margin-inline: auto; }
 .image-viewer p { text-align: center; font-size: .82rem; padding-top: 6px; }
 
-.upload-notice { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 23px; padding: 13px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); font-size: .82rem; }
-.upload-notice .text-link { margin-left: 4px; }
+.author-settings { border: 1px solid var(--line); border-radius: 6px; background: var(--surface); font-size: .82rem; }
+.author-settings summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; padding: 11px 13px; cursor: pointer; }
+.author-settings summary span { color: var(--muted); overflow-wrap: anywhere; }
+.upload-notice { margin-bottom: 20px; }
+.connection-form, .connection-message, .upload-notice > .button { margin: 0 13px 11px; }
+.connection-form label { display: block; margin: 8px 0 4px; }
+.connection-form input { flex: 1 1 230px; max-width: 440px; width: 100%; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
+.connection-message:empty { display: none; }
+.author-advanced { margin: 12px 0; }
+.author-advanced .form-grid { padding: 0 13px 11px; }
+.author-advanced .actions { margin: 0 13px 12px; }
+.author-form > .actions { margin-top: 14px; }
 .upload-links { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 0 0 11px; }
 .author-form .button:disabled { cursor: default; opacity: .6; }
-.author-import { margin-bottom: 23px; padding-bottom: 15px; border-bottom: 1px solid var(--line); font-size: .84rem; }
-.author-import > label { display: block; font-weight: 600; margin-bottom: 5px; }
-.author-import p { margin-top: 5px; font-size: .75rem; }
 .author-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
 .author-form h2 { margin-bottom: 15px; }
 .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
