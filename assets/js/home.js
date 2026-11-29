@@ -16,7 +16,7 @@ try {
   const banner = imageFile(novel.banner);
 
   main.innerHTML = `
-    <section class="hero" aria-labelledby="novel-title">
+    <section class="hero${novel.bannerLayout === 'portrait-left' ? ' hero--portrait-left' : ''}" aria-labelledby="novel-title">
       <div class="hero-picture" aria-hidden="true"></div>
       <div class="shell hero-inner">
         <div class="hero-copy">

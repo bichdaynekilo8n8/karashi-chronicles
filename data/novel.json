@@ -6,7 +6,9 @@
   "status": "Đang sáng tác",
   "description": "Từ những ngày thơ ấu ở khu Uchiha đến thời của thế hệ Boruto, câu chuyện theo chân Karashi và gia đình anh qua những lựa chọn để lại dấu ấn lên cả hai thế hệ shinobi.",
   "genres": ["Hành động", "Phiêu lưu", "Gia đình"],
-  "banner": "assets/illustrations/banner.webp",
+  "banner": "assets/illustrations/karashi-moon.webp",
+  "bannerLayout": "portrait-left",
+  "readerBackground": "assets/illustrations/karashi-moon.webp",
   "cover": "assets/illustrations/cover.webp",
   "coverAlt": "Bìa minh họa bóng dáng một shinobi dưới vầng trăng đỏ",
   "footer": "Dự án light novel cá nhân lấy bối cảnh thế giới Naruto và Boruto."

@@ -1,5 +1,5 @@
 import {loadCatalog, loadEpisode, validId, episodeFile, episodeUrl, readingState, saveReading, settings,
-  saveState, isPublished, two, formatDate, seriesPage, currentSeries, loadNovel} from './model.js?v=uv-library';
+  saveState, isPublished, two, formatDate, seriesPage, currentSeries, loadNovel, imageFile} from './model.js?v=uv-library';
 import {esc, icon, main, showError} from './ui.js?v=uv-library';
 import {markdownFragment, countWords} from './markdown.js';
 
@@ -61,6 +61,11 @@ try {
   let completed = Boolean(state.completed);
   document.title = episode.title + ' · ' + novel.title;
   history.scrollRestoration = 'manual';
+  const backdrop = imageFile(novel.readerBackground);
+  if (backdrop) {
+    document.body.style.setProperty('--reader-art', 'url("' + backdrop.href + '")');
+    document.body.classList.add('reader-with-art');
+  }
 
   main.innerHTML = `
     <progress class="reading-progress" id="reading-progress" max="100" value="0" aria-label="Tiến độ đọc"></progress>

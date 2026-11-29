@@ -393,6 +393,52 @@ body[data-reader-font="sans"] { --reader-font: var(--sans); }
   .reader-tools { gap: 4px; }
   .reader-tools .icon-button { width: 33px; height: 37px; }
 }
+/* Keep the portrait clear beside the introduction and fade the art behind reading text. */
+.hero--portrait-left .hero-picture {
+  left: clamp(0px, min(37%, calc(100% - 640px)), 48%);
+  background-position: 23% 30%;
+  background-size: cover;
+}
+.hero--portrait-left::after {
+  background:
+    linear-gradient(90deg, #151215 28%, #151215ee 36%, #1512156b 49%, #15121512 63%, #15121528 100%),
+    linear-gradient(0deg, #151215 0%, #15121500 39%);
+}
+@media screen {
+  :root[data-theme="dark"] .reader-with-art { isolation: isolate; }
+  :root[data-theme="dark"] .reader-with-art:not(.focus-reading)::before {
+    content: "";
+    position: fixed;
+    z-index: -1;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg, #11101280, #111012f5 25%, #111012fc 50%, #111012f5 75%, #11101288),
+      linear-gradient(180deg, #11101212, #111012dd),
+      var(--reader-art) center 35% / cover no-repeat;
+  }
+}
+@media (max-width: 680px) {
+  .hero--portrait-left .hero-inner { padding-top: clamp(170px, 47vw, 260px); }
+  .hero--portrait-left .hero-picture {
+    inset: 0 0 auto;
+    height: clamp(270px, 74vw, 455px);
+    background-position: 29% 38%;
+  }
+  .hero--portrait-left::after {
+    background: linear-gradient(180deg, #1512150a, #1512152e 110px, #151215 315px);
+  }
+}
+@media screen and (max-width: 860px) {
+  :root[data-theme="dark"] .reader-with-art:not(.focus-reading)::before {
+    position: absolute;
+    inset: 0 0 auto;
+    height: min(430px, 65vh);
+    background:
+      linear-gradient(180deg, #11101288, #111012e8 52%, #111012 100%),
+      var(--reader-art) 34% 42% / cover no-repeat;
+  }
+}
 @media print {
   @page { margin: 17mm; }
   body[data-page="reader"] { background: white !important; color: black !important; }
