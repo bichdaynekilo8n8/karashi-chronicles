@@ -439,6 +439,20 @@ body[data-reader-font="sans"] { --reader-font: var(--sans); }
       var(--reader-art) 34% 42% / cover no-repeat;
   }
 }
+.hero .cover--wide {
+  width: min(100%, 480px);
+  padding: 9px 9px 0;
+  background: #1d171b;
+  border-color: #ae78715c;
+}
+.cover--wide::before { content: none; }
+.cover--wide::after { content: none; }
+.cover--wide img { width: 100%; height: auto; border-radius: 2px; }
+.cover--wide .cover-title {
+  position: static;
+  padding: 13px 8px 15px;
+}
+.cover--wide .cover-title span { line-height: 1.2; }
 @media print {
   @page { margin: 17mm; }
   body[data-page="reader"] { background: white !important; color: black !important; }

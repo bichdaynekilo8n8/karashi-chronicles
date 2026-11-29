@@ -12,7 +12,8 @@ try {
   const arcCount = catalog.parts.reduce((sum, part) => sum + part.arcs.length, 0);
   const updates = latest([...mainEpisodes, ...extraEpisodes]).slice(0, 4);
   document.title = novel.title + ' · ' + novel.subtitle;
-  const cover = imageFile(novel.cover);
+  const heroCover = imageFile(novel.heroCover);
+  const cover = heroCover ?? imageFile(novel.cover);
   const banner = imageFile(novel.banner);
 
   main.innerHTML = `
@@ -34,8 +35,9 @@ try {
           </div>
           <a class="text-link library-jump" href="library.html">Xem thư viện truyện UV ${icon('right')}</a>
         </div>
-        <div class="cover${cover ? '' : ' cover-empty'}">
-          ${cover ? `<img src="${esc(cover.href)}" alt="${esc(novel.coverAlt)}" width="480" height="640" fetchpriority="high">` : icon('book')}
+        <div class="cover${heroCover ? ' cover--wide' : ''}${cover ? '' : ' cover-empty'}">
+          ${cover ? `<img src="${esc(cover.href)}" alt="${esc(heroCover ? novel.heroCoverAlt || novel.coverAlt : novel.coverAlt)}"
+            width="${heroCover ? 1280 : 480}" height="${heroCover ? 720 : 640}" fetchpriority="high">` : icon('book')}
           <div class="cover-title" aria-hidden="true"><span>${esc(novel.title)}</span><small>${esc(novel.author)}</small></div>
         </div>
         <dl class="hero-stats">

@@ -10,6 +10,8 @@
   "bannerLayout": "portrait-left",
   "readerBackground": "assets/illustrations/karashi-moon.webp",
   "cover": "assets/illustrations/cover.webp",
+  "heroCover": "assets/illustrations/karashi-team-7.webp",
+  "heroCoverAlt": "Naruto bên trái, Karashi ở giữa, Sasuke bên phải và Kakashi đứng sau dưới hoàng hôn Konoha.",
   "coverAlt": "Bìa minh họa bóng dáng một shinobi dưới vầng trăng đỏ",
   "footer": "Dự án light novel cá nhân lấy bối cảnh thế giới Naruto và Boruto."
 }
