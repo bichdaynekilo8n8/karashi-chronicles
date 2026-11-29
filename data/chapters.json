@@ -96,7 +96,16 @@
           "title": "Nhiệm vụ có người không trở về",
           "theme": "Mất mát trong nhiệm vụ",
           "summary": "Một nhiệm vụ hộ tống vượt khỏi dự tính. Sau khi mất người, đội của Karashi phải quay về báo tin cho gia đình đồng đội và giải thích vì sao họ đã quyết định tiếp tục nhiệm vụ.",
-          "episodes": []
+          "episodes": [
+            {
+              "id": "arc-03-tap-01",
+              "number": 1,
+              "title": "Mệnh lệnh hộ tống.",
+              "updated": "2026-11-30",
+              "status": "published",
+              "file": "novels/main/arc-03-tap-01.md"
+            }
+          ]
         },
         {
           "id": "arc-04",
