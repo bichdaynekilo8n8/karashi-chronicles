@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "examples": [],
+  "extras": [
+    {
+      "id": "ngoai-truyen",
+      "number": 1,
+      "title": "Ngoại truyện",
+      "episodes": []
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "number": 1,
+      "roman": "I",
+      "title": "Chương 1 — Thời thơ ấu",
+      "summary": "",
+      "arcs": [
+        {
+          "id": "arc-01",
+          "number": 1,
+          "title": "Mở đầu: Lời mở đầu",
+          "theme": "",
+          "summary": "",
+          "episodes": []
+        }
+      ]
+    }
+  ]
+}
