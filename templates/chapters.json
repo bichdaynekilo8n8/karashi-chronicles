@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "parts": [
+    {
+      "id": "part-1",
+      "number": 1,
+      "roman": "I",
+      "title": "Tên phần",
+      "summary": "Giới thiệu phần.",
+      "arcs": [
+        {
+          "id": "arc-01",
+          "number": 1,
+          "title": "Tên ARC",
+          "theme": "Chủ đề",
+          "summary": "Tóm tắt ARC.",
+          "episodes": [
+            {
+              "id": "arc-01-tap-01",
+              "number": 1,
+              "title": "Tên tập",
+              "updated": "2026-11-29",
+              "status": "published",
+              "file": "novels/main/arc-01-tap-01.md"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "id": "family",
+      "number": 1,
+      "title": "Gia đình",
+      "episodes": []
+    }
+  ],
+  "examples": []
+}

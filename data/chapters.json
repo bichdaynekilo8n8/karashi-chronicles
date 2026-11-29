@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "parts": [
+    {
+      "id": "part-1",
+      "number": 1,
+      "roman": "I",
+      "title": "KARASHI",
+      "summary": "Tuổi thơ, gia tộc và những lời chưa kịp nói",
+      "arcs": [
+        {
+          "id": "arc-01",
+          "number": 1,
+          "title": "Con đường về khu Uchiha",
+          "theme": "Tuổi thơ và gia tộc",
+          "summary": "Karashi lớn lên giữa gia đình mình và nhà Sasuke. Một lần dắt em họ về muộn cho cậu thấy cùng một con phố, người Uchiha và dân làng có thể kể hai câu chuyện rất khác nhau.",
+          "episodes": []
+        },
+        {
+          "id": "arc-02",
+          "number": 2,
+          "title": "Những ngày ở Học viện",
+          "theme": "Tình bạn ở Học viện",
+          "summary": "Karashi quen Naruto qua những buổi tập sau giờ học. Naruto nhớ cậu là người chịu chơi lại một trận sau khi đã thắng, còn Karashi lần đầu có một người bạn ngoài gia tộc dám nói thẳng khi cậu cư xử khó ưa.",
+          "episodes": []
+        },
+        {
+          "id": "arc-03",
+          "number": 3,
+          "title": "Nhiệm vụ có người không trở về",
+          "theme": "Mất mát trong nhiệm vụ",
+          "summary": "Một nhiệm vụ hộ tống vượt khỏi dự tính. Sau khi mất người, đội của Karashi phải quay về báo tin cho gia đình đồng đội và giải thích vì sao họ đã quyết định tiếp tục nhiệm vụ.",
+          "episodes": []
+        },
+        {
+          "id": "arc-04",
+          "number": 4,
+          "title": "Kỳ thi Chūnin đầu tiên",
+          "theme": "Lựa chọn trong kỳ thi",
+          "summary": "Karashi bỏ cơ hội thắng vòng đấu để giúp một đội bị thương. Quyết định ấy khiến ban giám khảo tranh cãi, đồng thời khiến cấp trên để ý đến cậu cho một nhiệm vụ trong nội bộ làng.",
+          "episodes": []
+        },
+        {
+          "id": "arc-05",
+          "number": 5,
+          "title": "Những người gác cổng Konoha",
+          "theme": "Giám sát gia tộc",
+          "summary": "Trong nhiệm vụ mới, Karashi nhận ra người nhà mình đang bị theo dõi. Cha cậu vẫn đến những cuộc họp mà mẹ cậu muốn ông tránh xa. Karashi đem điều mình biết kể cho một người lớn mà cậu tin tưởng.",
+          "episodes": []
+        },
+        {
+          "id": "arc-06",
+          "number": 6,
+          "title": "Đêm không còn ai trả lời",
+          "theme": "Thảm sát Uchiha",
+          "summary": "Thảm sát xảy ra. Mangekyō thức tỉnh, và Karashi thu hồi Sharingan của toàn bộ người Uchiha đã chết, cất chúng trong không gian riêng trước khi kẻ khác kịp lấy đi. Khi gặp Sasuke, cậu giấu chuyện những đôi mắt.",
+          "episodes": []
+        },
+        {
+          "id": "arc-07",
+          "number": 7,
+          "title": "Chiếc mặt nạ đầu tiên",
+          "theme": "Hồ sơ ANBU",
+          "summary": "Karashi vào ANBU và tìm thấy chính lời khai của mình từ arc 05 trong hồ sơ giám sát gia tộc. Cậu bắt đầu truy tìm những người đã sử dụng thông tin ấy.",
+          "episodes": []
+        },
+        {
+          "id": "arc-08",
+          "number": 8,
+          "title": "Những người trở về từ Sóng Quốc",
+          "theme": "Tiếng nói người sống sót",
+          "summary": "Đội của Naruto hộ tống những người từng bị biến thành công cụ chiến đấu. Karashi muốn giữ kín danh tính của họ để bảo vệ họ, còn Naruto nghe được một người trong số đó muốn tự đứng ra kể lại chuyện đã xảy ra.",
+          "episodes": []
+        },
+        {
+          "id": "arc-09",
+          "number": 9,
+          "title": "Kỳ thi trước ngày cổng làng đóng",
+          "theme": "Bí mật của đêm thảm sát",
+          "summary": "Thế hệ Naruto bước vào kỳ thi Chūnin. Trong lúc các thí sinh cạnh tranh, Sasuke nhận ra có người ngoài làng biết chi tiết về đêm thảm sát mà chính cậu chưa từng được nghe.",
+          "episodes": []
+        },
+        {
+          "id": "arc-10",
+          "number": 10,
+          "title": "Konoha mất một đêm",
+          "theme": "Konoha và người tị nạn",
+          "summary": "Cuộc tấn công khiến bộ chỉ huy mất liên lạc với nhiều khu dân cư. Karashi chiến đấu cùng ANBU, còn Naruto giúp dân làng sơ tán cùng những người tị nạn họ từng phản đối tiếp nhận.",
+          "episodes": []
+        },
+        {
+          "id": "arc-11",
+          "number": 11,
+          "title": "Sasuke tự đi tìm câu trả lời",
+          "theme": "Sự thật về Sharingan",
+          "summary": "Sasuke biết Karashi đang giữ Sharingan của gia tộc. Cuộc đối chất giữa hai anh em họ khiến cậu quyết định rời Konoha để tìm Itachi và tự xác minh ai đã ra lệnh trong đêm đó.",
+          "episodes": []
+        },
+        {
+          "id": "arc-12",
+          "number": 12,
+          "title": "Lời hẹn chưa có ngày về",
+          "theme": "Chia ly và lời hẹn",
+          "summary": "Naruto thất bại trong việc đưa Sasuke trở về và quyết định lên đường tu luyện. Trước lúc chia tay, cậu hỏi Karashi sẽ kể gì khi gặp lại Sasuke. Lần này Karashi nói rõ mình đã giấu điều gì và vì sao.",
+          "episodes": []
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "number": 2,
+      "roman": "II",
+      "title": "KARASHI SHIPPUDEN",
+      "summary": "Chiến tranh, trách nhiệm và cuộc sống sau chiến thắng",
+      "arcs": [
+        {
+          "id": "arc-13",
+          "number": 13,
+          "title": "Ngày Naruto trở về",
+          "theme": "Trở về Konoha",
+          "summary": "Naruto trở về một Konoha vẫn đang sửa chữa những gì đã mất. Khi Gaara gửi lời cầu viện riêng, Naruto thuyết phục làng hành động trước khi các Kage thống nhất cách đáp trả Akatsuki.",
+          "episodes": []
+        },
+        {
+          "id": "arc-14",
+          "number": 14,
+          "title": "Giải cứu Kazekage",
+          "theme": "Giải cứu Gaara",
+          "summary": "Akatsuki bắt Gaara đúng lúc nội bộ Làng Cát chia rẽ về việc bảo vệ jinchūriki. Cuộc giải cứu buộc những người từng sợ Gaara phải lựa chọn có công khai đứng về phía anh hay không.",
+          "episodes": []
+        },
+        {
+          "id": "arc-15",
+          "number": 15,
+          "title": "Người đưa danh sách từ Làng Sương Mù",
+          "theme": "Những người mất tích",
+          "summary": "Roxy đến Konoha để tìm những người mất tích từ thời Huyết Vụ. Cô phát hiện tên một người từng được Karashi hộ tống ở Sóng Quốc trong hồ sơ mà hai làng đều muốn niêm phong.",
+          "episodes": []
+        },
+        {
+          "id": "arc-16",
+          "number": 16,
+          "title": "Những khoảng mờ trong tầm mắt",
+          "theme": "Cái giá của Mangekyō",
+          "summary": "Việc liên tục dùng Mangekyō bắt đầu ảnh hưởng đến thị lực của Karashi. Anh giấu tình trạng ấy trong một nhiệm vụ và đưa ra một phán đoán khiến đồng đội phải trả giá.",
+          "episodes": []
+        },
+        {
+          "id": "arc-17",
+          "number": 17,
+          "title": "Những người còn sống ở Làng Âm Thanh",
+          "theme": "Hồ sơ thí nghiệm",
+          "summary": "Karashi và Roxy tìm thấy những người sống sót từ các thí nghiệm của Orochimaru. Một người chỉ đồng ý rời đi nếu được mang theo hồ sơ của những người đã chết. Tập hồ sơ ấy về sau xuất hiện trở lại trong dự án Genesis.",
+          "episodes": []
+        },
+        {
+          "id": "arc-18",
+          "number": 18,
+          "title": "Hai kẻ sống qua mọi bản án",
+          "theme": "Nhân chứng và Akatsuki",
+          "summary": "Hidan và Kakuzu truy lùng một nhân chứng liên quan đến mạng lưới tài trợ Akatsuki. Sau một mất mát trong đội, Shikamaru dẫn chiến dịch lật ngược thế cờ và quyết định ưu tiên đưa nhân chứng về sống.",
+          "episodes": []
+        },
+        {
+          "id": "arc-19",
+          "number": 19,
+          "title": "Roxy trở về Làng Sương Mù",
+          "theme": "Quê nhà và trách nhiệm",
+          "summary": "Roxy mang chứng cứ về quê nhà dù việc công bố có thể khiến cô mất vị trí. Karashi cho rằng cô bỏ qua nguy cơ đối với gia đình mình. Hai người chia tay trong bất đồng và phải tự chịu hệ quả từ quyết định của mình.",
+          "episodes": []
+        },
+        {
+          "id": "arc-20",
+          "number": 20,
+          "title": "Những gì Itachi đã ký tên",
+          "theme": "Lời khai của Itachi",
+          "summary": "Sasuke gặp lại Itachi và biết những gì anh đã đồng ý làm trong đêm thảm sát. Phần còn thiếu chỉ có Karashi biết. Hai anh em họ buộc phải gặp nhau khi cả hai đều có lý do để ngờ vực người kia.",
+          "episodes": []
+        },
+        {
+          "id": "arc-21",
+          "number": 21,
+          "title": "Đôi mắt của cha",
+          "theme": "Di sản gia đình",
+          "summary": "Karashi quyết định sử dụng đôi mắt cha mình và thức tỉnh Mangekyō Vĩnh Cửu. Anh chủ động kể cho Sasuke nghe trước khi làm, mở lại cuộc trò chuyện mà cả hai đã bỏ dở từ ngày Sasuke rời làng.",
+          "episodes": []
+        },
+        {
+          "id": "arc-22",
+          "number": 22,
+          "title": "Pain và những làng không có tên",
+          "theme": "Pain và hậu quả chiến tranh",
+          "summary": "Pain buộc Konoha đối diện với những nơi từng chịu hậu quả từ chiến tranh giữa các cường quốc. Naruto giành được cơ hội nói chuyện với Nagato bằng một cam kết mà chính cậu sẽ phải bảo vệ sau trận chiến.",
+          "episodes": []
+        },
+        {
+          "id": "arc-23",
+          "number": 23,
+          "title": "Một chỗ ngồi tại Hội nghị Ngũ Kage",
+          "theme": "Liên minh và sự thật",
+          "summary": "Bằng chứng về Uchiha và Huyết Vụ được đưa ra cùng lúc các Kage cần lập liên minh. Roxy muốn người sống sót được lên tiếng. Naruto phải thuyết phục các làng hợp tác trong khi chính Konoha đang bị chất vấn.",
+          "episodes": []
+        },
+        {
+          "id": "arc-24",
+          "number": 24,
+          "title": "Ngày các làng cùng ra trận",
+          "theme": "Đại chiến Ninja",
+          "summary": "Liên minh khai chiến. Những đội từng coi nhau là kẻ thù phải chia sẻ đường tiếp tế, người bị thương và thông tin về chiến trường. Naruto giữ cho liên minh đứng vững khi các làng bắt đầu nghĩ đến việc rút quân.",
+          "episodes": []
+        },
+        {
+          "id": "arc-25",
+          "number": 25,
+          "title": "Karashi đối đầu Madara",
+          "theme": "Bảo vệ đường lui",
+          "summary": "Madara nhắm vào lực lượng đang bảo vệ tuyến rút quân. Karashi triển khai Susanoo và trực tiếp đấu với Madara để giữ đường lui cho liên minh, rồi giành lại thế chủ động khi quân mình đã qua được.",
+          "episodes": []
+        },
+        {
+          "id": "arc-26",
+          "number": 26,
+          "title": "Cánh cửa thứ tám",
+          "theme": "Bát Môn",
+          "summary": "Sau khi chứng kiến Might Guy mở Tử Môn, Karashi sao chép Bát Môn và mở cổng thứ tám mà vẫn sống. Trải nghiệm đó trở thành nền tảng để anh phát triển Bát Môn vượt khỏi giới hạn ban đầu.",
+          "episodes": []
+        },
+        {
+          "id": "arc-27",
+          "number": 27,
+          "title": "Di sản của Lục Đạo",
+          "theme": "Di sản Lục Đạo",
+          "summary": "Kaguya xuất hiện, buộc Naruto, Sasuke và Karashi phối hợp để kết thúc chiến tranh. Quyết định Karashi trở thành jinchūriki của Thập Vĩ để lại một câu hỏi cho thời bình về việc các làng có thể tin tưởng và giám sát sức mạnh ấy ra sao.",
+          "episodes": []
+        },
+        {
+          "id": "arc-28",
+          "number": 28,
+          "title": "Những người dựng lại làng",
+          "theme": "Tái thiết và giao quyền",
+          "summary": "Karashi tham gia tái thiết rồi học cách giao quyền cho những người sẽ sống với các quyết định ấy. Trong một nhiệm vụ thời hậu chiến, anh nhận Kāma từ Toneri và có được khả năng chủ động sử dụng Tenseigan.",
+          "episodes": []
+        },
+        {
+          "id": "arc-29",
+          "number": 29,
+          "title": "Lời cầu hôn ở Làng Sương Mù",
+          "theme": "Tình yêu và gia đình",
+          "summary": "Karashi gặp lại Roxy khi công việc của cô tại quê nhà đã có kết quả. Họ bàn về nơi sẽ sống, công việc mỗi người muốn giữ và những ngày cả hai cùng phải đi nhiệm vụ, rồi Karashi mới ngỏ lời cầu hôn.",
+          "episodes": []
+        },
+        {
+          "id": "arc-30",
+          "number": 30,
+          "title": "Ngày Naruto nhậm chức",
+          "theme": "Ngày nhậm chức",
+          "summary": "Ngày Naruto trở thành Hokage, Momoshiki mở một cổng không gian khiến nhiều người mất tích. Karashi giao chiến với hắn rồi vượt qua cổng để tìm những người bị cuốn sang bên kia. Cổng đổ sập sau lưng anh.",
+          "episodes": []
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "number": 3,
+      "roman": "III",
+      "title": "HIROSHI: NEXT GENERATIONS",
+      "summary": "Lớn lên cùng những quyết định của thế hệ trước",
+      "arcs": [
+        {
+          "id": "arc-31",
+          "number": 31,
+          "title": "Chiếc ghế trống trong nhà Uchiha",
+          "theme": "Những đứa trẻ lớn lên khi cha vắng nhà",
+          "summary": "Nhiều năm sau ngày Naruto nhậm chức, Hiroshi quen với việc người ngoài kể về cha mình. Ở nhà, Roxy và Himawari có những cách khác nhau để sống cùng sự vắng mặt ấy.",
+          "episodes": []
+        },
+        {
+          "id": "arc-32",
+          "number": 32,
+          "title": "Một đội do chính mình chọn",
+          "theme": "Những đứa trẻ lớn lên khi cha vắng nhà",
+          "summary": "Hiroshi vào Học viện cùng thế hệ Boruto. Cậu muốn được giao việc dựa trên năng lực của mình, rồi phải đối diện với hậu quả khi đánh giá bạn học qua xuất thân giống cách người khác vẫn đánh giá cậu.",
+          "episodes": []
+        },
+        {
+          "id": "arc-33",
+          "number": 33,
+          "title": "Chakra sau bức tường Học viện",
+          "theme": "Những đứa trẻ lớn lên khi cha vắng nhà",
+          "summary": "Một dấu vết chakra lạ xuất hiện ở Học viện. Boruto nhìn thấy thứ các bạn bỏ sót, còn Hiroshi nhận ra dấu ấy giống vết để lại ở nơi cha mình biến mất.",
+          "episodes": []
+        },
+        {
+          "id": "arc-34",
+          "number": 34,
+          "title": "Lần đầu mở Sharingan",
+          "theme": "Những đứa trẻ lớn lên khi cha vắng nhà",
+          "summary": "Sharingan của Hiroshi thức tỉnh khi một phán đoán sai của cậu khiến bạn cùng đội rơi vào nguy hiểm. Sau nhiệm vụ, Hiroshi phải giải thích với người bạn ấy vì sao cậu đã tự ý đổi kế hoạch.",
+          "episodes": []
+        },
+        {
+          "id": "arc-35",
+          "number": 35,
+          "title": "Nhiệm vụ đầu tiên của đội genin",
+          "theme": "Những đứa trẻ lớn lên khi cha vắng nhà",
+          "summary": "Cả đội hộ tống một gia đình xin hồi hương. Hiroshi phát hiện tên họ đã bị xóa khỏi sổ cư trú và phải đối diện với câu hỏi ai đã thuê đội mình đưa họ về.",
+          "episodes": []
+        },
+        {
+          "id": "arc-36",
+          "number": 36,
+          "title": "Những cái tên còn lại sau Huyết Vụ",
+          "theme": "Những đứa trẻ lớn lên khi cha vắng nhà",
+          "summary": "Hiroshi theo Roxy về Làng Sương Mù và gặp những người nhớ mẹ cậu từ trước khi cô quen Karashi. Cậu học kiếm thuật tại đây và lần đầu hiểu gia đình mình còn một nửa lịch sử mà cậu hầu như chưa hỏi đến.",
+          "episodes": []
+        },
+        {
+          "id": "arc-37",
+          "number": 37,
+          "title": "Kỳ thi Chūnin thời nhẫn cụ khoa học",
+          "theme": "Những vết nứt của hòa bình",
+          "summary": "Thí sinh và giám khảo tranh cãi về lợi thế của nhẫn cụ mới. Khi một thiết bị gây nguy hiểm giữa kỳ thi, Hiroshi phải nhờ đúng người mà trước đó cậu đã coi thường vì dựa vào công nghệ.",
+          "episodes": []
+        },
+        {
+          "id": "arc-38",
+          "number": 38,
+          "title": "Momoshiki trở lại",
+          "theme": "Những vết nứt của hòa bình",
+          "summary": "Momoshiki và Kinshiki tấn công trong lúc hội nghị giữa các làng đang diễn ra. Naruto dẫn cuộc phản công. Khi Boruto giúp kết thúc trận đánh, Momoshiki để lại Kāma trên người cậu. Hiroshi vẫn giữ một câu hỏi về nơi cha mình đã đi qua.",
+          "episodes": []
+        },
+        {
+          "id": "arc-39",
+          "number": 39,
+          "title": "Hai dấu ấn Kāma",
+          "theme": "Những vết nứt của hòa bình",
+          "summary": "Boruto muốn biết chuyện gì đang xảy ra với cơ thể mình. Roxy giao cho cậu và Hiroshi một phần ghi chép của Karashi về Kāma từ Toneri, qua đó họ tìm được manh mối về cánh cổng năm xưa.",
+          "episodes": []
+        },
+        {
+          "id": "arc-40",
+          "number": 40,
+          "title": "Chỗ ở của Kawaki",
+          "theme": "Những vết nứt của hòa bình",
+          "summary": "Naruto đưa Kawaki về nhà. Hiroshi thân với cậu trước khi nhận ra Kawaki coi quyết định của Naruto ngày ấy là món nợ mà mình phải trả, kể cả khi Naruto phản đối cách trả nợ đó.",
+          "episodes": []
+        },
+        {
+          "id": "arc-41",
+          "number": 41,
+          "title": "Những người được đánh số",
+          "theme": "Những vết nứt của hòa bình",
+          "summary": "Kara dùng những con người nhân tạo để thử nghiệm thần thuật. Nhóm Hiroshi tìm được một người muốn quay lại đưa những người còn mắc kẹt ra ngoài, dù trước đó cả đội đã liều mình cứu cậu ta.",
+          "episodes": []
+        },
+        {
+          "id": "arc-42",
+          "number": 42,
+          "title": "Mitsuki tự chọn đường về",
+          "theme": "Những vết nứt của hòa bình",
+          "summary": "Kara đưa ra một lời đề nghị để Mitsuki biết toàn bộ quá khứ của mình. Mitsuki tự điều tra và đưa ra lựa chọn mà cả người tạo ra cậu lẫn đồng đội đều không dự đoán được.",
+          "episodes": []
+        },
+        {
+          "id": "arc-43",
+          "number": 43,
+          "title": "Isshiki và giới hạn của một lời hứa",
+          "theme": "Những vết nứt của hòa bình",
+          "summary": "Naruto giữ được đội hình trước Isshiki, nhưng Sasuke mất Rinnegan và các làng phải trả giá cho chiến thắng. Kawaki tận mắt thấy Naruto sẵn sàng đặt mình vào nguy hiểm vì Boruto.",
+          "episodes": []
+        },
+        {
+          "id": "arc-44",
+          "number": 44,
+          "title": "Tín hiệu bên trong Thần Thụ",
+          "theme": "Ba năm sau ngày thế giới đổi khác",
+          "summary": "Sasuke và Hiroshi tìm thấy một tín hiệu trùng với dấu vết từ ngày Naruto nhậm chức. Họ xác nhận Karashi còn sống bên kia cổng và đang tìm đường đưa những người mắc kẹt về.",
+          "episodes": []
+        },
+        {
+          "id": "arc-45",
+          "number": 45,
+          "title": "Ngày mọi người nhớ khác đi",
+          "theme": "Ba năm sau ngày thế giới đổi khác",
+          "summary": "Kawaki phong ấn Naruto sau khi Naruto từ chối giao Boruto. Omnipotence đảo lộn ký ức về hai người. Sasuke chọn giúp Boruto dựa trên lời Sarada, dù ký ức của chính anh bảo anh làm điều ngược lại.",
+          "episodes": []
+        },
+        {
+          "id": "arc-46",
+          "number": 46,
+          "title": "Ba năm sau ngày thế giới đổi khác",
+          "theme": "Ba năm sau ngày thế giới đổi khác",
+          "summary": "Hiroshi lần theo chứng cứ gia đình giữ được qua ba năm. Trong quãng đó, Sasuke bị mắc kẹt trong Thần Thụ khi bảo vệ Boruto. Himawari bắt đầu ghi lại những lời kể mâu thuẫn trước khi các nhân chứng quên hoặc rút lời.",
+          "episodes": []
+        },
+        {
+          "id": "arc-47",
+          "number": 47,
+          "title": "Thương Lang của ANBU",
+          "theme": "Ba năm sau ngày thế giới đổi khác",
+          "summary": "Hiroshi nhận mật danh Thương Lang và dùng quyền tiếp cận hồ sơ để xác định đầu cổng còn hoạt động. Một người trong đội hy sinh trong cuộc tìm kiếm. Mangekyō của Hiroshi thức tỉnh giữa một chiến dịch mà cậu vẫn phải chỉ huy đến cùng.",
+          "episodes": []
+        },
+        {
+          "id": "arc-48",
+          "number": 48,
+          "title": "Ngày Karashi trở về",
+          "theme": "Ba năm sau ngày thế giới đổi khác",
+          "summary": "Nhóm Hiroshi mở được cổng từ phía Konoha. Karashi đưa những người sống sót về rồi biết Naruto đã bị phong ấn, còn Sasuke mắc kẹt trong Thần Thụ. Anh cũng phát hiện nhiều người ở làng nhớ sai về những gì đã xảy ra.",
+          "episodes": []
+        },
+        {
+          "id": "arc-49",
+          "number": 49,
+          "title": "Trận chiến giữa cha và con",
+          "theme": "Người kế thừa có quyền lựa chọn",
+          "summary": "Karashi định đóng một lối vào Thần Thụ trước khi mối đe dọa lan ra làng. Hiroshi biết đồng đội mình vẫn còn bên kia và trực tiếp cản cha. Sau trận đánh, hai người tìm đường đưa đội về, rồi mới có cuộc nói chuyện đầu tiên về những năm Karashi vắng nhà.",
+          "episodes": []
+        },
+        {
+          "id": "arc-50",
+          "number": 50,
+          "title": "Khế ước của Thương Lang",
+          "theme": "Người kế thừa có quyền lựa chọn",
+          "summary": "Karashi huấn luyện Hiroshi và nhận ra con trai đã có thói quen ra quyết định của một đội trưởng. Khi ký khế ước thông linh, chính Hiroshi phải thuyết phục Thương Lang chấp nhận mục tiêu và cách chiến đấu của mình.",
+          "episodes": []
+        },
+        {
+          "id": "arc-51",
+          "number": 51,
+          "title": "Himawari đứng tên mình",
+          "theme": "Người kế thừa có quyền lựa chọn",
+          "summary": "Himawari tự đem những lời khai đã thu thập ra trước hội đồng. Quyết định khiến cô công khai bất đồng với cả những người muốn giữ kín hồ sơ để bảo vệ gia đình Uchiha.",
+          "episodes": []
+        },
+        {
+          "id": "arc-52",
+          "number": 52,
+          "title": "Genesis — Người chưa từng có giấy khai sinh",
+          "theme": "Người kế thừa có quyền lựa chọn",
+          "summary": "Genesis thoát khỏi nơi tạo ra mình và tìm đến những người từng được Roxy cứu ở Làng Âm Thanh. Cậu muốn biết ai đã cung cấp vật liệu cho dự án và vì sao người ta có thể truy ra nguồn gốc cơ thể cậu nhưng chẳng ai biết nên gọi cậu là gì.",
+          "episodes": []
+        },
+        {
+          "id": "arc-53",
+          "number": 53,
+          "title": "Những người nhà Migurdia từng che chở",
+          "theme": "Người kế thừa có quyền lựa chọn",
+          "summary": "Roxy dẫn các con về quê để mở lại hồ sơ Huyết Vụ. Cô phải đối diện với một quyết định của người nhà mình từng cứu mạng nhiều người và đồng thời để một nhóm khác mất quyền trở về quê hương.",
+          "episodes": []
+        },
+        {
+          "id": "arc-54",
+          "number": 54,
+          "title": "Gia tộc Uchiha trở lại",
+          "theme": "Người kế thừa có quyền lựa chọn",
+          "summary": "Những người Uchiha còn sống bàn cách xử lý kho Sharingan. Karashi trao lại quyền quyết định chung. Hiroshi chấp nhận ca ghép mắt để đạt Mangekyō Vĩnh Cửu sau khi biết rõ nguồn gốc đôi mắt và người đã trao chúng cho mình.",
+          "episodes": []
+        },
+        {
+          "id": "arc-55",
+          "number": 55,
+          "title": "Thiên thể trên đường rơi",
+          "theme": "Các làng đối diện với Ōtsutsuki",
+          "summary": "Một thiên thể xuất hiện trên bầu trời và làm lệch các lối đi xuyên không gian. Ngũ Quốc phải sơ tán qua biên giới đúng lúc những vụ việc từ thời Huyết Vụ và Kara khiến nhiều làng ngần ngại tiếp nhận người của nhau.",
+          "episodes": []
+        },
+        {
+          "id": "arc-56",
+          "number": 56,
+          "title": "Đường qua những thế giới đã mất",
+          "theme": "Các làng đối diện với Ōtsutsuki",
+          "summary": "Hiroshi dẫn đội lần theo dấu vết của thiên thể. Tại đây cậu vượt qua các bạn đồng trang lứa về năng lực chiến đấu, đồng thời phải dựa vào khả năng quan sát của Boruto và phán đoán của Sarada để đưa cả đội trở về.",
+          "episodes": []
+        },
+        {
+          "id": "arc-57",
+          "number": 57,
+          "title": "Baryon và lời hứa với Kurama",
+          "theme": "Các làng đối diện với Ōtsutsuki",
+          "summary": "Cuộc giải cứu Naruto đi đến thời điểm quyết định. Karashi và Kurama đối diện với cái giá của Baryon và cùng chọn điều họ sẵn sàng đánh đổi. Khi trở lại, Naruto phải tự quyết định sẽ công khai chuyện Kawaki ra sao.",
+          "episodes": []
+        },
+        {
+          "id": "arc-58",
+          "number": 58,
+          "title": "Tịnh Nhãn và những gì Shibai để lại",
+          "theme": "Các làng đối diện với Ōtsutsuki",
+          "summary": "Jōgan của Boruto giúp nhóm xác định cách thần thuật giữ các cổng liên kết với nhau. Thông tin này mở ra cách tách Sasuke khỏi Thần Thụ và cắt đường tiếp viện mà Ōtsutsuki đang dùng.",
+          "episodes": []
+        },
+        {
+          "id": "arc-59",
+          "number": 59,
+          "title": "Đại chiến Ninja lần thứ năm",
+          "theme": "Các làng đối diện với Ōtsutsuki",
+          "summary": "Naruto giữ liên minh ở lại chiến trường. Karashi đối đầu lực lượng chủ công của Ōtsutsuki. Hiroshi, Boruto và các đội trẻ đi qua mạng lưới cổng để giải cứu người mắc kẹt trước khi cắt đứt nó.",
+          "episodes": []
+        },
+        {
+          "id": "arc-60",
+          "number": 60,
+          "title": "Ngày gia đình ăn đủ mặt",
+          "theme": "Các làng đối diện với Ōtsutsuki",
+          "summary": "Các làng phải thực hiện những cam kết đã đưa ra trong chiến tranh. Gia tộc Uchiha có cuộc họp đầu tiên sau khi Karashi trao lại quyền quyết định. Phần cuối trở về một bữa cơm tại nhà Roxy, nơi Hiroshi chủ động kể với cha về nhiệm vụ kế tiếp của mình.",
+          "episodes": []
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "id": "family",
+      "number": 1,
+      "title": "Gia đình",
+      "episodes": []
+    },
+    {
+      "id": "characters",
+      "number": 2,
+      "title": "Nhân vật",
+      "episodes": []
+    },
+    {
+      "id": "battles",
+      "number": 3,
+      "title": "Chiến đấu",
+      "episodes": []
+    },
+    {
+      "id": "daily-life",
+      "number": 4,
+      "title": "Đời thường",
+      "episodes": []
+    },
+    {
+      "id": "prequels",
+      "number": 5,
+      "title": "Tiền truyện",
+      "episodes": []
+    },
+    {
+      "id": "sequels",
+      "number": 6,
+      "title": "Hậu truyện",
+      "episodes": []
+    }
+  ],
+  "examples": [
+    {
+      "id": "episode-001",
+      "number": 1,
+      "title": "Mẫu định dạng tập truyện",
+      "updated": "2026-11-29",
+      "status": "sample",
+      "file": "novels/examples/episode-001.md"
+    }
+  ]
+}
