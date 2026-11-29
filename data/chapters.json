@@ -46,6 +46,14 @@
               "updated": "2026-11-29",
               "status": "published",
               "file": "novels/main/arc-01-tap-04.md"
+            },
+            {
+              "id": "arc-01-tap-05",
+              "number": 5,
+              "title": "Chỗ ngồi cạnh cửa sổ.",
+              "updated": "2026-11-29",
+              "status": "published",
+              "file": "novels/main/arc-01-tap-05.md"
             }
           ]
         },
