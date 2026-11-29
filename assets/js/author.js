@@ -1,8 +1,9 @@
-import {loadCatalog, indexCatalog, episodeFile, episodeUrl, two} from './model.js?v=web-upload';
+import {loadCatalog, loadNovel, loadSeriesIndex, indexCatalog, episodeFile, episodeUrl, two,
+  currentSeries, seriesPage, chapterDirectory} from './model.js?v=uv-library';
 import {markdownFragment, countWords} from './markdown.js';
-import {esc, icon, showError, main} from './ui.js';
+import {esc, icon, showError, main} from './ui.js?v=uv-library';
 import {appendEpisode, github, githubPublisher, groupIn, maxUploadBytes, onPublicPages, owner,
-  prepareEpisode, suggestedId, tokenSetup} from './publisher.js';
+  prepareEpisode, prepareSeries, suggestedId, tokenSetup} from './publisher.js?v=uv-library';
 
 const tokenKey = 'karashi-chronicles:github-author';
 const numberFormat = new Intl.NumberFormat('vi');
@@ -31,17 +32,29 @@ function download(name, contents, type) {
 }
 
 try {
-  let base = await loadCatalog();
+  const [initialBase, registry] = await Promise.all([loadCatalog(), loadSeriesIndex()]);
+  let base = initialBase;
+  const books = await Promise.all(registry.series.map(async entry => {
+    try {
+      return {...entry, title: (await loadNovel(entry.id)).title};
+    } catch {
+      return {...entry, title: entry.id};
+    }
+  }));
+  const book = books.find(entry => entry.id === currentSeries);
+  if (!book) throw new Error('Truyện chưa có trong thư viện.');
+  document.title = 'Soạn tập · ' + book.title;
   let client;
   let connectionBusy = false;
   let publishing = false;
+  let savingStructure = false;
   let autoNumber = true;
   let autoId = true;
   let previewTimer;
   let watchSequence = 0;
 
   main.innerHTML = `<section class="shell page-section">
-    <div class="page-intro"><p class="eyebrow">Karashi Chronicles</p><h1>Soạn tập</h1>
+    <div class="page-intro"><p class="eyebrow">${esc(book.title)}</p><h1>Soạn tập</h1>
       <p class="muted">Dán nội dung hoặc mở Markdown rồi bấm Upload để đăng tập.</p></div>
     <details class="author-settings upload-notice" id="github-settings">
       <summary><strong id="connection-label">Kết nối GitHub</strong> <span id="connection-action">Thiết lập</span></summary>
@@ -58,6 +71,42 @@ try {
       <button type="button" class="button" id="disconnect" hidden>Ngắt kết nối</button>
       <p id="connection-message" class="connection-message" role="status"></p>
     </details>
+    <section class="series-author-tools" aria-label="Quản lý truyện UV">
+      <div class="actions">
+        <label class="select-field"><span>Truyện đang soạn</span><select id="editor-series">
+          ${books.map(entry => `<option value="${entry.id}" ${entry.id === currentSeries ? 'selected' : ''}>${esc(entry.title)}</option>`).join('')}
+        </select></label>
+        <a class="text-link" href="library.html">Về thư viện ${icon('right')}</a>
+      </div>
+      <details class="author-settings author-advanced">
+        <summary><strong>Tạo truyện UV</strong></summary>
+        <form id="create-series">
+          <div class="form-grid">
+            <label>Tên truyện<input name="title" maxlength="100" required></label>
+            <label>Anime gốc<input name="source" maxlength="100" required></label>
+            <label class="form-wide">Giới thiệu<textarea name="description" maxlength="500" rows="3" required></textarea></label>
+            <label>Thể loại<input name="genres" placeholder="Phiêu lưu, hành động" maxlength="220"></label>
+            <label>Trạng thái<select name="status"><option>Đang sáng tác</option><option>Hoàn thành</option><option>Tạm dừng</option></select></label>
+            <label>Tên phần đầu<input name="part" maxlength="100" placeholder="Mở đầu"></label>
+            <label>Tên ARC đầu<input name="arc" maxlength="100" placeholder="Khởi đầu"></label>
+          </div>
+          <div class="actions"><button type="submit" class="button">Tạo truyện</button></div>
+          <p class="form-message" role="status"></p>
+        </form>
+      </details>
+      <details class="author-settings author-advanced">
+        <summary><strong>Thêm phần hoặc ARC</strong></summary>
+        <form id="create-arc">
+          <div class="form-grid">
+            <label>Phần truyện<select name="part" required></select></label>
+            <label id="new-part-label" hidden>Tên phần mới<input name="partName" maxlength="100"></label>
+            <label>Tên ARC<input name="title" maxlength="100" required></label>
+          </div>
+          <div class="actions"><button type="submit" class="button">Thêm ARC</button></div>
+          <p class="form-message" role="status"></p>
+        </form>
+      </details>
+    </section>
     <div class="author-layout">
       <form id="episode-form" class="author-form">
         <h2>Thông tin tập</h2>
@@ -143,8 +192,8 @@ try {
       return;
     }
     try {
-      const directory = field('kind').value === 'main' ? 'main' : 'extras';
-      const fragment = markdownFragment(text, episodeFile('novels/' + directory + '/xem-truoc.md'));
+      const directory = chapterDirectory(field('kind').value);
+      const fragment = markdownFragment(text, episodeFile(directory + '/xem-truoc.md'));
       count.textContent = numberFormat.format(countWords(fragment)) + ' từ';
       preview.replaceChildren(fragment);
     } catch (error) {
@@ -166,7 +215,7 @@ try {
   }
 
   async function connect(token) {
-    if (connectionBusy || publishing) return;
+    if (connectionBusy || publishing || savingStructure) return;
     if (!/^github_pat_[A-Za-z0-9_]+$/.test(token)) {
       connectionMessage.textContent = 'Dán mã fine-grained bắt đầu bằng github_pat_.';
       return;
@@ -183,6 +232,7 @@ try {
       connectionMessage.textContent = 'Kết nối được giữ trong tab này.';
       connection.open = false;
       renderGroups();
+      renderParts();
     } catch (error) {
       sessionToken('');
       connectionMessage.textContent = error.message;
@@ -360,7 +410,7 @@ try {
 
   form.addEventListener('submit', event => {
     event.preventDefault();
-    if (publishing) return;
+    if (publishing || savingStructure) return;
     try {
       const values = Object.fromEntries(new FormData(form));
       const source = prepareEpisode({...values, number: Number(values.number), id: values.id.trim()});
@@ -388,7 +438,116 @@ try {
     }
   });
 
+  const seriesSelect = document.querySelector('#editor-series');
+  seriesSelect.addEventListener('change', () => {
+    if (publishing || savingStructure || ((field('title').value || field('markdown').value) &&
+        !window.confirm('Chuyển truyện và bỏ nội dung chưa lưu đang soạn?'))) {
+      seriesSelect.value = currentSeries;
+      return;
+    }
+    location.assign(seriesPage('author.html', seriesSelect.value));
+  });
+
+  const seriesForm = document.querySelector('#create-series');
+  const arcForm = document.querySelector('#create-arc');
+  const partSelect = arcForm.elements.namedItem('part');
+  const partName = arcForm.elements.namedItem('partName');
+  function updatePartInput() {
+    const adding = partSelect.value === 'new';
+    document.querySelector('#new-part-label').hidden = !adding;
+    partName.required = adding;
+    partName.disabled = !adding;
+  }
+  function renderParts() {
+    const previous = partSelect.value;
+    partSelect.innerHTML = base.parts.map(part => `<option value="${part.id}">Phần ${esc(part.roman)} · ${esc(part.title)}</option>`).join('') +
+      '<option value="new">Tạo phần mới</option>';
+    if ([...partSelect.options].some(option => option.value === previous)) partSelect.value = previous;
+    updatePartInput();
+  }
+  partSelect.addEventListener('change', updatePartInput);
+
+  function bindStructure(editor, save) {
+    const status = editor.querySelector('[role="status"]');
+    editor.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (publishing || savingStructure) return;
+      if (!client) {
+        connection.open = true;
+        tokenInput.focus();
+        status.textContent = 'Kết nối GitHub để lưu thay đổi.';
+        return;
+      }
+      const input = Object.fromEntries(new FormData(editor));
+      const button = editor.querySelector('button[type="submit"]');
+      savingStructure = button.disabled = disconnect.disabled = true;
+      status.textContent = 'Đang cập nhật GitHub…';
+      try {
+        await save(input, status);
+      } catch (error) {
+        status.textContent = error.message;
+        if (error.status === 401) {
+          client = null;
+          sessionToken('');
+          showConnection();
+          connection.open = true;
+        }
+      } finally {
+        savingStructure = button.disabled = disconnect.disabled = false;
+      }
+    });
+  }
+
+  function structureLink(status, title, href) {
+    const link = document.createElement('a');
+    link.className = 'text-link';
+    link.href = href;
+    link.textContent = title;
+    status.append(' ', link);
+  }
+
+  async function watchSeries(id, status) {
+    for (let check = 0; check < 18; check++) {
+      try {
+        const [index] = await Promise.all([loadSeriesIndex(true), loadNovel(id, true), loadCatalog(true, id)]);
+        if (index.series.some(item => item.id === id)) {
+          status.textContent = 'Truyện đã hiện trong thư viện.';
+          structureLink(status, 'Soạn tập truyện mới', seriesPage('author.html', id));
+          return;
+        }
+      } catch { /* Pages may still be deploying. */ }
+      await new Promise(resolve => setTimeout(resolve, 5000));
+    }
+    status.textContent = 'Đã lưu truyện trên GitHub. Thư viện sẽ hiện truyện sau khi Pages cập nhật.';
+    structureLink(status, 'Xem thư viện', 'library.html');
+  }
+
+  bindStructure(seriesForm, async (input, status) => {
+    const source = prepareSeries(input);
+    await client.createSeries(source);
+    seriesForm.reset();
+    status.textContent = 'Đã tạo truyện trên GitHub. Đang đợi trang công khai cập nhật…';
+    void watchSeries(source.id, status);
+  });
+
+  bindStructure(arcForm, async (input, status) => {
+    const changed = await client.createArc(currentSeries, input);
+    base = changed.catalog;
+    arcForm.reset();
+    renderParts();
+    renderGroups();
+    if (!field('title').value && !field('markdown').value) {
+      field('kind').value = 'main';
+      renderGroups();
+      field('group').value = changed.arc.id;
+      autoId = autoNumber = true;
+      refreshIdentity();
+    }
+    status.textContent = 'Đã thêm ARC vào truyện. Bạn có thể soạn tập ngay.';
+  });
+
   field('updated').value = today();
+  renderParts();
   renderGroups();
 } catch (error) {
   showError(error, './');

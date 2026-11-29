@@ -1,6 +1,6 @@
 import {loadCatalog, loadEpisode, validId, episodeFile, episodeUrl, readingState, saveReading, settings,
-  saveState, isPublished, two, formatDate} from './model.js?v=web-upload';
-import {esc, icon, main, showError} from './ui.js';
+  saveState, isPublished, two, formatDate, seriesPage, currentSeries, loadNovel} from './model.js?v=uv-library';
+import {esc, icon, main, showError} from './ui.js?v=uv-library';
 import {markdownFragment, countWords} from './markdown.js';
 
 function navLink(episode, direction) {
@@ -16,7 +16,8 @@ try {
   const ids = new URLSearchParams(location.search).getAll('id');
   const requested = ids[0];
   if (ids.length !== 1 || !validId(requested)) throw new Error('Đường dẫn tập không hợp lệ. Hãy chọn một tập từ mục lục.');
-  let index = await loadCatalog();
+  const [firstCatalog, novel] = await Promise.all([loadCatalog(), loadNovel()]);
+  let index = firstCatalog;
   if (!index.byId.has(requested) || index.byId.get(requested).status === 'draft') {
     index = await loadCatalog(true);
   }
@@ -41,8 +42,8 @@ try {
   const slot = series.findIndex(entry => entry.id === id);
   const previous = series[slot - 1];
   const next = series[slot + 1];
-  const back = episode.arc ? 'catalog.html#entry-' + episode.id :
-    episode.group ? 'extras.html#' + episode.group.id : 'catalog.html';
+  const back = episode.group ? seriesPage('extras.html', currentSeries, {}, episode.group.id) :
+    seriesPage('catalog.html', currentSeries, {}, episode.arc ? 'entry-' + episode.id : '');
   const markdown = await loadEpisode(episode).catch(() => loadEpisode(episode, true));
   if (!markdown.trim()) throw new Error('Tệp Markdown của tập này đang trống.');
   const fragment = markdownFragment(markdown, episodeFile(episode.file));
@@ -58,7 +59,7 @@ try {
   let state = readingState().episodes?.[id] ?? {};
   let bookmark = state.bookmark;
   let completed = Boolean(state.completed);
-  document.title = episode.title + ' · Karashi Chronicles';
+  document.title = episode.title + ' · ' + novel.title;
   history.scrollRestoration = 'manual';
 
   main.innerHTML = `
@@ -67,6 +68,7 @@ try {
       <div class="reader-toolbar">
         <a href="${back}" class="text-link back-link">${icon('left')} ${episode.group ? 'Ngoại truyện' : 'Mục lục'}</a>
         <div class="reader-tools">
+          <button class="icon-button" id="print-episode" aria-label="In tập hoặc lưu PDF" title="In tập hoặc lưu PDF">${icon('print')}</button>
           <button class="icon-button" id="bookmark" aria-label="Đánh dấu vị trí" title="Đánh dấu vị trí" aria-pressed="false">${icon('bookmark')}</button>
           <button class="icon-button" id="bookmark-jump" aria-label="Về vị trí đã đánh dấu" title="Về vị trí đã đánh dấu" hidden>${icon('clock')}</button>
           <button class="icon-button" id="focus-mode" aria-label="Đọc tập trung" title="Đọc tập trung" aria-pressed="false">${icon('focus')}</button>
@@ -108,6 +110,7 @@ try {
   const story = document.querySelector('#story');
   story.append(fragment);
   const blocks = [...story.children];
+  document.querySelector('#print-episode').addEventListener('click', () => window.print());
   const progressBar = document.querySelector('#reading-progress');
   const topButton = document.querySelector('#to-top');
   const focusButton = document.querySelector('#focus-mode');

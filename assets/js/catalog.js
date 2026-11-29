@@ -1,5 +1,5 @@
-import {episodeUrl, inOrder, isPublished, loadCatalog, normalize, readingState, two} from './model.js';
-import {esc, icon, main, showError, latest, episodeList, groupName} from './ui.js';
+import {episodeUrl, inOrder, isPublished, loadCatalog, loadNovel, normalize, readingState, two, seriesPage, currentSeries} from './model.js?v=uv-library';
+import {esc, icon, main, showError, latest, episodeList, groupName} from './ui.js?v=uv-library';
 
 const params = new URLSearchParams(location.search);
 const batchSize = 40;
@@ -13,7 +13,8 @@ function resultList(results) {
 }
 
 try {
-  const catalog = await loadCatalog();
+  const [catalog, novel] = await Promise.all([loadCatalog(), loadNovel()]);
+  document.title = 'Mục lục · ' + novel.title;
   const read = readingState();
   const published = [...catalog.main, ...catalog.extras].filter(isPublished);
   const availableByArc = new Map();
@@ -29,7 +30,7 @@ try {
         title: arc.title, label: 'Phần ' + part.roman + ' · ARC ' + two(arc.number), href: '#' + arc.id
       }))
     ]),
-    ...catalog.groups.map(group => ({title: group.title, label: 'Nhóm ngoại truyện', href: 'extras.html#' + group.id}))
+    ...catalog.groups.map(group => ({title: group.title, label: 'Nhóm ngoại truyện', href: seriesPage('extras.html', currentSeries, {}, group.id)}))
   ].map(item => ({...item, search: normalize(item.title + ' ' + item.label)}));
   const searchEpisodes = published.map(episode => ({
     episode, search: normalize(episode.title + ' Tập ' + episode.number + ' ' + groupName(episode) + ' ' +
@@ -37,7 +38,7 @@ try {
   }));
 
   main.innerHTML = `<section class="shell page-section">
-    <div class="page-intro"><p class="eyebrow">Karashi Chronicles</p><h1>Mục lục</h1>
+    <div class="page-intro"><p class="eyebrow">${esc(novel.title)}</p><h1>Mục lục</h1>
       <p class="muted">Khám phá bộ truyện theo phần, ARC và tập.</p></div>
     <div class="catalog-controls">
       <label class="search-field">${icon('search')}<span class="sr-only">Tìm phần, ARC, tập hoặc ngoại truyện</span>
@@ -183,5 +184,5 @@ try {
   revealHash();
   if (params.has('search')) query.focus();
 } catch (error) {
-  showError(error, './');
+  showError(error, 'library.html');
 }

@@ -1,12 +1,13 @@
-import {loadCatalog, isPublished, readingState} from './model.js';
-import {esc, icon, main, showError, episodeList} from './ui.js';
+import {loadCatalog, loadNovel, isPublished, readingState} from './model.js?v=uv-library';
+import {esc, icon, main, showError, episodeList} from './ui.js?v=uv-library';
 
 try {
-  const catalog = await loadCatalog();
+  const [catalog, novel] = await Promise.all([loadCatalog(), loadNovel()]);
+  document.title = 'Ngoại truyện · ' + novel.title;
   const read = readingState();
   const published = catalog.extras.filter(isPublished);
   main.innerHTML = `<section class="shell page-section extras-page">
-    <div class="page-intro"><p class="eyebrow">Karashi Chronicles</p><h1>Ngoại truyện</h1>
+    <div class="page-intro"><p class="eyebrow">${esc(novel.title)}</p><h1>Ngoại truyện</h1>
       <p class="muted">Các tập bên lề được sắp xếp theo chủ đề.</p></div>
     <nav class="chips" aria-label="Nhóm ngoại truyện">
       <a href="#all" data-group="all">Tất cả</a>
@@ -38,5 +39,5 @@ try {
   });
   render();
 } catch (error) {
-  showError(error, './');
+  showError(error, 'library.html');
 }

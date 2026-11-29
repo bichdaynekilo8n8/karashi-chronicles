@@ -1,6 +1,7 @@
-import {formatDate, newestFirst, settings, saveState, two, episodeUrl} from './model.js';
+import {formatDate, newestFirst, settings, saveState, two, episodeUrl, seriesPage} from './model.js?v=uv-library';
 
 const icons = {
+  print: '<path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6zM6 12h.01"/>',
   book: '<path d="M4 19V5a2 2 0 0 1 2-2h14v18H6a2 2 0 0 1 0-4h14M8 7h8m-8 4h6"/>',
   moon: '<path d="M20.9 13.4A9 9 0 0 1 10.6 3a9 9 0 1 0 10.3 10.4Z"/>',
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/>',
@@ -24,19 +25,20 @@ const escapes = {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#
 export const esc = value => String(value ?? '').replace(/[&<>"']/g, character => escapes[character]);
 export const main = document.querySelector('#main');
 export const page = document.body.dataset.page;
-const brand = '<img src="assets/mark.svg" width="34" height="34" alt=""><span>Karashi <span class="brand-secondary">Chronicles</span></span>';
+const brand = '<img src="assets/mark.svg" width="34" height="34" alt=""><span>Truyện <span class="brand-secondary">UV</span></span>';
 const links = [
-  ['home', './', 'Trang chủ'], ['catalog', 'catalog.html', 'Mục lục'], ['extras', 'extras.html', 'Ngoại truyện']
+  ['home', './', 'Trang chủ'], ['library', 'library.html', 'Thư viện'],
+  ['catalog', seriesPage('catalog.html'), 'Mục lục'], ['extras', seriesPage('extras.html'), 'Ngoại truyện']
 ];
 
 document.querySelector('#site-header').innerHTML = `
   <div class="shell header-inner">
-    <a class="brand" href="./" aria-label="Karashi Chronicles · Trang chủ">${brand}</a>
+    <a class="brand" href="./" aria-label="Thư viện Truyện UV · Trang chủ">${brand}</a>
     <nav class="primary-nav" aria-label="Điều hướng chính">
       ${links.map(([key, href, title]) => `<a href="${href}"${page === key ? ' aria-current="page"' : ''}>${title}</a>`).join('')}
     </nav>
     <div class="header-actions">
-      <a class="icon-button header-search" href="catalog.html?search=1" aria-label="Tìm kiếm" title="Tìm kiếm">${icon('search')}</a>
+      <a class="icon-button header-search" href="library.html?search=1" aria-label="Tìm kiếm" title="Tìm kiếm">${icon('search')}</a>
       <details class="settings-menu theme-menu">
         <summary class="icon-button" aria-label="Giao diện" title="Giao diện" id="theme-trigger">${icon('moon')}</summary>
         <fieldset class="menu-panel theme-panel">
@@ -51,10 +53,10 @@ document.querySelector('#site-header').innerHTML = `
 
 document.querySelector('#site-footer').innerHTML = `
   <div class="shell footer-inner">
-    <div><a class="brand" href="./">${brand}</a><p id="footer-note">Dự án light novel cá nhân lấy bối cảnh thế giới Naruto và Boruto.</p></div>
+    <div><a class="brand" href="./">${brand}</a><p id="footer-note">Thư viện truyện cá nhân lấy cảm hứng từ các bộ anime.</p></div>
     <nav aria-label="Điều hướng chân trang">
-      <a href="catalog.html">Mục lục</a><a href="extras.html">Ngoại truyện</a>
-      <a href="author.html">${icon('pencil')} Soạn tập</a>
+      <a href="library.html">Thư viện</a><a href="${seriesPage('catalog.html')}">Mục lục</a>
+      <a href="${seriesPage('author.html')}">${icon('pencil')} Soạn tập</a>
     </nav>
   </div>`;
 
@@ -82,9 +84,9 @@ window.addEventListener('keydown', event => {
   }
 });
 
-export function showError(error, back = 'catalog.html') {
+export function showError(error, back = seriesPage('catalog.html')) {
   main.innerHTML = `<section class="shell page-section error-state">
-    <p class="eyebrow">Karashi Chronicles</p><h1>Không thể mở trang</h1>
+    <p class="eyebrow">Thư viện Truyện UV</p><h1>Không thể mở trang</h1>
     <p class="muted" role="alert">${esc(error.message)}</p>
     <div class="actions"><a class="button primary" href="${back}">Quay lại</a>
     <button class="button" id="retry">Thử lại</button></div></section>`;

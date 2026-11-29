@@ -1,4 +1,4 @@
-# Karashi Chronicles
+# Thư viện Truyện UV
 
 Website tĩnh đọc light novel Uchiha Karashi UV. Mã nguồn HTML, CSS và JavaScript thuần phục vụ trực tiếp trên GitHub Pages. Marked.js, DOMPurify, font chữ và hình ảnh đi kèm trong dự án.
 
@@ -39,6 +39,14 @@ Tham khảo [tài liệu GitHub Pages](https://docs.github.com/en/pages/getting-
 | `assets/illustrations/` | Ảnh bìa, banner và minh họa |
 | `assets/css/`, `assets/js/`, `assets/fonts/`, `assets/vendor/` | Giao diện, chức năng, font và thư viện |
 | `templates/` | Mẫu Markdown và cấu trúc JSON |
+
+## Thư viện nhiều truyện UV
+
+Mở **Thư viện** để tìm theo truyện, anime hoặc thể loại. Có thể lưu truyện vào tủ và mở tập đọc gần nhất trên trình duyệt đang dùng. Trên trang đọc, nút **In tập hoặc lưu PDF** mở hộp thoại in của trình duyệt.
+
+Trong **Soạn tập**, chọn truyện đang soạn. Mục **Tạo truyện UV** thêm một bộ mới với anime gốc, giới thiệu, thể loại và một phần cùng ARC đầu tiên. Mục **Thêm phần hoặc ARC** mở rộng mục lục của truyện đang chọn. Các thao tác này dùng cùng kết nối GitHub như nút Upload.
+
+Karashi Chronicles dùng nguyên các tệp hiện có trong `data/` và `novels/`. Đường dẫn cũ của Karashi vẫn mở như trước. Danh sách bộ truyện nằm trong `data/series.json`. Metadata và mục lục của mỗi bộ mới nằm ở `data/series/<id>/`, còn Markdown ở `novels/series/<id>/`. Tham số `series` giúp phân biệt các bộ trên cùng một website.
 
 ## Upload trực tiếp trên web
 

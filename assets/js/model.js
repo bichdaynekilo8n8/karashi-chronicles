@@ -3,7 +3,28 @@ export const validId = value => typeof value === 'string' && /^[a-z0-9]+(?:-[a-z
 export const normalize = value => String(value).toLowerCase().normalize('NFD')
   .replace(/\p{M}/gu, '').replace(/đ/g, 'd').trim();
 export const two = number => String(number).padStart(2, '0');
-export const episodeUrl = id => 'reader.html?id=' + encodeURIComponent(id);
+export const defaultSeries = 'karashi';
+export const seriesIndexPath = 'data/series.json';
+export const validSeries = id => validId(id) && id.length <= 64;
+export const currentSeries = new URLSearchParams(globalThis.location?.search).get('series') || defaultSeries;
+
+function seriesDataPath(series, file) {
+  if (!validSeries(series)) throw new Error('Đường dẫn truyện không hợp lệ.');
+  return series === defaultSeries ? 'data/' + file : 'data/series/' + series + '/' + file;
+}
+export const catalogPath = (series = currentSeries) => seriesDataPath(series, 'chapters.json');
+export const novelPath = (series = currentSeries) => seriesDataPath(series, 'novel.json');
+
+export function seriesPage(path, series = currentSeries, values = {}, hash = '') {
+  const params = new URLSearchParams(values);
+  if (series !== defaultSeries) params.set('series', series);
+  const query = params.toString();
+  return path + (query ? '?' + query : '') + (hash ? '#' + encodeURIComponent(hash) : '');
+}
+
+export const episodeUrl = (id, series = currentSeries) => seriesPage('reader.html', series, {id});
+export const chapterDirectory = (kind, series = currentSeries) =>
+  (series === defaultSeries ? 'novels/' : 'novels/series/' + series + '/') + (kind === 'extra' ? 'extras' : 'main');
 export const statusLabels = { published: 'Đã xuất bản', draft: 'Bản nháp', sample: 'Bản mẫu' };
 export const inOrder = entries => [...entries].sort((a, b) => a.number - b.number);
 export const newestFirst = (a, b) => b.updated.localeCompare(a.updated);
@@ -102,12 +123,28 @@ async function fetchAsset(path, type, fresh = false) {
   }
 }
 
-export const loadCatalog = async (fresh = false) => indexCatalog(await fetchAsset('data/chapters.json', 'json', fresh));
+export const loadCatalog = async (fresh = false, series = currentSeries) =>
+  indexCatalog(await fetchAsset(catalogPath(series), 'json', fresh));
 export const loadEpisode = (episode, fresh = false) => fetchAsset(episodeFile(episode.file), 'text', fresh);
-export async function loadNovel() {
-  const data = await fetchAsset('data/novel.json', 'json');
+
+export function validateSeriesIndex(data) {
+  requireData(data?.version === 1 && Array.isArray(data.series), 'Danh sách truyện UV không hợp lệ.');
+  const ids = new Set();
+  for (const item of data.series) {
+    requireData(item && validSeries(item.id) && nonempty(item.source) && !ids.has(item.id), 'Thông tin hoặc ID truyện UV không hợp lệ.');
+    ids.add(item.id);
+  }
+  return data;
+}
+
+export const loadSeriesIndex = async (fresh = false) =>
+  validateSeriesIndex(await fetchAsset(seriesIndexPath, 'json', fresh));
+
+export async function loadNovel(series = currentSeries, fresh = false) {
+  const data = await fetchAsset(novelPath(series), 'json', fresh);
   const fields = ['title', 'subtitle', 'author', 'format', 'status', 'description', 'coverAlt', 'footer'];
-  requireData(data && fields.every(key => nonempty(data[key])) && imageFile(data.banner) && imageFile(data.cover) &&
+  requireData(data && fields.every(key => nonempty(data[key])) &&
+    (!data.banner || imageFile(data.banner)) && (!data.cover || imageFile(data.cover)) &&
     Array.isArray(data.genres) && data.genres.every(nonempty), 'Thông tin novel.json không hợp lệ.');
   return data;
 }
@@ -135,9 +172,22 @@ export const settings = () => readState('settings', {
   theme: 'dark', font: 'serif', size: 20, line: 1.85, width: 800, focus: false
 });
 
-export const readingState = () => readState('reading', {last: null, episodes: {}});
+const readingKey = series => series === defaultSeries ? 'reading' : 'reading:' + series;
+export const readingState = (series = currentSeries) =>
+  readState(readingKey(series), {last: null, episodes: {}});
 export function saveReading(id, patch, activate = false) {
   const state = readingState();
   const episodes = {...state.episodes, [id]: {...state.episodes?.[id], ...patch}};
-  return saveState('reading', {last: activate ? id : state.last, episodes});
+  return saveState(readingKey(currentSeries), {last: activate ? id : state.last, episodes});
+}
+
+export function savedSeries() {
+  const {ids} = readState('shelf', {ids: []});
+  return Array.isArray(ids) ? ids.filter(validSeries) : [];
+}
+export function toggleSavedSeries(id) {
+  const saved = savedSeries();
+  const selected = !saved.includes(id);
+  const persisted = saveState('shelf', {ids: selected ? [...saved, id] : saved.filter(value => value !== id)});
+  return persisted ? selected : null;
 }

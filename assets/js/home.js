@@ -1,5 +1,5 @@
-import {loadCatalog, loadNovel, imageFile, episodeUrl, readingState, isPublished, inOrder, two} from './model.js';
-import {main, esc, icon, showError, latest, episodeList} from './ui.js';
+import {loadCatalog, loadNovel, imageFile, episodeUrl, readingState, isPublished, inOrder, two, seriesPage, currentSeries, savedSeries, toggleSavedSeries} from './model.js?v=uv-library';
+import {main, esc, icon, showError, latest, episodeList} from './ui.js?v=uv-library';
 
 try {
   const [novel, catalog] = await Promise.all([loadNovel(), loadCatalog()]);
@@ -12,7 +12,8 @@ try {
   const arcCount = catalog.parts.reduce((sum, part) => sum + part.arcs.length, 0);
   const updates = latest([...mainEpisodes, ...extraEpisodes]).slice(0, 4);
   document.title = novel.title + ' · ' + novel.subtitle;
-  document.querySelector('#footer-note').textContent = novel.footer;
+  const cover = imageFile(novel.cover);
+  const banner = imageFile(novel.banner);
 
   main.innerHTML = `
     <section class="hero" aria-labelledby="novel-title">
@@ -28,11 +29,13 @@ try {
           <div class="actions hero-actions">
             ${first ? `<a class="button primary" href="${episodeUrl(first.id)}">${icon('book')} ${first.status === 'sample' ? 'Đọc bản mẫu' : 'Bắt đầu đọc'}</a>` : ''}
             ${resume ? `<a class="button hero-secondary" href="${episodeUrl(resume.id)}">${icon('clock')} Tiếp tục đọc</a>` :
-            `<a class="button hero-secondary" href="catalog.html">Xem mục lục ${icon('right')}</a>`}
+            `<a class="button hero-secondary" href="${seriesPage('catalog.html')}">Xem mục lục ${icon('right')}</a>`}
+            <button class="button hero-secondary" id="save-series" type="button"></button>
           </div>
+          <a class="text-link library-jump" href="library.html">Xem thư viện truyện UV ${icon('right')}</a>
         </div>
-        <div class="cover">
-          <img src="${esc(imageFile(novel.cover).href)}" alt="${esc(novel.coverAlt)}" width="480" height="640" fetchpriority="high">
+        <div class="cover${cover ? '' : ' cover-empty'}">
+          ${cover ? `<img src="${esc(cover.href)}" alt="${esc(novel.coverAlt)}" width="480" height="640" fetchpriority="high">` : icon('book')}
           <div class="cover-title" aria-hidden="true"><span>${esc(novel.title)}</span><small>${esc(novel.author)}</small></div>
         </div>
         <dl class="hero-stats">
@@ -46,7 +49,7 @@ try {
       <div>
         <div class="section-heading">
           <h2 id="contents-title">Các phần truyện</h2>
-          <a class="text-link" href="catalog.html">Mục lục đầy đủ ${icon('right')}</a>
+          <a class="text-link" href="${seriesPage('catalog.html')}">Mục lục đầy đủ ${icon('right')}</a>
         </div>
         <div class="part-list">${catalog.parts.map(part => `
           <details class="home-part">
@@ -56,7 +59,7 @@ try {
               <span class="part-total">${part.arcs.length} ARC</span>${icon('chevron')}
             </summary>
             <ul class="home-arc-list">${inOrder(part.arcs).map(arc => `
-              <li><a href="catalog.html#${arc.id}"><span class="arc-number">ARC ${two(arc.number)}</span>${esc(arc.title)}</a></li>`).join('')}</ul>
+              <li><a href="${seriesPage('catalog.html', currentSeries, {}, arc.id)}"><span class="arc-number">ARC ${two(arc.number)}</span>${esc(arc.title)}</a></li>`).join('')}</ul>
           </details>`).join('')}</div>
       </div>
       <aside class="home-aside">
@@ -68,11 +71,25 @@ try {
         <section aria-labelledby="extras-title">
           <h2 id="extras-title">${icon('book')} Ngoại truyện</h2>
           <p class="muted">${catalog.groups.map(group => esc(group.title)).join(' · ')}</p>
-          <a class="text-link" href="extras.html">Xem ngoại truyện ${icon('right')}</a>
+          <a class="text-link" href="${seriesPage('extras.html')}">Xem ngoại truyện ${icon('right')}</a>
         </section>
       </aside>
     </section>`;
-  main.querySelector('.hero-picture').style.backgroundImage = 'url("' + imageFile(novel.banner).href + '")';
+  if (banner) main.querySelector('.hero-picture').style.backgroundImage = 'url("' + banner.href + '")';
+  const button = document.querySelector('#save-series');
+  const mark = selected => {
+    button.setAttribute('aria-pressed', selected);
+    button.innerHTML = icon('bookmark') + (selected ? ' Đã lưu vào tủ' : ' Lưu vào tủ');
+  };
+  mark(savedSeries().includes(currentSeries));
+  button.addEventListener('click', () => {
+    const selected = toggleSavedSeries(currentSeries);
+    if (selected === null) {
+      button.textContent = 'Trình duyệt chưa lưu được';
+      return;
+    }
+    mark(selected);
+  });
 } catch (error) {
   showError(error);
 }
