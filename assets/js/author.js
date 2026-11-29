@@ -1,9 +1,10 @@
 import {loadCatalog, loadNovel, loadSeriesIndex, indexCatalog, episodeFile, episodeUrl, two,
-  currentSeries, seriesPage, chapterDirectory} from './model.js?v=uv-library';
+  currentSeries, seriesPage, chapterDirectory, imageFile} from './model.js?v=uv-library';
 import {markdownFragment, countWords} from './markdown.js';
 import {esc, icon, showError, main} from './ui.js?v=uv-library';
 import {appendEpisode, github, githubPublisher, groupIn, maxUploadBytes, onPublicPages, owner,
-  prepareEpisode, prepareSeries, suggestedId, tokenSetup} from './publisher.js?v=uv-library';
+  prepareEpisode, prepareSeries, suggestedId, tokenSetup} from './publisher.js?v=series-artwork';
+import {artworkFields, bindArtwork} from './artwork.js?v=series-artwork';
 
 const tokenKey = 'karashi-chronicles:github-author';
 const numberFormat = new Intl.NumberFormat('vi');
@@ -36,7 +37,8 @@ try {
   let base = initialBase;
   const books = await Promise.all(registry.series.map(async entry => {
     try {
-      return {...entry, title: (await loadNovel(entry.id)).title};
+      const novel = await loadNovel(entry.id);
+      return {...entry, title: novel.title, novel};
     } catch {
       return {...entry, title: entry.id};
     }
@@ -52,6 +54,7 @@ try {
   let autoId = true;
   let previewTimer;
   let watchSequence = 0;
+  let seriesWatch = 0;
 
   main.innerHTML = `<section class="shell page-section">
     <div class="page-intro"><p class="eyebrow">${esc(book.title)}</p><h1>Soạn tập</h1>
@@ -90,7 +93,16 @@ try {
             <label>Tên phần đầu<input name="part" maxlength="100" placeholder="Mở đầu"></label>
             <label>Tên ARC đầu<input name="arc" maxlength="100" placeholder="Khởi đầu"></label>
           </div>
+          ${artworkFields()}
           <div class="actions"><button type="submit" class="button">Tạo truyện</button></div>
+          <p class="form-message" role="status"></p>
+        </form>
+      </details>
+      <details class="author-settings author-advanced">
+        <summary><strong>Đổi ảnh truyện</strong> <span>${esc(book.title)}</span></summary>
+        <form id="edit-artwork">
+          ${artworkFields()}
+          <div class="actions"><button type="submit" class="button">Lưu ảnh lên GitHub</button></div>
           <p class="form-message" role="status"></p>
         </form>
       </details>
@@ -449,6 +461,9 @@ try {
   });
 
   const seriesForm = document.querySelector('#create-series');
+  const artworkForm = document.querySelector('#edit-artwork');
+  const seriesArtwork = bindArtwork(seriesForm);
+  const existingArtwork = bindArtwork(artworkForm, book.novel);
   const arcForm = document.querySelector('#create-arc');
   const partSelect = arcForm.elements.namedItem('part');
   const partName = arcForm.elements.namedItem('partName');
@@ -468,7 +483,7 @@ try {
   partSelect.addEventListener('change', updatePartInput);
 
   function bindStructure(editor, save) {
-    const status = editor.querySelector('[role="status"]');
+    const status = editor.querySelector('.form-message');
     editor.addEventListener('submit', async event => {
       event.preventDefault();
       if (publishing || savingStructure) return;
@@ -479,8 +494,10 @@ try {
         return;
       }
       const input = Object.fromEntries(new FormData(editor));
-      const button = editor.querySelector('button[type="submit"]');
-      savingStructure = button.disabled = disconnect.disabled = true;
+      const controls = [...editor.elements].filter(control => !control.disabled);
+      for (const control of controls) control.disabled = true;
+      savingStructure = disconnect.disabled = true;
+      delete status.dataset.watch;
       status.textContent = 'Đang cập nhật GitHub…';
       try {
         await save(input, status);
@@ -493,7 +510,9 @@ try {
           connection.open = true;
         }
       } finally {
-        savingStructure = button.disabled = disconnect.disabled = false;
+        for (const control of controls) control.disabled = false;
+        if (editor === arcForm) updatePartInput();
+        savingStructure = disconnect.disabled = false;
       }
     });
   }
@@ -506,28 +525,46 @@ try {
     status.append(' ', link);
   }
 
-  async function watchSeries(id, status) {
-    for (let check = 0; check < 18; check++) {
+  async function watchSeries(id, status, artwork, created) {
+    const watch = String(++seriesWatch);
+    status.dataset.watch = watch;
+    for (let check = 0; check < 22 && status.dataset.watch === watch; check++) {
       try {
-        const [index] = await Promise.all([loadSeriesIndex(true), loadNovel(id, true), loadCatalog(true, id)]);
-        if (index.series.some(item => item.id === id)) {
-          status.textContent = 'Truyện đã hiện trong thư viện.';
-          structureLink(status, 'Soạn tập truyện mới', seriesPage('author.html', id));
-          return;
+        const [index, novel] = await Promise.all([loadSeriesIndex(true), loadNovel(id, true), loadCatalog(true, id)]);
+        if (index.series.some(item => item.id === id) && Object.entries(artwork).every(([key, path]) => novel[key] === path)) {
+          const assets = await Promise.all(Object.values(artwork).map(path => fetch(imageFile(path), {
+            method: 'HEAD', cache: 'no-store'
+          })));
+          if (status.dataset.watch === watch && assets.every(response => response.ok)) {
+            status.textContent = created ? 'Truyện đã hiện trong thư viện.' : 'Ảnh mới đã hiện trên website.';
+            structureLink(status, created ? 'Soạn tập truyện mới' : 'Mở trang truyện', seriesPage(created ? 'author.html' : './', id));
+            return;
+          }
         }
       } catch { /* Pages may still be deploying. */ }
       await new Promise(resolve => setTimeout(resolve, 5000));
     }
-    status.textContent = 'Đã lưu truyện trên GitHub. Thư viện sẽ hiện truyện sau khi Pages cập nhật.';
-    structureLink(status, 'Xem thư viện', 'library.html');
+    if (status.dataset.watch !== watch) return;
+    status.textContent = 'Đã lưu trên GitHub. GitHub Pages vẫn đang cập nhật.';
+    structureLink(status, 'Xem tiến trình deploy', github + '/actions');
   }
 
   bindStructure(seriesForm, async (input, status) => {
     const source = prepareSeries(input);
-    await client.createSeries(source);
+    const images = await seriesArtwork.encode();
+    const posted = await client.createSeries(source, images);
     seriesForm.reset();
+    seriesArtwork.reset();
     status.textContent = 'Đã tạo truyện trên GitHub. Đang đợi trang công khai cập nhật…';
-    void watchSeries(source.id, status);
+    void watchSeries(source.id, status, posted.artwork, true);
+  });
+
+  bindStructure(artworkForm, async (_, status) => {
+    const images = await existingArtwork.encode();
+    const posted = await client.updateArtwork(currentSeries, images);
+    existingArtwork.reset(posted.novel);
+    status.textContent = 'Đã lưu ảnh trên GitHub. Đang đợi trang công khai cập nhật…';
+    void watchSeries(currentSeries, status, posted.artwork, false);
   });
 
   bindStructure(arcForm, async (input, status) => {

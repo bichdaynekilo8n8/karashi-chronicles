@@ -191,13 +191,13 @@ export function githubPublisher(token, request = fetch) {
   async function branchChange(prepare) {
     for (let attempt = 0; attempt < 3; attempt++) {
       const sha = await head();
-      const {items, message, ...result} = await prepare(sha);
+      const {items, message, blobs = [], ...result} = await prepare(sha);
       if (!items) return {...result, sha};
       const parent = await get('/git/commits/' + sha);
       if (!revision(parent.tree?.sha)) throw new Error('Không đọc được cây tệp của nhánh main.');
       const tree = await post('/git/trees', {
         base_tree: parent.tree.sha,
-        tree: items.map(([path, content]) => ({path, mode: '100644', type: 'blob', content}))
+        tree: [...items.map(([path, content]) => ({path, mode: '100644', type: 'blob', content})), ...blobs]
       });
       if (!revision(tree.sha)) throw new Error('GitHub không trả về cây tệp mới.');
       const commit = await post('/git/commits', {message, tree: tree.sha, parents: [sha]});
@@ -231,17 +231,66 @@ export function githubPublisher(token, request = fetch) {
     });
   }
 
-  function createSeries(source) {
+  async function artworkBlobs(series, artwork) {
+    if (!validSeries(series)) throw new Error('Truyện không hợp lệ.');
+    return Promise.all(Object.entries(artwork).map(async ([key, image]) => {
+      if (!['cover', 'banner'].includes(key) || !['webp', 'jpg'].includes(image.extension) ||
+          !image.content || image.content.length > 4 * 1024 * 1024 ||
+          !/^[a-zA-Z0-9+/]+={0,2}$/.test(image.content)) {
+        throw new Error('Dữ liệu ảnh không hợp lệ.');
+      }
+      const blob = await post('/git/blobs', {encoding: 'base64', content: image.content});
+      if (!revision(blob?.sha)) throw new Error('GitHub không trả về mã ảnh.');
+      const path = 'assets/illustrations/series/' + series + '/' + key + '-' + blob.sha.slice(0, 12) + '.' + image.extension;
+      return {key, path, mode: '100644', type: 'blob', sha: blob.sha};
+    }));
+  }
+
+  function withArtwork(novel, entries) {
+    const updated = {...novel};
+    for (const {key, path} of entries) {
+      updated[key] = path;
+      if (key === 'cover') updated.coverAlt = 'Ảnh đại diện của ' + novel.title;
+      else {
+        updated.readerBackground = path;
+        updated.bannerLayout = 'full';
+      }
+    }
+    return updated;
+  }
+
+  const treeBlobs = entries => entries.map(({path, mode, type, sha}) => ({path, mode, type, sha}));
+
+  function createSeries(source, artwork = {}) {
+    let entries;
     return branchChange(async sha => {
       const index = validateSeriesIndex(await readJson(seriesIndexPath, sha));
       if (index.series.some(item => item.id === source.id)) throw new Error('Đường dẫn truyện đã tồn tại. Hãy chọn tên truyện khác.');
       index.series.push({id: source.id, source: source.source});
       indexCatalog(source.chapters);
+      entries ??= await artworkBlobs(source.id, artwork);
+      const novel = withArtwork(source.novel, entries);
       return {
         message: 'Create UV series ' + source.id, id: source.id,
-        items: [[seriesIndexPath, jsonText(index)], [novelPath(source.id), jsonText(source.novel)],
-          [catalogPath(source.id), jsonText(source.chapters)]]
+        artwork: Object.fromEntries(entries.map(({key, path}) => [key, path])),
+        items: [[seriesIndexPath, jsonText(index)], [novelPath(source.id), jsonText(novel)],
+          [catalogPath(source.id), jsonText(source.chapters)]],
+        blobs: treeBlobs(entries)
       };
+    });
+  }
+
+  function updateArtwork(series, artwork) {
+    if (!Object.keys(artwork).length) throw new Error('Chọn ít nhất một ảnh mới để lưu.');
+    let entries;
+    return branchChange(async sha => {
+      const current = await readJson(novelPath(series), sha);
+      entries ??= await artworkBlobs(series, artwork);
+      const novel = withArtwork(current, entries);
+      const paths = Object.fromEntries(entries.map(({key, path}) => [key, path]));
+      if (JSON.stringify(current) === JSON.stringify(novel)) return {novel, artwork: paths};
+      return {novel, artwork: paths, message: 'Update artwork for ' + series,
+        items: [[novelPath(series), jsonText(novel)]], blobs: treeBlobs(entries)};
     });
   }
 
@@ -254,7 +303,7 @@ export function githubPublisher(token, request = fetch) {
     });
   }
 
-  return {authenticate, publish, createSeries, createArc};
+  return {authenticate, publish, createSeries, createArc, updateArtwork};
 }
 
 export async function onPublicPages(source, request = fetch) {
