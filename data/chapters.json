@@ -63,7 +63,16 @@
           "title": "Những ngày ở Học viện",
           "theme": "Tình bạn ở Học viện",
           "summary": "Karashi quen Naruto qua những buổi tập sau giờ học. Naruto nhớ cậu là người chịu chơi lại một trận sau khi đã thắng, còn Karashi lần đầu có một người bạn ngoài gia tộc dám nói thẳng khi cậu cư xử khó ưa.",
-          "episodes": []
+          "episodes": [
+            {
+              "id": "arc-02-tap-01",
+              "number": 1,
+              "title": "Lần này để tớ nói.",
+              "updated": "2026-11-30",
+              "status": "published",
+              "file": "novels/main/arc-02-tap-01.md"
+            }
+          ]
         },
         {
           "id": "arc-03",
