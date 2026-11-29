@@ -276,6 +276,10 @@ body[data-reader-font="sans"] { --reader-font: var(--sans); }
 .image-viewer img { width: auto; max-height: 73vh; max-width: min(90vw, 1450px); object-fit: contain; margin-inline: auto; }
 .image-viewer p { text-align: center; font-size: .82rem; padding-top: 6px; }
 
+.upload-notice { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 23px; padding: 13px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); font-size: .82rem; }
+.upload-notice .text-link { margin-left: 4px; }
+.upload-links { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 0 0 11px; }
+.author-form .button:disabled { cursor: default; opacity: .6; }
 .author-import { margin-bottom: 23px; padding-bottom: 15px; border-bottom: 1px solid var(--line); font-size: .84rem; }
 .author-import > label { display: block; font-weight: 600; margin-bottom: 5px; }
 .author-import p { margin-top: 5px; font-size: .75rem; }
