@@ -23,7 +23,16 @@
           "title": "Mở đầu: Lời mở đầu",
           "theme": "",
           "summary": "",
-          "episodes": []
+          "episodes": [
+            {
+              "id": "arc-01-tap-01",
+              "number": 1,
+              "title": "Lời mở đầu.",
+              "updated": "2026-11-30",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-01-tap-01.md"
+            }
+          ]
         }
       ]
     }
