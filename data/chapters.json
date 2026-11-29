@@ -104,6 +104,14 @@
               "updated": "2026-11-30",
               "status": "published",
               "file": "novels/main/arc-03-tap-01.md"
+            },
+            {
+              "id": "arc-03-tap-02",
+              "number": 2,
+              "title": "Qua đoạn đường bị chặn.",
+              "updated": "2026-11-30",
+              "status": "published",
+              "file": "novels/main/arc-03-tap-02.md"
             }
           ]
         },
