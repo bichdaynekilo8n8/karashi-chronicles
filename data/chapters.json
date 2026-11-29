@@ -22,6 +22,14 @@
               "updated": "2026-11-29",
               "status": "published",
               "file": "novels/main/arc-01-tap-01.md"
+            },
+            {
+              "id": "arc-1-tap-2",
+              "number": 2,
+              "title": "Tên của con đường.",
+              "updated": "2026-11-29",
+              "status": "published",
+              "file": "novels/main/arc-1-tap-2.md"
             }
           ]
         },
