@@ -30,6 +30,14 @@
               "updated": "2026-11-29",
               "status": "published",
               "file": "novels/main/arc-1-tap-2.md"
+            },
+            {
+              "id": "arc-1-tap-3",
+              "number": 3,
+              "title": "Viên đá có vệt trắng",
+              "updated": "2026-11-29",
+              "status": "published",
+              "file": "novels/main/arc-1-tap-3.md"
             }
           ]
         },
