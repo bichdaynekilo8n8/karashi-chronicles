@@ -137,7 +137,16 @@
           "title": "Kỳ thi Chūnin đầu tiên",
           "theme": "Lựa chọn trong kỳ thi",
           "summary": "Karashi bỏ cơ hội thắng vòng đấu để giúp một đội bị thương. Quyết định ấy khiến ban giám khảo tranh cãi, đồng thời khiến cấp trên để ý đến cậu cho một nhiệm vụ trong nội bộ làng.",
-          "episodes": []
+          "episodes": [
+            {
+              "id": "arc-04-tap-01",
+              "number": 1,
+              "title": "Đội thi mới.",
+              "updated": "2026-11-30",
+              "status": "published",
+              "file": "novels/main/arc-04-tap-01.md"
+            }
+          ]
         },
         {
           "id": "arc-05",
