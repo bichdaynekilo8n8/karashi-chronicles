@@ -6,7 +6,16 @@
       "id": "ngoai-truyen",
       "number": 1,
       "title": "Ngoại truyện",
-      "episodes": []
+      "episodes": [
+        {
+          "id": "ngoai-ngoai-truyen-tap-01",
+          "number": 1,
+          "title": "Chuyện sau vụ bắt cóc và cách chào hỏi của gia tộc Boreas",
+          "updated": "2026-12-01",
+          "status": "published",
+          "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-01.md"
+        }
+      ]
     }
   ],
   "parts": [
