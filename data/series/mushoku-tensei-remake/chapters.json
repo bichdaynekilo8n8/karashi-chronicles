@@ -111,6 +111,14 @@
               "updated": "2026-12-01",
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-01-tap-11.md"
+            },
+            {
+              "id": "arc-01-tap-12",
+              "number": 12,
+              "title": "Ly biệt.",
+              "updated": "2026-12-01",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-01-tap-12.md"
             }
           ]
         }
