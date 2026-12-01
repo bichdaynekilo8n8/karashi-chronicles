@@ -145,6 +145,14 @@
               "updated": "2026-12-01",
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-02-tap-01.md"
+            },
+            {
+              "id": "arc-02-tap-02",
+              "number": 2,
+              "title": "Tự biên tự diễn?",
+              "updated": "2026-12-01",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-02-tap-02.md"
             }
           ]
         }
