@@ -137,7 +137,16 @@
           "title": "GIA SƯ",
           "theme": "",
           "summary": "",
-          "episodes": []
+          "episodes": [
+            {
+              "id": "arc-02-tap-01",
+              "number": 1,
+              "title": "Bạo lực của tiểu thư.",
+              "updated": "2026-12-01",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-02-tap-01.md"
+            }
+          ]
         }
       ]
     }
