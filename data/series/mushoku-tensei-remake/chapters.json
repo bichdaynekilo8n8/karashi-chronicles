@@ -123,6 +123,23 @@
           ]
         }
       ]
+    },
+    {
+      "id": "part-2",
+      "number": 2,
+      "roman": "II",
+      "title": "THỜI NIÊN THIẾU",
+      "summary": "",
+      "arcs": [
+        {
+          "id": "arc-02",
+          "number": 2,
+          "title": "GIA SƯ",
+          "theme": "",
+          "summary": "",
+          "episodes": []
+        }
+      ]
     }
   ]
 }
