@@ -1,5 +1,6 @@
 import {loadCatalog, loadNovel, imageFile, episodeUrl, readingState, isPublished, inOrder, two, seriesPage, currentSeries, savedSeries, toggleSavedSeries} from './model.js?v=uv-library';
-import {main, esc, icon, showError, latest, episodeList} from './ui.js?v=uv-library';
+import {authorPage} from './series-links.js';
+import {main, esc, icon, showError, latest, episodeList} from './ui.js?v=shared-library-1';
 
 try {
   const [novel, catalog] = await Promise.all([loadNovel(), loadCatalog()]);
@@ -33,7 +34,8 @@ try {
             `<a class="button hero-secondary" href="${seriesPage('catalog.html')}">Xem mục lục ${icon('right')}</a>`}
             <button class="button hero-secondary" id="save-series" type="button"></button>
           </div>
-          <a class="text-link library-jump" href="library.html">Xem thư viện truyện UV ${icon('right')}</a>
+          <div class="actions story-links"><a class="text-link" href="./">Về thư viện</a>
+            <a class="text-link" href="${authorPage()}">Quản lý truyện</a></div>
         </div>
         <div class="cover${heroCover ? ' cover--wide' : ''}${cover ? '' : ' cover-empty'}">
           ${cover ? `<img src="${esc(cover.href)}" alt="${esc(heroCover ? novel.heroCoverAlt || novel.coverAlt : novel.coverAlt)}"

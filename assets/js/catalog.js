@@ -1,5 +1,6 @@
+import {storyPage} from './series-links.js';
 import {episodeUrl, inOrder, isPublished, loadCatalog, loadNovel, normalize, readingState, two, seriesPage, currentSeries} from './model.js?v=uv-library';
-import {esc, icon, main, showError, latest, episodeList, groupName} from './ui.js?v=uv-library';
+import {esc, icon, main, showError, latest, episodeList, groupName} from './ui.js?v=shared-library-1';
 
 const params = new URLSearchParams(location.search);
 const batchSize = 40;
@@ -38,7 +39,9 @@ try {
   }));
 
   main.innerHTML = `<section class="shell page-section">
-    <div class="page-intro"><p class="eyebrow">${esc(novel.title)}</p><h1>Mục lục</h1>
+    <nav class="actions story-breadcrumbs" aria-label="Điều hướng truyện">
+      <a class="text-link" href="${storyPage()}">Trang truyện</a><a class="text-link" href="${seriesPage('extras.html')}">Ngoại truyện</a>
+    </nav><div class="page-intro"><p class="eyebrow">${esc(novel.title)}</p><h1>Mục lục</h1>
       <p class="muted">Khám phá bộ truyện theo phần, ARC và tập.</p></div>
     <div class="catalog-controls">
       <label class="search-field">${icon('search')}<span class="sr-only">Tìm phần, ARC, tập hoặc ngoại truyện</span>

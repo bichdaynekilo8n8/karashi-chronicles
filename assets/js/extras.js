@@ -1,5 +1,6 @@
-import {loadCatalog, loadNovel, isPublished, readingState} from './model.js?v=uv-library';
-import {esc, icon, main, showError, episodeList} from './ui.js?v=uv-library';
+import {storyPage} from './series-links.js';
+import {loadCatalog, loadNovel, isPublished, readingState, seriesPage} from './model.js?v=uv-library';
+import {esc, icon, main, showError, episodeList} from './ui.js?v=shared-library-1';
 
 try {
   const [catalog, novel] = await Promise.all([loadCatalog(), loadNovel()]);
@@ -7,7 +8,9 @@ try {
   const read = readingState();
   const published = catalog.extras.filter(isPublished);
   main.innerHTML = `<section class="shell page-section extras-page">
-    <div class="page-intro"><p class="eyebrow">${esc(novel.title)}</p><h1>Ngoại truyện</h1>
+    <nav class="actions story-breadcrumbs" aria-label="Điều hướng truyện">
+      <a class="text-link" href="${storyPage()}">Trang truyện</a><a class="text-link" href="${seriesPage('catalog.html')}">Mục lục</a>
+    </nav><div class="page-intro"><p class="eyebrow">${esc(novel.title)}</p><h1>Ngoại truyện</h1>
       <p class="muted">Các tập bên lề được sắp xếp theo chủ đề.</p></div>
     <nav class="chips" aria-label="Nhóm ngoại truyện">
       <a href="#all" data-group="all">Tất cả</a>

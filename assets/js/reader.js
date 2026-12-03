@@ -1,6 +1,6 @@
 import {loadCatalog, loadEpisode, validId, episodeFile, episodeUrl, readingState, saveReading, settings,
   saveState, isPublished, two, formatDate, seriesPage, currentSeries, loadNovel, imageFile} from './model.js?v=uv-library';
-import {esc, icon, main, showError} from './ui.js?v=uv-library';
+import {esc, icon, main, showError} from './ui.js?v=shared-library-1';
 import {markdownFragment, countWords} from './markdown.js';
 
 function navLink(episode, direction) {

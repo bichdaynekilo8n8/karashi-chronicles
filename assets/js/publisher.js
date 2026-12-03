@@ -1,5 +1,6 @@
 import {indexCatalog, validId, validDate, two, root, currentSeries, validSeries, defaultSeries,
   catalogPath, novelPath, seriesIndexPath, validateSeriesIndex, chapterDirectory, normalize} from './model.js?v=uv-library';
+import {applyChanges, editStructure, editEpisode, storyFields, storyInput} from './edit-data.js?v=shared-library-1';
 
 export const owner = 'bichdaynekilo8n8';
 const repository = 'karashi-chronicles';
@@ -8,7 +9,7 @@ const repo = '/repos/' + owner + '/' + repository;
 export const github = 'https://github.com/' + owner + '/' + repository;
 export const maxUploadBytes = 2 * 1024 * 1024;
 export const tokenSetup = 'https://github.com/settings/personal-access-tokens/new?' + new URLSearchParams({
-  name: 'Karashi Chronicles Upload', target_name: owner, expires_in: '30', contents: 'write'
+  name: 'Thu vien Truyen UV', target_name: owner, expires_in: '30', contents: 'write'
 });
 
 const encoder = new TextEncoder();
@@ -153,7 +154,7 @@ export function githubPublisher(token, request = fetch) {
         signal: AbortSignal.timeout(20000)
       });
     } catch {
-      throw new Error('Không kết nối được GitHub. Hãy kiểm tra mạng rồi thử lại với cùng thông tin tập.');
+      throw new Error('Không kết nối được GitHub. Hãy kiểm tra mạng rồi thử lại.');
     }
     if (!response.ok) throw new GitHubError(response.status);
     return raw ? response.text() : response.json();
@@ -303,7 +304,83 @@ export function githubPublisher(token, request = fetch) {
     });
   }
 
-  return {authenticate, publish, createSeries, createArc, updateArtwork};
+  function updateStory(series, changes) {
+    return branchChange(async sha => {
+      const [novel, index] = await Promise.all([
+        readJson(novelPath(series), sha), readJson(seriesIndexPath, sha).then(validateSeriesIndex)
+      ]);
+      const entry = index.series.find(book => book.id === series);
+      if (!entry) throw new Error('Truyện chưa có trong thư viện.');
+      const previous = {...novel, source: entry.source};
+      const next = applyChanges(previous, changes, storyFields);
+      storyInput({...next, genres: next.genres.join(', ')});
+      const {source, ...updated} = next;
+      if (Object.hasOwn(novel, 'source')) updated.source = source;
+      const items = [];
+      if (source !== entry.source) {
+        entry.source = source;
+        if (updated.format === 'Truyện UV · ' + previous.source) updated.format = 'Truyện UV · ' + source;
+        items.push([seriesIndexPath, jsonText(index)]);
+      }
+      if (updated.title !== novel.title && [novel.title, 'Ảnh đại diện của ' + novel.title].includes(novel.coverAlt)) {
+        updated.coverAlt = 'Ảnh đại diện của ' + updated.title;
+      }
+      if (jsonText(updated) !== jsonText(novel)) items.push([novelPath(series), jsonText(updated)]);
+      return {novel: updated, source, message: 'Edit UV series ' + series, items: items.length ? items : undefined};
+    });
+  }
+
+  function updateStructure(series, type, id, changes) {
+    return branchChange(async sha => {
+      const current = await catalog(sha, series);
+      const updated = editStructure(current.data, type, id, changes);
+      const next = jsonText(updated.data);
+      return {catalog: updated, message: 'Edit ' + type + ' ' + series + ' / ' + id,
+        items: next === jsonText(current.data) ? undefined : [[catalogPath(series), next]]};
+    });
+  }
+
+  function createExtraGroup(series, input) {
+    const title = label(input.title);
+    if (!title || title.length > 100) throw new Error('Kiểm tra tên nhóm ngoại truyện.');
+    return branchChange(async sha => {
+      const current = await catalog(sha, series);
+      const {data} = current;
+      if (data.extras.some(group => normalize(group.title) === normalize(title))) {
+        throw new Error('Nhóm ngoại truyện cùng tên đã có.');
+      }
+      const number = getNumber(data.extras);
+      const group = {id: 'nhom-ngoai-truyen-' + number, number, title, episodes: []};
+      data.extras.push(group);
+      const updated = indexCatalog(data);
+      return {catalog: updated, group, message: 'Add extra group ' + series + ' / ' + group.id,
+        items: [[catalogPath(series), jsonText(data)]]};
+    });
+  }
+
+  async function readEpisode(series, id) {
+    const sha = await head();
+    const episode = (await catalog(sha, series)).byId.get(id);
+    if (!episode || episode.kind === 'sample') throw new Error('Không tìm thấy tập đã chọn.');
+    return {episode, markdown: await file(episode.file, sha, true)};
+  }
+
+  function updateEpisode(series, id, changes) {
+    return branchChange(async sha => {
+      const current = await catalog(sha, series);
+      const record = current.byId.get(id);
+      const markdown = record && Object.hasOwn(changes, 'markdown') ? await file(record.file, sha, true) : undefined;
+      const updated = editEpisode(current.data, record, changes, maxUploadBytes, markdown);
+      const items = [];
+      const next = jsonText(updated.catalog.data);
+      if (next !== jsonText(current.data)) items.push([catalogPath(series), next]);
+      if (updated.markdown !== markdown) items.push([record.file, updated.markdown]);
+      return {...updated, message: 'Edit episode ' + series + ' / ' + id, items: items.length ? items : undefined};
+    });
+  }
+
+  return {authenticate, publish, createSeries, createArc, updateArtwork, updateStory,
+    createExtraGroup, updateStructure, readEpisode, updateEpisode};
 }
 
 export async function onPublicPages(source, request = fetch) {

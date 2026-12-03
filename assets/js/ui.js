@@ -26,16 +26,18 @@ export const esc = value => String(value ?? '').replace(/[&<>"']/g, character =>
 export const main = document.querySelector('#main');
 export const page = document.body.dataset.page;
 const brand = '<img src="assets/mark.svg" width="34" height="34" alt=""><span>Truyện <span class="brand-secondary">UV</span></span>';
+const shelf = new URLSearchParams(location.search).get('view') === 'saved';
 const links = [
-  ['home', './', 'Trang chủ'], ['library', 'library.html', 'Thư viện'],
-  ['catalog', seriesPage('catalog.html'), 'Mục lục'], ['extras', seriesPage('extras.html'), 'Ngoại truyện']
+  ['./', 'Thư viện', page === 'library' && !shelf],
+  ['library.html?view=saved', 'Tủ truyện', page === 'library' && shelf],
+  ['author.html', 'Quản lý truyện', page === 'author']
 ];
 
 document.querySelector('#site-header').innerHTML = `
   <div class="shell header-inner">
     <a class="brand" href="./" aria-label="Thư viện Truyện UV · Trang chủ">${brand}</a>
     <nav class="primary-nav" aria-label="Điều hướng chính">
-      ${links.map(([key, href, title]) => `<a href="${href}"${page === key ? ' aria-current="page"' : ''}>${title}</a>`).join('')}
+      ${links.map(([href, title, active]) => `<a href="${href}"${active ? ' aria-current="page"' : ''}>${title}</a>`).join('')}
     </nav>
     <div class="header-actions">
       <a class="icon-button header-search" href="library.html?search=1" aria-label="Tìm kiếm" title="Tìm kiếm">${icon('search')}</a>
@@ -55,8 +57,8 @@ document.querySelector('#site-footer').innerHTML = `
   <div class="shell footer-inner">
     <div><a class="brand" href="./">${brand}</a><p id="footer-note">Thư viện truyện cá nhân lấy cảm hứng từ các bộ anime.</p></div>
     <nav aria-label="Điều hướng chân trang">
-      <a href="library.html">Thư viện</a><a href="${seriesPage('catalog.html')}">Mục lục</a>
-      <a href="${seriesPage('author.html')}">${icon('pencil')} Soạn tập</a>
+      <a href="./">Thư viện</a><a href="library.html?view=saved">Tủ truyện</a>
+      <a href="author.html">${icon('pencil')} Quản lý truyện</a>
     </nav>
   </div>`;
 

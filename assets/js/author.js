@@ -1,10 +1,12 @@
 import {loadCatalog, loadNovel, loadSeriesIndex, indexCatalog, episodeFile, episodeUrl, two,
-  currentSeries, seriesPage, chapterDirectory, imageFile} from './model.js?v=uv-library';
+  currentSeries, chapterDirectory, imageFile} from './model.js?v=uv-library';
 import {markdownFragment, countWords} from './markdown.js';
-import {esc, icon, showError, main} from './ui.js?v=uv-library';
+import {esc, icon, showError, main} from './ui.js?v=shared-library-1';
 import {appendEpisode, github, githubPublisher, groupIn, maxUploadBytes, onPublicPages, owner,
-  prepareEpisode, prepareSeries, suggestedId, tokenSetup} from './publisher.js?v=series-artwork';
+  prepareEpisode, prepareSeries, suggestedId, tokenSetup} from './publisher.js?v=shared-library-1';
 import {artworkFields, bindArtwork} from './artwork.js?v=series-artwork';
+import {authorPage, storyPage} from './series-links.js';
+import {editingForms, bindEditing} from './author-edit.js?v=shared-library-1';
 
 const tokenKey = 'karashi-chronicles:github-author';
 const numberFormat = new Intl.NumberFormat('vi');
@@ -45,7 +47,8 @@ try {
   }));
   const book = books.find(entry => entry.id === currentSeries);
   if (!book) throw new Error('Truyện chưa có trong thư viện.');
-  document.title = 'Soạn tập · ' + book.title;
+  const createOnly = new URLSearchParams(location.search).has('create');
+  document.title = createOnly ? 'Tạo truyện UV · Thư viện' : 'Quản lý · ' + book.title;
   let client;
   let connectionBusy = false;
   let publishing = false;
@@ -55,10 +58,12 @@ try {
   let previewTimer;
   let watchSequence = 0;
   let seriesWatch = 0;
+  let editing;
 
-  main.innerHTML = `<section class="shell page-section">
-    <div class="page-intro"><p class="eyebrow">${esc(book.title)}</p><h1>Soạn tập</h1>
-      <p class="muted">Dán nội dung hoặc mở Markdown rồi bấm Upload để đăng tập.</p></div>
+  main.innerHTML = `<section class="shell page-section manage-workspace">
+    <a class="text-link manage-back" href="author.html">Danh sách quản lý truyện</a>
+    <div class="page-intro"><h1 id="manage-title">${createOnly ? 'Tạo truyện UV' : esc(book.title)}</h1>
+      <p class="muted">${createOnly ? 'Nhập thông tin và ảnh cho bộ truyện mới.' : 'Đăng tập mới hoặc chỉnh sửa dữ liệu của bộ truyện này.'}</p></div>
     <details class="author-settings upload-notice" id="github-settings">
       <summary><strong id="connection-label">Kết nối GitHub</strong> <span id="connection-action">Thiết lập</span></summary>
       <form id="github-form" class="connection-form" autocomplete="off">
@@ -75,13 +80,14 @@ try {
       <p id="connection-message" class="connection-message" role="status"></p>
     </details>
     <section class="series-author-tools" aria-label="Quản lý truyện UV">
-      <div class="actions">
-        <label class="select-field"><span>Truyện đang soạn</span><select id="editor-series">
+      <div class="actions" ${createOnly ? 'hidden' : ''}>
+        <label class="select-field"><span>Truyện đang quản lý</span><select id="editor-series">
           ${books.map(entry => `<option value="${entry.id}" ${entry.id === currentSeries ? 'selected' : ''}>${esc(entry.title)}</option>`).join('')}
         </select></label>
-        <a class="text-link" href="library.html">Về thư viện ${icon('right')}</a>
+        <div class="actions"><a class="button" href="${storyPage()}">Xem trang truyện</a>
+          <a class="button primary" href="#episode-form">Đăng tập mới</a></div>
       </div>
-      <details class="author-settings author-advanced">
+      <details class="author-settings author-advanced" id="create-series-panel" ${createOnly ? 'open' : ''}>
         <summary><strong>Tạo truyện UV</strong></summary>
         <form id="create-series">
           <div class="form-grid">
@@ -98,8 +104,10 @@ try {
           <p class="form-message" role="status"></p>
         </form>
       </details>
+      <div class="manage-editors" ${createOnly ? 'hidden' : ''}>
+      ${editingForms}
       <details class="author-settings author-advanced">
-        <summary><strong>Đổi ảnh truyện</strong> <span>${esc(book.title)}</span></summary>
+        <summary><strong>Đổi ảnh truyện</strong> <span id="artwork-story-title">${esc(book.title)}</span></summary>
         <form id="edit-artwork">
           ${artworkFields()}
           <div class="actions"><button type="submit" class="button">Lưu ảnh lên GitHub</button></div>
@@ -118,10 +126,11 @@ try {
           <p class="form-message" role="status"></p>
         </form>
       </details>
+      </div>
     </section>
-    <div class="author-layout">
+    <div class="author-layout" ${createOnly ? 'hidden' : ''}>
       <form id="episode-form" class="author-form">
-        <h2>Thông tin tập</h2>
+        <h2>Đăng tập mới</h2>
         <div class="form-grid">
           <label>Loại tập<select name="kind"><option value="main">Truyện chính</option><option value="extra">Ngoại truyện</option></select></label>
           <label>ARC / nhóm<select name="group" required></select></label>
@@ -245,6 +254,7 @@ try {
       connection.open = false;
       renderGroups();
       renderParts();
+      editing?.refresh();
     } catch (error) {
       sessionToken('');
       connectionMessage.textContent = error.message;
@@ -394,6 +404,7 @@ try {
     try {
       const result = await client.publish(source);
       base = result.catalog;
+      editing?.refresh();
       showStatus('Đã lưu lên GitHub. Đang đợi GitHub Pages cập nhật…', true);
       addLink('Xem commit', github + '/commit/' + result.sha);
       addLink('Tiến trình deploy', github + '/actions');
@@ -452,12 +463,12 @@ try {
 
   const seriesSelect = document.querySelector('#editor-series');
   seriesSelect.addEventListener('change', () => {
-    if (publishing || savingStructure || ((field('title').value || field('markdown').value) &&
-        !window.confirm('Chuyển truyện và bỏ nội dung chưa lưu đang soạn?'))) {
+    if (publishing || savingStructure || ((field('title').value || field('markdown').value || editing?.dirty()) &&
+        !window.confirm('Chuyển truyện và bỏ nội dung chưa lưu?'))) {
       seriesSelect.value = currentSeries;
       return;
     }
-    location.assign(seriesPage('author.html', seriesSelect.value));
+    location.assign(authorPage(seriesSelect.value));
   });
 
   const seriesForm = document.querySelector('#create-series');
@@ -483,10 +494,11 @@ try {
   partSelect.addEventListener('change', updatePartInput);
 
   function bindStructure(editor, save) {
-    const status = editor.querySelector('.form-message');
+    const status = [...editor.querySelectorAll('.form-message')].at(-1);
     editor.addEventListener('submit', async event => {
       event.preventDefault();
       if (publishing || savingStructure) return;
+      if (connectionBusy) { status.textContent = 'Đang xác nhận kết nối GitHub…'; return; }
       if (!client) {
         connection.open = true;
         tokenInput.focus();
@@ -537,7 +549,7 @@ try {
           })));
           if (status.dataset.watch === watch && assets.every(response => response.ok)) {
             status.textContent = created ? 'Truyện đã hiện trong thư viện.' : 'Ảnh mới đã hiện trên website.';
-            structureLink(status, created ? 'Soạn tập truyện mới' : 'Mở trang truyện', seriesPage(created ? 'author.html' : './', id));
+            structureLink(status, created ? 'Soạn tập truyện mới' : 'Mở trang truyện', (created ? authorPage(id) : storyPage(id)));
             return;
           }
         }
@@ -580,9 +592,28 @@ try {
       autoId = autoNumber = true;
       refreshIdentity();
     }
+    editing?.refresh();
     status.textContent = 'Đã thêm ARC vào truyện. Bạn có thể soạn tập ngay.';
   });
 
+  editing = bindEditing({
+    book, series: currentSeries, getCatalog: () => base, getClient: () => client, bindSave: bindStructure,
+    getBusy: () => publishing || savingStructure,
+    updateCatalog(catalog) {
+      base = catalog;
+      renderParts();
+      renderGroups();
+      editing?.refresh();
+    },
+    updateBook(novel) {
+      book.title = novel.title;
+      book.novel = novel;
+      document.title = 'Quản lý · ' + novel.title;
+      document.querySelector('#manage-title').textContent = novel.title;
+      document.querySelector('#artwork-story-title').textContent = novel.title;
+      seriesSelect.selectedOptions[0].textContent = novel.title;
+    }
+  });
   field('updated').value = today();
   renderParts();
   renderGroups();
