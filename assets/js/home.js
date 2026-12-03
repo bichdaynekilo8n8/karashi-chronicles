@@ -1,6 +1,6 @@
-import {loadCatalog, loadNovel, imageFile, episodeUrl, readingState, isPublished, inOrder, two, seriesPage, currentSeries, savedSeries, toggleSavedSeries} from './model.js?v=uv-library';
+import {loadCatalog, loadNovel, imageFile, episodeUrl, readingState, isPublished, inOrder, two, seriesPage, currentSeries, savedSeries, toggleSavedSeries} from './model.js?v=reading-batch-1';
 import {authorPage} from './series-links.js';
-import {main, esc, icon, showError, latest, episodeList} from './ui.js?v=shared-library-1';
+import {main, esc, icon, showError, latest, episodeList} from './ui.js?v=reading-batch-1';
 
 try {
   const [novel, catalog] = await Promise.all([loadNovel(), loadCatalog()]);

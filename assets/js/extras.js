@@ -1,6 +1,6 @@
 import {storyPage} from './series-links.js';
-import {loadCatalog, loadNovel, isPublished, readingState, seriesPage} from './model.js?v=uv-library';
-import {esc, icon, main, showError, episodeList} from './ui.js?v=shared-library-1';
+import {loadCatalog, loadNovel, isPublished, readingState, seriesPage} from './model.js?v=reading-batch-1';
+import {esc, icon, main, showError, episodeList} from './ui.js?v=reading-batch-1';
 
 try {
   const [catalog, novel] = await Promise.all([loadCatalog(), loadNovel()]);

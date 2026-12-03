@@ -1,4 +1,4 @@
-import {indexCatalog, validDate} from './model.js?v=uv-library';
+import {indexCatalog, publicationTime, validDate} from './model.js?v=reading-batch-1';
 
 export const storyStatuses = ['Đang sáng tác', 'Hoàn thành', 'Tạm dừng'];
 export const structureLabels = {part: 'Phần truyện', arc: 'ARC', extra: 'Nhóm ngoại truyện'};
@@ -112,6 +112,9 @@ export function editEpisode(data, current, changes, maxBytes, markdown) {
   if (Object.hasOwn(changes, 'markdown')) episodeInput(next, maxBytes);
   if (target.episodes.some(episode => episode.id !== current.id && episode.number === number)) {
     throw new Error('Số tập đã có trong ARC hoặc nhóm đích.');
+  }
+  if (record.publishedAt === undefined && (record.status === 'published' || status === 'published')) {
+    record.publishedAt = record.status === 'published' ? publicationTime(record) : new Date().toISOString();
   }
   Object.assign(record, {title, number, updated, status});
   if (target !== previousGroup) {

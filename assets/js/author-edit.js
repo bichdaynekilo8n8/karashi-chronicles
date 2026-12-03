@@ -1,9 +1,9 @@
-import {episodeFile, episodeUrl, loadEpisode, normalize, two, validId} from './model.js?v=uv-library';
+import {episodeFile, episodeUrl, loadEpisode, normalize, two, validId} from './model.js?v=reading-batch-1';
 import {markdownFragment, countWords} from './markdown.js';
-import {esc} from './ui.js?v=shared-library-1';
-import {maxUploadBytes} from './publisher.js?v=shared-library-1';
+import {esc} from './ui.js?v=reading-batch-1';
+import {maxUploadBytes} from './publisher.js?v=reading-batch-1';
 import {changesFor, episodeDraft, episodeFields, episodeInput, storyFields, storyInput, storyStatuses,
-  structureEntries, structureFields, structureInput, structureLabels} from './edit-data.js?v=shared-library-1';
+  structureEntries, structureFields, structureInput, structureLabels} from './edit-data.js?v=reading-batch-1';
 
 const input = (form, name) => form.elements.namedItem(name);
 const option = (value, title) => `<option value="${esc(value)}">${esc(title)}</option>`;

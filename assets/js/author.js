@@ -1,12 +1,13 @@
 import {loadCatalog, loadNovel, loadSeriesIndex, indexCatalog, episodeFile, episodeUrl, two,
-  currentSeries, chapterDirectory, imageFile} from './model.js?v=uv-library';
+  currentSeries, chapterDirectory, imageFile} from './model.js?v=reading-batch-1';
 import {markdownFragment, countWords} from './markdown.js';
-import {esc, icon, showError, main} from './ui.js?v=shared-library-1';
+import {esc, icon, showError, main} from './ui.js?v=reading-batch-1';
 import {appendEpisode, github, githubPublisher, groupIn, maxUploadBytes, onPublicPages, owner,
-  prepareEpisode, prepareSeries, suggestedId, tokenSetup} from './publisher.js?v=shared-library-1';
+  prepareEpisode, prepareSeries, suggestedId, tokenSetup} from './publisher.js?v=reading-batch-1';
 import {artworkFields, bindArtwork} from './artwork.js?v=series-artwork';
 import {authorPage, storyPage} from './series-links.js';
-import {editingForms, bindEditing} from './author-edit.js?v=shared-library-1';
+import {editingForms, bindEditing} from './author-edit.js?v=reading-batch-1';
+import {batchUploadForm, bindBatchUpload} from './author-batch.js?v=reading-batch-1';
 
 const tokenKey = 'karashi-chronicles:github-author';
 const numberFormat = new Intl.NumberFormat('vi');
@@ -59,6 +60,7 @@ try {
   let watchSequence = 0;
   let seriesWatch = 0;
   let editing;
+  let batch;
 
   main.innerHTML = `<section class="shell page-section manage-workspace">
     <a class="text-link manage-back" href="author.html">Danh sách quản lý truyện</a>
@@ -105,6 +107,7 @@ try {
         </form>
       </details>
       <div class="manage-editors" ${createOnly ? 'hidden' : ''}>
+      ${batchUploadForm}
       ${editingForms}
       <details class="author-settings author-advanced">
         <summary><strong>Đổi ảnh truyện</strong> <span id="artwork-story-title">${esc(book.title)}</span></summary>
@@ -255,6 +258,7 @@ try {
       renderGroups();
       renderParts();
       editing?.refresh();
+      batch?.refresh();
     } catch (error) {
       sessionToken('');
       connectionMessage.textContent = error.message;
@@ -405,6 +409,7 @@ try {
       const result = await client.publish(source);
       base = result.catalog;
       editing?.refresh();
+      batch?.refresh();
       showStatus('Đã lưu lên GitHub. Đang đợi GitHub Pages cập nhật…', true);
       addLink('Xem commit', github + '/commit/' + result.sha);
       addLink('Tiến trình deploy', github + '/actions');
@@ -463,7 +468,7 @@ try {
 
   const seriesSelect = document.querySelector('#editor-series');
   seriesSelect.addEventListener('change', () => {
-    if (publishing || savingStructure || ((field('title').value || field('markdown').value || editing?.dirty()) &&
+    if (publishing || savingStructure || ((field('title').value || field('markdown').value || editing?.dirty() || batch?.dirty()) &&
         !window.confirm('Chuyển truyện và bỏ nội dung chưa lưu?'))) {
       seriesSelect.value = currentSeries;
       return;
@@ -493,7 +498,7 @@ try {
   }
   partSelect.addEventListener('change', updatePartInput);
 
-  function bindStructure(editor, save) {
+  function bindStructure(editor, save, afterSave) {
     const status = [...editor.querySelectorAll('.form-message')].at(-1);
     editor.addEventListener('submit', async event => {
       event.preventDefault();
@@ -525,6 +530,7 @@ try {
         for (const control of controls) control.disabled = false;
         if (editor === arcForm) updatePartInput();
         savingStructure = disconnect.disabled = false;
+        afterSave?.();
       }
     });
   }
@@ -593,7 +599,20 @@ try {
       refreshIdentity();
     }
     editing?.refresh();
+    batch?.refresh();
     status.textContent = 'Đã thêm ARC vào truyện. Bạn có thể soạn tập ngay.';
+  });
+
+  batch = bindBatchUpload({
+    getCatalog: () => base, getClient: () => client, bindSave: bindStructure, addLink: structureLink, today,
+    canChange: () => !publishing && !savingStructure,
+    updateCatalog(catalog) {
+      base = catalog;
+      renderParts();
+      renderGroups();
+      editing?.refresh();
+      batch?.refresh();
+    }
   });
 
   editing = bindEditing({
@@ -604,6 +623,7 @@ try {
       renderParts();
       renderGroups();
       editing?.refresh();
+      batch?.refresh();
     },
     updateBook(novel) {
       book.title = novel.title;

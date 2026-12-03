@@ -1,6 +1,6 @@
 import {indexCatalog, validId, validDate, two, root, currentSeries, validSeries, defaultSeries,
-  catalogPath, novelPath, seriesIndexPath, validateSeriesIndex, chapterDirectory, normalize} from './model.js?v=uv-library';
-import {applyChanges, editStructure, editEpisode, storyFields, storyInput} from './edit-data.js?v=shared-library-1';
+  catalogPath, novelPath, seriesIndexPath, validateSeriesIndex, chapterDirectory, normalize} from './model.js?v=reading-batch-1';
+import {applyChanges, editStructure, editEpisode, storyFields, storyInput} from './edit-data.js?v=reading-batch-1';
 
 export const owner = 'bichdaynekilo8n8';
 const repository = 'karashi-chronicles';
@@ -8,6 +8,8 @@ const api = 'https://api.github.com';
 const repo = '/repos/' + owner + '/' + repository;
 export const github = 'https://github.com/' + owner + '/' + repository;
 export const maxUploadBytes = 2 * 1024 * 1024;
+export const maxBatchFiles = 20;
+export const maxBatchBytes = 6 * 1024 * 1024;
 export const tokenSetup = 'https://github.com/settings/personal-access-tokens/new?' + new URLSearchParams({
   name: 'Thu vien Truyen UV', target_name: owner, expires_in: '30', contents: 'write'
 });
@@ -60,20 +62,33 @@ function sameEpisode(stored, episode, source) {
     Object.keys(episode).every(key => episode[key] === stored[key]);
 }
 
-export function appendEpisode(data, source) {
+export function appendEpisodes(data, sources, publishedAt) {
   const copy = structuredClone(data);
-  const group = groupIn(copy, source.kind, source.group);
-  if (!group) throw new Error('ARC hoặc nhóm đã thay đổi. Hãy tải lại trang và chọn lại.');
   const index = indexCatalog(copy);
-  if (index.byId.has(source.episode.id)) throw new Error('ID tập đã tồn tại. Hãy kiểm tra số tập hoặc đổi ID.');
-  if (group.episodes.some(item => item.number === source.episode.number)) {
-    throw new Error('Số tập đã tồn tại trong ARC hoặc nhóm này. Hãy chọn số tập khác.');
+  const occupied = new Set([...index.byId.values()].map(episode => episode.file));
+  const ids = new Set(index.byId.keys());
+  const touched = new Set();
+  for (const source of sources) {
+    const {episode} = source;
+    const group = groupIn(copy, source.kind, source.group);
+    if (!group) throw new Error('ARC hoặc nhóm đã thay đổi. Hãy tải lại trang và chọn lại.');
+    if (ids.has(episode.id) || occupied.has(episode.file)) {
+      throw new Error('ID hoặc tệp của “' + episode.title + '” đã tồn tại. Hãy kiểm tra số tập hoặc ID.');
+    }
+    if (group.episodes.some(item => item.number === episode.number)) {
+      throw new Error('Số tập ' + episode.number + ' đã có trong ARC hoặc nhóm này.');
+    }
+    const record = publishedAt ? {...episode, publishedAt} : episode;
+    group.episodes.push(record);
+    touched.add(group);
+    ids.add(episode.id);
+    occupied.add(episode.file);
   }
-  group.episodes.push(source.episode);
-  group.episodes.sort((a, b) => a.number - b.number);
-  indexCatalog(copy);
-  return copy;
+  for (const group of touched) group.episodes.sort((a, b) => a.number - b.number);
+  return indexCatalog(copy);
 }
+
+export const appendEpisode = (data, source) => appendEpisodes(data, [source]).data;
 
 const jsonText = data => JSON.stringify(data, null, 2) + '\n';
 const getNumber = entries => entries.reduce((greatest, entry) => Math.max(greatest, entry.number), 0) + 1;
@@ -216,21 +231,43 @@ export function githubPublisher(token, request = fetch) {
     throw new Error('Nhánh main thay đổi liên tục. Hãy thử lại để dùng dữ liệu mới nhất.');
   }
 
-  function publish(source) {
-    const {episode, markdown, series} = source;
-    if (episode.status !== 'published') throw new Error('Hãy chọn Đã xuất bản để đăng lên GitHub.');
+  function publishBatch(sources) {
+    const series = sources[0]?.series;
+    if (!sources.length || sources.length > maxBatchFiles || !validSeries(series) ||
+        sources.some(source => source.series !== series || source.episode.status !== 'published')) {
+      throw new Error('Chọn từ 1 đến ' + maxBatchFiles + ' tập đã sẵn sàng xuất bản của cùng một truyện.');
+    }
+    if (sources.reduce((total, source) => total + encoder.encode(source.markdown).byteLength, 0) > maxBatchBytes) {
+      throw new Error('Tổng nội dung mỗi lượt đăng cần tối đa 6 MB.');
+    }
+    if (new Set(sources.map(source => source.episode.id)).size !== sources.length) {
+      throw new Error('Có nhiều tập dùng chung ID. Hãy kiểm tra số tập.');
+    }
+    const publishedAt = new Date().toISOString();
     return branchChange(async sha => {
       const current = await catalog(sha, series);
-      const stored = current.byId.get(episode.id);
-      if (sameEpisode(stored, episode, source) && (await file(episode.file, sha, true)) === markdown) {
-        return {catalog: current};
-      }
-      const output = appendEpisode(current.data, source);
-      if (await isExistingFile(episode.file, sha)) throw new Error('Tệp Markdown đã tồn tại. Hãy chọn một ID khác.');
-      return {catalog: indexCatalog(output), message: 'Publish ' + series + ' / ' + episode.id,
-        items: [[catalogPath(series), jsonText(output)], [episode.file, markdown]]};
+      const remaining = await Promise.all(sources.map(async source => {
+        const {episode, markdown} = source;
+        const stored = current.byId.get(episode.id);
+        if (sameEpisode(stored, episode, source) && await file(episode.file, sha, true) === markdown) return null;
+        return source;
+      }));
+      const pending = remaining.filter(Boolean);
+      if (!pending.length) return {catalog: current};
+      const output = appendEpisodes(current.data, pending, publishedAt);
+      await Promise.all(pending.map(async ({episode}) => {
+        if (await isExistingFile(episode.file, sha)) {
+          throw new Error('Tệp Markdown của “' + episode.title + '” đã tồn tại. Hãy đổi số tập hoặc ID.');
+        }
+      }));
+      const message = sources.length === 1 ? 'Publish ' + series + ' / ' + pending[0].episode.id :
+        'Publish ' + pending.length + ' episodes of ' + series;
+      return {catalog: output, message, items: [[catalogPath(series), jsonText(output.data)],
+        ...pending.map(({episode, markdown}) => [episode.file, markdown])]};
     });
   }
+
+  const publish = source => publishBatch([source]);
 
   async function artworkBlobs(series, artwork) {
     if (!validSeries(series)) throw new Error('Truyện không hợp lệ.');
@@ -379,7 +416,7 @@ export function githubPublisher(token, request = fetch) {
     });
   }
 
-  return {authenticate, publish, createSeries, createArc, updateArtwork, updateStory,
+  return {authenticate, publish, publishBatch, createSeries, createArc, updateArtwork, updateStory,
     createExtraGroup, updateStructure, readEpisode, updateEpisode};
 }
 

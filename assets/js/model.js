@@ -29,6 +29,7 @@ export const statusLabels = { published: 'Đã xuất bản', draft: 'Bản nhá
 export const inOrder = entries => [...entries].sort((a, b) => a.number - b.number);
 export const newestFirst = (a, b) => b.updated.localeCompare(a.updated);
 export const isPublished = episode => episode.status === 'published';
+export const publicationTime = episode => episode.publishedAt ?? episode.updated + 'T00:00:00.000Z';
 export const formatDate = value => new Intl.DateTimeFormat('vi-VN', {dateStyle: 'medium', timeZone: 'UTC'})
   .format(new Date(value + 'T00:00:00Z'));
 
@@ -77,7 +78,9 @@ export function indexCatalog(data) {
   function addEpisodes(entries, context, target) {
     for (const episode of validateEntries(entries, context.arc?.id || context.group?.id || 'bản mẫu')) {
       useId(episode.id);
-      requireData(validDate(episode.updated) && episodeFile(episode.file) &&
+      requireData(validDate(episode.updated) && (episode.publishedAt === undefined ||
+        (typeof episode.publishedAt === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(episode.publishedAt) &&
+          Number.isFinite(Date.parse(episode.publishedAt)))) && episodeFile(episode.file) &&
         (context.kind === 'sample' ? episode.status === 'sample' :
           ['published', 'draft'].includes(episode.status)), 'Ngày, tệp hoặc trạng thái không hợp lệ của ' + episode.id + '.');
       requireData(!paths.has(episode.file), 'Trùng đường dẫn Markdown của ' + episode.id + '.');
@@ -178,7 +181,8 @@ export const readingState = (series = currentSeries) =>
 export function saveReading(id, patch, activate = false) {
   const state = readingState();
   const episodes = {...state.episodes, [id]: {...state.episodes?.[id], ...patch}};
-  return saveState(readingKey(currentSeries), {last: activate ? id : state.last, episodes});
+  return saveState(readingKey(currentSeries), {...state, episodes,
+    ...(activate ? {last: id, lastOpenedAt: Date.now()} : {})});
 }
 
 export function savedSeries() {

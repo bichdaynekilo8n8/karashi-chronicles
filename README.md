@@ -43,7 +43,7 @@ Tham khảo [tài liệu GitHub Pages](https://docs.github.com/en/pages/getting-
 
 ## Thư viện nhiều truyện UV
 
-Mở **Thư viện** để tìm theo truyện, anime hoặc thể loại. Có thể lưu truyện vào tủ và mở tập đọc gần nhất trên trình duyệt đang dùng. Trên trang đọc, nút **In tập hoặc lưu PDF** mở hộp thoại in của trình duyệt.
+Mở **Thư viện** để tìm theo truyện, anime hoặc thể loại. Có thể lưu truyện vào tủ, mở mục **Đọc tiếp** theo tiến độ và xem **Tập mới cập nhật** của toàn thư viện. Trình đọc có nút **Chọn tập** để nhảy sang ARC khác. Trên trang đọc, nút **In tập hoặc lưu PDF** mở hộp thoại in của trình duyệt.
 
 Vào **Quản lý truyện**, chọn bộ cần chỉnh sửa và kết nối GitHub. Có thể sửa thông tin và ảnh truyện, đổi tên phần, ARC hoặc nhóm ngoại truyện, sửa tiêu đề và Markdown của tập đã đăng, chuyển tập sang ARC hoặc nhóm cùng loại, hoặc ẩn và hiện lại tập. Tập đã sửa giữ nguyên ID và đường dẫn Markdown. Các thay đổi sẽ xuất hiện trên trang công khai sau khi GitHub Pages triển khai.
 
@@ -60,6 +60,10 @@ Karashi Chronicles dùng nguyên các tệp hiện có trong `data/` và `novels
 5. Bấm **Upload lên GitHub**. Tập và mục lục được cập nhật trong cùng một commit. Trang báo khi cả hai tệp đã có trên GitHub Pages và hiện **Mở tập truyện**.
 
 Trong **Chi tiết tập**, bạn có thể sửa số tập, ID và ngày, hoặc tải riêng tệp Markdown để lưu bản nháp. Mã truy cập cấp quyền ghi vào repo công khai. Các lần đăng thành công đều đưa nội dung lên nhánh `main`.
+
+Để đăng một loạt tập, mở **Đăng nhiều tập** trong trang quản lý, chọn ARC hoặc nhóm ngoại truyện rồi chọn các tệp Markdown. Trang sắp tệp theo tên, gợi ý tiêu đề và số tập. Kiểm tra danh sách, sửa các mục cần thiết rồi bấm **Đăng tất cả tập**. Một lượt hỗ trợ tối đa 20 tệp, tổng cộng 6 MB và dưới 2 MB mỗi tập. Markdown và mục lục được lưu trong cùng một commit.
+
+Tập mới đăng ghi thời điểm xuất bản vào `publishedAt`. Tập cũ dùng ngày hiện có làm mốc cho tới lần sửa đầu tiên. Bảng tập mới dựa vào mốc xuất bản để chỉnh sửa nội dung không làm thay đổi thứ tự cập nhật.
 
 ## Sửa mục lục bằng tay
 

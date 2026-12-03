@@ -1,5 +1,5 @@
-import {imageFile} from './model.js?v=uv-library';
-import {esc} from './ui.js?v=uv-library';
+import {imageFile} from './model.js?v=reading-batch-1';
+import {esc} from './ui.js?v=reading-batch-1';
 
 export const artworkSlots = {
   cover: {title: 'Ảnh đại diện', width: 600, height: 800, ratio: '3:4'},

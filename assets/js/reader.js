@@ -1,7 +1,8 @@
 import {loadCatalog, loadEpisode, validId, episodeFile, episodeUrl, readingState, saveReading, settings,
-  saveState, isPublished, two, formatDate, seriesPage, currentSeries, loadNovel, imageFile} from './model.js?v=uv-library';
-import {esc, icon, main, showError} from './ui.js?v=shared-library-1';
+  saveState, isPublished, two, formatDate, seriesPage, currentSeries, loadNovel, imageFile} from './model.js?v=reading-batch-1';
+import {esc, icon, main, showError} from './ui.js?v=reading-batch-1';
 import {markdownFragment, countWords} from './markdown.js';
+import {bindChapterPicker, chapterPickerDialog} from './chapter-picker.js?v=reading-batch-1';
 
 function navLink(episode, direction) {
   if (!episode) return '<span></span>';
@@ -73,6 +74,7 @@ try {
       <div class="reader-toolbar">
         <a href="${back}" class="text-link back-link">${icon('left')} ${episode.group ? 'Ngoại truyện' : 'Mục lục'}</a>
         <div class="reader-tools">
+          <button class="icon-button" id="open-chapter-picker" aria-haspopup="dialog" aria-label="Chọn tập" title="Chọn tập">${icon('list')}</button>
           <button class="icon-button" id="print-episode" aria-label="In tập hoặc lưu PDF" title="In tập hoặc lưu PDF">${icon('print')}</button>
           <button class="icon-button" id="bookmark" aria-label="Đánh dấu vị trí" title="Đánh dấu vị trí" aria-pressed="false">${icon('bookmark')}</button>
           <button class="icon-button" id="bookmark-jump" aria-label="Về vị trí đã đánh dấu" title="Về vị trí đã đánh dấu" hidden>${icon('clock')}</button>
@@ -107,6 +109,7 @@ try {
     </div>
     <button id="to-top" class="icon-button to-top" aria-label="Về đầu trang" title="Về đầu trang" hidden>${icon('up')}</button>
     <p class="sr-only" id="reader-notice" role="status"></p>
+    ${chapterPickerDialog}
     <dialog id="image-viewer" class="image-viewer" aria-label="Ảnh minh họa">
       <form method="dialog"><button class="icon-button" aria-label="Đóng ảnh">${icon('close')}</button></form>
       <img alt=""><p></p>
@@ -114,6 +117,7 @@ try {
 
   const story = document.querySelector('#story');
   story.append(fragment);
+  const chapterPicker = bindChapterPicker(index, id);
   const blocks = [...story.children];
   document.querySelector('#print-episode').addEventListener('click', () => window.print());
   const progressBar = document.querySelector('#reading-progress');
@@ -203,6 +207,10 @@ try {
   let moved = false;
   let changed = false;
   let completionEnabled = true;
+  function completionPatch(value) {
+    return !next && episode.kind !== 'sample' ? {completed: value, caughtUpAt: value ? new Date().toISOString() : null} :
+      {completed: value};
+  }
   function paint() {
     frame = 0;
     const {start, distance} = measure();
@@ -212,7 +220,7 @@ try {
     if (completionEnabled && moved && !completed && percent >= 0.995) {
       completed = true;
       displayReadingState();
-      saveReading(id, {completed: true});
+      saveReading(id, completionPatch(true));
     }
   }
   function storePosition() {
@@ -273,7 +281,7 @@ try {
   readButton.onclick = () => {
     completed = !completed;
     completionEnabled = completed;
-    showSaved(saveReading(id, {completed}), completed ? 'Đã đánh dấu đọc xong.' : 'Đã bỏ trạng thái đọc xong.');
+    showSaved(saveReading(id, completionPatch(completed)), completed ? 'Đã đánh dấu đọc xong.' : 'Đã bỏ trạng thái đọc xong.');
     displayReadingState();
   };
   focusButton.onclick = () => {
@@ -298,7 +306,7 @@ try {
   });
 
   window.addEventListener('keydown', event => {
-    if (event.defaultPrevented || viewer.open) return;
+    if (event.defaultPrevented || viewer.open || chapterPicker.open) return;
     if (event.key === 'Escape' && settingsMenu.open) {
       settingsMenu.open = false;
       settingsMenu.querySelector('summary').focus();

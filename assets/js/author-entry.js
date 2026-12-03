@@ -1,10 +1,10 @@
-import {loadSeriesIndex, loadNovel, imageFile} from './model.js?v=uv-library';
-import {main, esc, showError, icon} from './ui.js?v=shared-library-1';
+import {loadSeriesIndex, loadNovel, imageFile} from './model.js?v=reading-batch-1';
+import {main, esc, showError, icon} from './ui.js?v=reading-batch-1';
 import {authorPage, storyPage} from './series-links.js';
 
 const query = new URLSearchParams(location.search);
 if (query.has('series') || query.has('create') || query.has('edit')) {
-  await import('./author.js?v=shared-library-1');
+  await import('./author.js?v=reading-batch-1');
 } else try {
   const {series} = await loadSeriesIndex();
   const books = await Promise.all(series.map(async book => {

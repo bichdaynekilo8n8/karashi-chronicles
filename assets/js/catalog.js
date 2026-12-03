@@ -1,6 +1,6 @@
 import {storyPage} from './series-links.js';
-import {episodeUrl, inOrder, isPublished, loadCatalog, loadNovel, normalize, readingState, two, seriesPage, currentSeries} from './model.js?v=uv-library';
-import {esc, icon, main, showError, latest, episodeList, groupName} from './ui.js?v=shared-library-1';
+import {episodeUrl, inOrder, isPublished, loadCatalog, loadNovel, normalize, readingState, two, seriesPage, currentSeries} from './model.js?v=reading-batch-1';
+import {esc, icon, main, showError, latest, episodeList, groupName} from './ui.js?v=reading-batch-1';
 
 const params = new URLSearchParams(location.search);
 const batchSize = 40;
