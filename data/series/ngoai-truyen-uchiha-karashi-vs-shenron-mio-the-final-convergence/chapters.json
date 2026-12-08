@@ -6,7 +6,17 @@
       "id": "ngoai-truyen",
       "number": 1,
       "title": "Ngoại truyện",
-      "episodes": []
+      "episodes": [
+        {
+          "id": "ngoai-ngoai-truyen-tap-01",
+          "number": 1,
+          "title": "Uchiha Karashi VS Shenron Mio",
+          "updated": "2026-12-08",
+          "status": "published",
+          "file": "novels/series/ngoai-truyen-uchiha-karashi-vs-shenron-mio-the-final-convergence/extras/ngoai-ngoai-truyen-tap-01.md",
+          "publishedAt": "2026-12-08T08:36:49.624Z"
+        }
+      ]
     }
   ],
   "parts": [
