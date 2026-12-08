@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "examples": [],
+  "extras": [
+    {
+      "id": "ngoai-truyen",
+      "number": 1,
+      "title": "Ngoại truyện",
+      "episodes": []
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "number": 1,
+      "roman": "I",
+      "title": "PHẦN I – THE FINAL CONVERGENCE: CUỘC HỘI TỤ TUYỆT ĐỐI",
+      "summary": "",
+      "arcs": [
+        {
+          "id": "arc-01",
+          "number": 1,
+          "title": "ARC 01 – THE ENCOUNTER OF ABSOLUTES: CUỘC CHẠM TRÁN CỦA HAI TUYỆT ĐỐI",
+          "theme": "",
+          "summary": "",
+          "episodes": []
+        }
+      ]
+    }
+  ]
+}
