@@ -23,7 +23,17 @@
           "title": "ARC 01 – THE ENCOUNTER OF ABSOLUTES: CUỘC CHẠM TRÁN CỦA HAI TUYỆT ĐỐI",
           "theme": "",
           "summary": "",
-          "episodes": []
+          "episodes": [
+            {
+              "id": "arc-01-tap-01",
+              "number": 1,
+              "title": "Shenron vs Uchiha Karashi — Đại Chiến Hội Tụ Chung Cực",
+              "updated": "2026-12-08",
+              "status": "published",
+              "file": "novels/series/ngoai-truyen-uchiha-karashi-vs-shenron-mio-the-final-convergence/main/arc-01-tap-01.md",
+              "publishedAt": "2026-12-08T07:08:36.462Z"
+            }
+          ]
         }
       ]
     }
