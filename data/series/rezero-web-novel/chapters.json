@@ -26,6 +26,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-02.md",
           "sourcePage": 74
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-03",
+          "number": 3,
+          "title": "Triệu chứng nghiện",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T18:56:39.107Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-03.md",
+          "sourcePage": 75
         }
       ]
     }
