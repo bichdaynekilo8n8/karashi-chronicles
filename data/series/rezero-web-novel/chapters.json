@@ -1981,6 +1981,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-27.md",
               "sourcePage": 193
+            },
+            {
+              "id": "arc-04-tap-28",
+              "number": 28,
+              "title": "Chuyện bên chén trà",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T22:25:24.766Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-28.md",
+              "sourcePage": 194
             }
           ]
         }
