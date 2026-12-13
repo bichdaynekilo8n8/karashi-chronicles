@@ -1781,6 +1781,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-07.md",
               "sourcePage": 164
+            },
+            {
+              "id": "arc-15-tap-08",
+              "number": 8,
+              "title": "Quyết đấu với Ma Vương Bất Tử",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:36:47.076Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-08.md",
+              "sourcePage": 165
             }
           ]
         }
