@@ -1022,6 +1022,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-22.md",
               "sourcePage": 98
+            },
+            {
+              "id": "arc-03-tap-23",
+              "number": 23,
+              "title": "Kỵ sĩ tự xưng và kỵ sĩ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:59:56.037Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-23.md",
+              "sourcePage": 99
             }
           ]
         }
