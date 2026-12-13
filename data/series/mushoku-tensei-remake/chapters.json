@@ -228,6 +228,25 @@
               "sourcePage": 21
             }
           ]
+        },
+        {
+          "id": "arc-03",
+          "number": 3,
+          "title": "Làm quen với nghề mạo hiểm giả",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-03-tap-01",
+              "number": 1,
+              "title": "Kẻ lừa đảo tự xưng là thần",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T13:36:13.491Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-03-tap-01.md",
+              "sourcePage": 23
+            }
+          ]
         }
       ]
     }
