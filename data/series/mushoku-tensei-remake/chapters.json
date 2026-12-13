@@ -2049,6 +2049,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-17-tap-09.md",
               "sourcePage": 189
+            },
+            {
+              "id": "arc-17-tap-10",
+              "number": 10,
+              "title": "Trước khi đến Vương quốc Asura",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:14:37.864Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-17-tap-10.md",
+              "sourcePage": 190
             }
           ]
         }
