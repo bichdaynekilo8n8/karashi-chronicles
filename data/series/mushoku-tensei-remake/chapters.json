@@ -702,6 +702,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-06-tap-09.md",
               "sourcePage": 66
+            },
+            {
+              "id": "arc-06-tap-10",
+              "number": 10,
+              "title": "Khoảng trống trong lòng",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:09:51.099Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-06-tap-10.md",
+              "sourcePage": 67
             }
           ]
         }
