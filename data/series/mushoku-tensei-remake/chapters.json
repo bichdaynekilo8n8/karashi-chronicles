@@ -1721,6 +1721,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-01.md",
               "sourcePage": 158
+            },
+            {
+              "id": "arc-15-tap-02",
+              "number": 2,
+              "title": "Yết kiến Perugius",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:17:06.713Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-02.md",
+              "sourcePage": 159
             }
           ]
         }
