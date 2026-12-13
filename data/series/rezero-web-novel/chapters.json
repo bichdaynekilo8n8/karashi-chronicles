@@ -842,6 +842,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-04.md",
               "sourcePage": 80
+            },
+            {
+              "id": "arc-03-tap-05",
+              "number": 5,
+              "title": "Khi lời hứa được thực hiện",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:00:55.544Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-05.md",
+              "sourcePage": 81
             }
           ]
         }
