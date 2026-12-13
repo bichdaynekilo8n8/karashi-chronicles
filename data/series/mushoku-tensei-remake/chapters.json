@@ -2873,6 +2873,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-23-tap-06.md",
               "sourcePage": 266
+            },
+            {
+              "id": "arc-23-tap-07",
+              "number": 7,
+              "title": "Thiên tài",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:39:30.345Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-23-tap-07.md",
+              "sourcePage": 267
             }
           ]
         }
