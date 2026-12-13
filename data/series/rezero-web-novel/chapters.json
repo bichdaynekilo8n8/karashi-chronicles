@@ -493,6 +493,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-22.md",
               "sourcePage": 46
+            },
+            {
+              "id": "arc-02-tap-23",
+              "number": 23,
+              "title": "Khế ước tạm thời",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:03:16.157Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-23.md",
+              "sourcePage": 47
             }
           ]
         }
