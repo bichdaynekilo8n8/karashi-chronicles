@@ -223,6 +223,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-01-tap-20.md",
               "sourcePage": 20
+            },
+            {
+              "id": "arc-01-tap-21",
+              "number": 21,
+              "title": "Dàn diễn viên đã đông đủ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:28:25.792Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-01-tap-21.md",
+              "sourcePage": 21
             }
           ]
         }
