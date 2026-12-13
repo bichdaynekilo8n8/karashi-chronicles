@@ -992,6 +992,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-19.md",
               "sourcePage": 95
+            },
+            {
+              "id": "arc-03-tap-20",
+              "number": 20,
+              "title": "Kỵ sĩ tự xưng Natsuki Subaru",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:58:26.580Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-20.md",
+              "sourcePage": 96
             }
           ]
         }
