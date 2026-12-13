@@ -1107,6 +1107,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-10-tap-01.md",
               "sourcePage": 102
+            },
+            {
+              "id": "arc-10-tap-02",
+              "number": 2,
+              "title": "Những thứ cần chuẩn bị trước khi cưới – Phần sau",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:07:43.959Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-10-tap-02.md",
+              "sourcePage": 103
             }
           ]
         }
