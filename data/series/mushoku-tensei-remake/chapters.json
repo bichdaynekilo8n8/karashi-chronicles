@@ -474,6 +474,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-04-tap-07.md",
               "sourcePage": 45
+            },
+            {
+              "id": "arc-04-tap-08",
+              "number": 8,
+              "title": "Cuộc sống thong thả ở làng Doldia (Phần 1)",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:06:16.654Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-04-tap-08.md",
+              "sourcePage": 46
             }
           ]
         }
