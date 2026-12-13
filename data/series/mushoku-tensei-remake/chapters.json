@@ -766,6 +766,34 @@
           ]
         }
       ]
+    },
+    {
+      "id": "part-3",
+      "number": 3,
+      "roman": "III",
+      "title": "THỜI THANH THIẾU NIÊN",
+      "summary": "",
+      "arcs": [
+        {
+          "id": "arc-07",
+          "number": 7,
+          "title": "Nhập học",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-07-tap-01",
+              "number": 1,
+              "title": "Mạo hiểm giả Vũng Lầy",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:12:28.057Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-07-tap-01.md",
+              "sourcePage": 73
+            }
+          ]
+        }
+      ]
     }
   ]
 }
