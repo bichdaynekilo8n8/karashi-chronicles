@@ -173,6 +173,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-01-tap-15.md",
               "sourcePage": 15
+            },
+            {
+              "id": "arc-01-tap-16",
+              "number": 16,
+              "title": "Người đàn ông mang danh Kiếm Thánh",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:25:27.005Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-01-tap-16.md",
+              "sourcePage": 16
             }
           ]
         }
