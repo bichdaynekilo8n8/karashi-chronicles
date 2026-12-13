@@ -124,6 +124,16 @@
           "status": "published",
           "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-12.md",
           "sourcePage": 145
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-13",
+          "number": 13,
+          "title": "Một Kiếm Vương mới ra đời",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T18:16:04.506Z",
+          "status": "published",
+          "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-13.md",
+          "sourcePage": 157
         }
       ]
     }
