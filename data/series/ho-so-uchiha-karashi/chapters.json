@@ -1,0 +1,2466 @@
+{
+  "version": 1,
+  "parts": [
+    {
+      "id": "hsuk-part-1",
+      "number": 1,
+      "roman": "I",
+      "title": "Arc 1–30",
+      "summary": "",
+      "arcs": [
+        {
+          "id": "hsuk-arc-001",
+          "number": 1,
+          "title": "Câu 1 – Thiết lập chính thức",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-001-full",
+              "number": 1,
+              "title": "Câu 1 – Thiết lập chính thức",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-001.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-002",
+          "number": 2,
+          "title": "Câu 2 – Thiết lập chính thức: Uchiha Koutarou",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-002-full",
+              "number": 1,
+              "title": "Câu 2 – Thiết lập chính thức: Uchiha Koutarou",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-002.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-003",
+          "number": 3,
+          "title": "Câu 3 – Thiết lập chính thức: Uchiha Akane",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-003-full",
+              "number": 1,
+              "title": "Câu 3 – Thiết lập chính thức: Uchiha Akane",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-003.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-004",
+          "number": 4,
+          "title": "Câu 4 – Thiết lập chính thức: Anh chị em ruột",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-004-full",
+              "number": 1,
+              "title": "Câu 4 – Thiết lập chính thức: Anh chị em ruột",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-004.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-005",
+          "number": 5,
+          "title": "Câu 5 – Thiết lập chính thức: Bi kịch gia tộc Uchiha",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-005-full",
+              "number": 1,
+              "title": "Câu 5 – Thiết lập chính thức: Bi kịch gia tộc Uchiha",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-005.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-006",
+          "number": 6,
+          "title": "Câu 6 – Thiết lập chính thức: Tuổi thơ và cuộc gặp gỡ Naruto",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-006-full",
+              "number": 1,
+              "title": "Câu 6 – Thiết lập chính thức: Tuổi thơ và cuộc gặp gỡ Naruto",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-006.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-007",
+          "number": 7,
+          "title": "Câu 7 – Thiết lập chính thức: Mối quan hệ với Itachi, Shisui và Sasuke",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-007-full",
+              "number": 1,
+              "title": "Câu 7 – Thiết lập chính thức: Mối quan hệ với Itachi, Shisui và Sasuke",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-007.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-008",
+          "number": 8,
+          "title": "Câu 8 – Thiết lập chính thức: Địa vị trong gia tộc Uchiha",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-008-full",
+              "number": 1,
+              "title": "Câu 8 – Thiết lập chính thức: Địa vị trong gia tộc Uchiha",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-008.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-009",
+          "number": 9,
+          "title": "Câu 9 – Thiết lập chính thức: Ước mơ và lý tưởng sống",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-009-full",
+              "number": 1,
+              "title": "Câu 9 – Thiết lập chính thức: Ước mơ và lý tưởng sống",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-009.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-010",
+          "number": 10,
+          "title": "Câu 10 – Thiết lập chính thức: Sự thay đổi sau bi kịch",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-010-full",
+              "number": 1,
+              "title": "Câu 10 – Thiết lập chính thức: Sự thay đổi sau bi kịch",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-010.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-011",
+          "number": 11,
+          "title": "Câu 11 – Thiết lập chính thức: Hokage Đệ Tam và bí mật cuộc thảm sát",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-011-full",
+              "number": 1,
+              "title": "Câu 11 – Thiết lập chính thức: Hokage Đệ Tam và bí mật cuộc thảm sát",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-011.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-012",
+          "number": 12,
+          "title": "Câu 12 – Thiết lập chính thức: Mái nhà của ba anh em",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-012-full",
+              "number": 1,
+              "title": "Câu 12 – Thiết lập chính thức: Mái nhà của ba anh em",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-012.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-013",
+          "number": 13,
+          "title": "Câu 13 – Thiết lập chính thức: Cuộc gặp gỡ định mệnh với Roxy Migurdia",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-013-full",
+              "number": 1,
+              "title": "Câu 13 – Thiết lập chính thức: Cuộc gặp gỡ định mệnh với Roxy Migurdia",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-013.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-014",
+          "number": 14,
+          "title": "Câu 14.1 – Thiết lập chính thức: Đội của Karashi",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-014-full",
+              "number": 1,
+              "title": "Câu 14.1 – Thiết lập chính thức: Đội của Karashi",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-014.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-015",
+          "number": 15,
+          "title": "Câu 15 – Thiết lập chính thức: Sức mạnh Vĩ thú",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-015-full",
+              "number": 1,
+              "title": "Câu 15 – Thiết lập chính thức: Sức mạnh Vĩ thú",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-015.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-016",
+          "number": 16,
+          "title": "Câu 16 – Thiết lập chính thức: Vai trò của Karashi trong Naruto Classic",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-016-full",
+              "number": 1,
+              "title": "Câu 16 – Thiết lập chính thức: Vai trò của Karashi trong Naruto Classic",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-016.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-017",
+          "number": 17,
+          "title": "Câu 17.1 – Kỳ thi Chūnin: Cơn thịnh nộ của Uchiha Karashi",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-017-full",
+              "number": 1,
+              "title": "Câu 17.1 – Kỳ thi Chūnin: Cơn thịnh nộ của Uchiha Karashi",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-017.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-018",
+          "number": 18,
+          "title": "Câu 18 – Cuộc tái ngộ sau năm năm: Karashi đối đầu Itachi và Kisame",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-018-full",
+              "number": 1,
+              "title": "Câu 18 – Cuộc tái ngộ sau năm năm: Karashi đối đầu Itachi và Kisame",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-018.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-019",
+          "number": 19,
+          "title": "Câu 19 – Ngã rẽ của hai anh em Uchiha",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-019-full",
+              "number": 1,
+              "title": "Câu 19 – Ngã rẽ của hai anh em Uchiha",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-019.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-020",
+          "number": 20,
+          "title": "Câu 20 – Khép lại quá khứ, bắt đầu hành trình mới",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-020-full",
+              "number": 1,
+              "title": "Câu 20 – Khép lại quá khứ, bắt đầu hành trình mới",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-020.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-021",
+          "number": 21,
+          "title": "ARC 21 – Hành trình qua Ngũ Đại Quốc",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-021-full",
+              "number": 1,
+              "title": "ARC 21 – Hành trình qua Ngũ Đại Quốc",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-021.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-022",
+          "number": 22,
+          "title": "ARC 22 – Sự trở về của Vạn Thuật Kính Ảnh",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-022-full",
+              "number": 1,
+              "title": "ARC 22 – Sự trở về của Vạn Thuật Kính Ảnh",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-022.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-023",
+          "number": 23,
+          "title": "ARC 23 – Những lá thư chưa từng được hồi đáp",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-023-full",
+              "number": 1,
+              "title": "ARC 23 – Những lá thư chưa từng được hồi đáp",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-023.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-024",
+          "number": 24,
+          "title": "ARC 24 – Hội nghị tình báo: Mối đe dọa mang tên Akatsuki",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-024-full",
+              "number": 1,
+              "title": "ARC 24 – Hội nghị tình báo: Mối đe dọa mang tên Akatsuki",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-024.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-025",
+          "number": 25,
+          "title": "ARC 25 – Huấn luyện Naruto",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-025-full",
+              "number": 1,
+              "title": "ARC 25 – Huấn luyện Naruto",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-025.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-026",
+          "number": 26,
+          "title": "ARC 26 – NGỌN LỬA Ý CHÍ: SỰ HY SINH CỦA ASUMA SARUTOBI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-026-full",
+              "number": 1,
+              "title": "ARC 26 – NGỌN LỬA Ý CHÍ: SỰ HY SINH CỦA ASUMA SARUTOBI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-026.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-027",
+          "number": 27,
+          "title": "ARC 27 – Lời hứa của người đã khuất",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-027-full",
+              "number": 1,
+              "title": "ARC 27 – Lời hứa của người đã khuất",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-027.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-028",
+          "number": 28,
+          "title": "ARC 28 – Quân Vua và nước cờ cuối cùng",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-028-full",
+              "number": 1,
+              "title": "ARC 28 – Quân Vua và nước cờ cuối cùng",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-028.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-029",
+          "number": 29,
+          "title": "ARC 29 – DI NGUYỆN DƯỚI LÀN MƯA VŨ QUỐC",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-029-full",
+              "number": 1,
+              "title": "ARC 29 – DI NGUYỆN DƯỚI LÀN MƯA VŨ QUỐC",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-029.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-030",
+          "number": 30,
+          "title": "ARC 30 – PAIN ASSAULT: SỰ TRỞ LẠI CỦA UCHIHA KARASHI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-030-full",
+              "number": 1,
+              "title": "ARC 30 – PAIN ASSAULT: SỰ TRỞ LẠI CỦA UCHIHA KARASHI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-030.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsuk-part-2",
+      "number": 2,
+      "roman": "II",
+      "title": "Arc 31–60",
+      "summary": "",
+      "arcs": [
+        {
+          "id": "hsuk-arc-031",
+          "number": 31,
+          "title": "ARC 31 – Người anh hùng của làng Lá và sự thật về Rinnegan",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-031-full",
+              "number": 1,
+              "title": "ARC 31 – Người anh hùng của làng Lá và sự thật về Rinnegan",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-031.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-032",
+          "number": 32,
+          "title": "ARC 32 – Lời tiễn biệt người cha thứ hai",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-032-full",
+              "number": 1,
+              "title": "ARC 32 – Lời tiễn biệt người cha thứ hai",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-032.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-033",
+          "number": 33,
+          "title": "ARC 33 – Kẻ thù năm xưa và chiếc ghế Hokage",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-033-full",
+              "number": 1,
+              "title": "ARC 33 – Kẻ thù năm xưa và chiếc ghế Hokage",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-033.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-034",
+          "number": 34,
+          "title": "ARC 34 – Bóng tối dưới lòng Konoha",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-034-full",
+              "number": 1,
+              "title": "ARC 34 – Bóng tối dưới lòng Konoha",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-034.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-035",
+          "number": 35,
+          "title": "ARC 35 – Chiếc mặt nạ hoàn hảo: Thâm nhập Hội nghị Ngũ Kage",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-035-full",
+              "number": 1,
+              "title": "ARC 35 – Chiếc mặt nạ hoàn hảo: Thâm nhập Hội nghị Ngũ Kage",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-035.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-036",
+          "number": 36,
+          "title": "ARC 36 – Hội nghị Ngũ Kage: Con mắt bị đánh cắp",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-036-full",
+              "number": 1,
+              "title": "ARC 36 – Hội nghị Ngũ Kage: Con mắt bị đánh cắp",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-036.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-037",
+          "number": 37,
+          "title": "ARC 37 – Hai con đường trong bóng tối: Sasuke và Danzo",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-037-full",
+              "number": 1,
+              "title": "ARC 37 – Hai con đường trong bóng tối: Sasuke và Danzo",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-037.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-038",
+          "number": 38,
+          "title": "ARC 38 – Phán quyết của Uchiha: Kẻ không xứng đáng được tha thứ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-038-full",
+              "number": 1,
+              "title": "ARC 38 – Phán quyết của Uchiha: Kẻ không xứng đáng được tha thứ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-038.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-039",
+          "number": 39,
+          "title": "ARC 39 – CHIỀU KHÔNG GIAN KAMUI: PHÁN QUYẾT CỦA UCHIHA KARASHI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-039-full",
+              "number": 1,
+              "title": "ARC 39 – CHIỀU KHÔNG GIAN KAMUI: PHÁN QUYẾT CỦA UCHIHA KARASHI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-039.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-040",
+          "number": 40,
+          "title": "ARC 40 – SỰ SỤP ĐỔ CỦA ROOT: ÁNH SÁNG SAU BÓNG TỐI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-040-full",
+              "number": 1,
+              "title": "ARC 40 – SỰ SỤP ĐỔ CỦA ROOT: ÁNH SÁNG SAU BÓNG TỐI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-040.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-041",
+          "number": 41,
+          "title": "ARC 41 – SỰ THẬT ĐƯỢC PHƠI BÀY: BÓNG TỐI CỦA KONOHA",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-041-full",
+              "number": 1,
+              "title": "ARC 41 – SỰ THẬT ĐƯỢC PHƠI BÀY: BÓNG TỐI CỦA KONOHA",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-041.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-042",
+          "number": 42,
+          "title": "ARC 42 – TUYÊN CHIẾN: ĐẠI CHIẾN NINJA LẦN THỨ TƯ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-042-full",
+              "number": 1,
+              "title": "ARC 42 – TUYÊN CHIẾN: ĐẠI CHIẾN NINJA LẦN THỨ TƯ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-042.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-043",
+          "number": 43,
+          "title": "ARC 43 – KHOẢNG LẶNG TRƯỚC ĐẠI CHIẾN: CUỘC HỘI NGỘ TẠI LÀNG SƯƠNG MÙ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-043-full",
+              "number": 1,
+              "title": "ARC 43 – KHOẢNG LẶNG TRƯỚC ĐẠI CHIẾN: CUỘC HỘI NGỘ TẠI LÀNG SƯƠNG MÙ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-043.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-044",
+          "number": 44,
+          "title": "ARC 44 – ĐỘI Y TẾ ĐẶC NHIỆM: ROXY MIGURDIA TRÊN CHIẾN TRƯỜNG",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-044-full",
+              "number": 1,
+              "title": "ARC 44 – ĐỘI Y TẾ ĐẶC NHIỆM: ROXY MIGURDIA TRÊN CHIẾN TRƯỜNG",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-044.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-045",
+          "number": 45,
+          "title": "ARC 45 – BỆNH VIỆN DÃ CHIẾN CƠ ĐỘNG: ĐÔI TAY CỨU RỖI SINH MẠNG",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-045-full",
+              "number": 1,
+              "title": "ARC 45 – BỆNH VIỆN DÃ CHIẾN CƠ ĐỘNG: ĐÔI TAY CỨU RỖI SINH MẠNG",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-045.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-046",
+          "number": 46,
+          "title": "ARC 46 – NĂM LÀNG, MỘT LỜI THỀ: ĐỘI HỘ VỆ CỦA ROXY",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-046-full",
+              "number": 1,
+              "title": "ARC 46 – NĂM LÀNG, MỘT LỜI THỀ: ĐỘI HỘ VỆ CỦA ROXY",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-046.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-047",
+          "number": 47,
+          "title": "ARC 47 – GIỚI HẠN CUỐI CÙNG: SỰ TIẾN HÓA CỦA UCHIHA KARASHI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-047-full",
+              "number": 1,
+              "title": "ARC 47 – GIỚI HẠN CUỐI CÙNG: SỰ TIẾN HÓA CỦA UCHIHA KARASHI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-047.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-048",
+          "number": 48,
+          "title": "ARC 48 – QUÂN BÀI CUỐI CÙNG CỦA KONOHA",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-048-full",
+              "number": 1,
+              "title": "ARC 48 – QUÂN BÀI CUỐI CÙNG CỦA KONOHA",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-048.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-049",
+          "number": 49,
+          "title": "ARC 49 – ĐẠI CHIẾN NINJA LẦN THỨ TƯ CHÍNH THỨC BÙNG NỔ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-049-full",
+              "number": 1,
+              "title": "ARC 49 – ĐẠI CHIẾN NINJA LẦN THỨ TƯ CHÍNH THỨC BÙNG NỔ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-049.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-050",
+          "number": 50,
+          "title": "ARC 50 – LÁ THƯ GIỮA CHIẾN TRƯỜNG: NGƯỜI EM ĐANG CHỜ ĐỢI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-050-full",
+              "number": 1,
+              "title": "ARC 50 – LÁ THƯ GIỮA CHIẾN TRƯỜNG: NGƯỜI EM ĐANG CHỜ ĐỢI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-050.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-051",
+          "number": 51,
+          "title": "ARC 51 – KẺ MANG GƯƠNG MẶT NGƯỜI THƯƠNG",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-051-full",
+              "number": 1,
+              "title": "ARC 51 – KẺ MANG GƯƠNG MẶT NGƯỜI THƯƠNG",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-051.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-052",
+          "number": 52,
+          "title": "ARC 52 – CƠN THỊNH NỘ BỊ KÌM NÉN: SỨC MẠNH TRƯỚC GIỜ XUẤT THẾ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-052-full",
+              "number": 1,
+              "title": "ARC 52 – CƠN THỊNH NỘ BỊ KÌM NÉN: SỨC MẠNH TRƯỚC GIỜ XUẤT THẾ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-052.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-053",
+          "number": 53,
+          "title": "ARC 53 – SỨC MẠNH CỦA HUYỀN THOẠI: MADARA ĐÁNH BẠI NGŨ ĐẠI KAGE",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-053-full",
+              "number": 1,
+              "title": "ARC 53 – SỨC MẠNH CỦA HUYỀN THOẠI: MADARA ĐÁNH BẠI NGŨ ĐẠI KAGE",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-053.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-054",
+          "number": 54,
+          "title": "ARC 54 – NGƯỜI TRỞ VỀ TỪ HƯ KHÔNG: GIẢI CỨU NGŨ ĐẠI KAGE",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-054-full",
+              "number": 1,
+              "title": "ARC 54 – NGƯỜI TRỞ VỀ TỪ HƯ KHÔNG: GIẢI CỨU NGŨ ĐẠI KAGE",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-054.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-055",
+          "number": 55,
+          "title": "ARC 55 – UCHIHA KARASHI XUẤT THẾ: CUỘC GIẢI CỨU CỬU VĨ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-055-full",
+              "number": 1,
+              "title": "ARC 55 – UCHIHA KARASHI XUẤT THẾ: CUỘC GIẢI CỨU CỬU VĨ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-055.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-056",
+          "number": 56,
+          "title": "ARC 56 – Ý CHÍ HỎA CHÍ: CUỘC ĐỐI THOẠI GIỮA KARASHI VÀ HOKAGE ĐỆ NHỊ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-056-full",
+              "number": 1,
+              "title": "ARC 56 – Ý CHÍ HỎA CHÍ: CUỘC ĐỐI THOẠI GIỮA KARASHI VÀ HOKAGE ĐỆ NHỊ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-056.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-057",
+          "number": 57,
+          "title": "ARC 57 – SỰ LỰA CHỌN CỦA KURAMA: JINCHŪRIKI CỬU VĨ THỨ HAI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-057-full",
+              "number": 1,
+              "title": "ARC 57 – SỰ LỰA CHỌN CỦA KURAMA: JINCHŪRIKI CỬU VĨ THỨ HAI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-057.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-058",
+          "number": 58,
+          "title": "ARC 58 – SỰ RA ĐỜI CỦA LỤC ĐẠO OBITO: TRẬN CHIẾN VƯỢT GIỚI HẠN NHẪN GIẢ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-058-full",
+              "number": 1,
+              "title": "ARC 58 – SỰ RA ĐỜI CỦA LỤC ĐẠO OBITO: TRẬN CHIẾN VƯỢT GIỚI HẠN NHẪN GIẢ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-058.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-059",
+          "number": 59,
+          "title": "ARC 59 – VƯỢT QUA GIỚI HẠN: BÍ MẬT SỨC MẠNH LỤC ĐẠO",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-059-full",
+              "number": 1,
+              "title": "ARC 59 – VƯỢT QUA GIỚI HẠN: BÍ MẬT SỨC MẠNH LỤC ĐẠO",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-059.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-060",
+          "number": 60,
+          "title": "ARC 60 – LỤC ĐẠO MADARA: ĐẠI CHIẾN GIỮA HAI UCHIHA",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-060-full",
+              "number": 1,
+              "title": "ARC 60 – LỤC ĐẠO MADARA: ĐẠI CHIẾN GIỮA HAI UCHIHA",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-060.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsuk-part-3",
+      "number": 3,
+      "roman": "III",
+      "title": "Arc 61–90",
+      "summary": "",
+      "arcs": [
+        {
+          "id": "hsuk-arc-061",
+          "number": 61,
+          "title": "ARC 61 – BÁT MÔN ĐỘN GIÁP: NGỌN LỬA TUỔI TRẺ KHÔNG TẮT",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-061-full",
+              "number": 1,
+              "title": "ARC 61 – BÁT MÔN ĐỘN GIÁP: NGỌN LỬA TUỔI TRẺ KHÔNG TẮT",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-061.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-062",
+          "number": 62,
+          "title": "ARC 62 – GIÀNH LẠI SINH MỆNH TỪ TỬ MÔN",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-062-full",
+              "number": 1,
+              "title": "ARC 62 – GIÀNH LẠI SINH MỆNH TỪ TỬ MÔN",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-062.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-063",
+          "number": 63,
+          "title": "ARC 63 – LỤC ĐẠO TIÊN NHÂN VÀ BA NGƯỜI THỪA KẾ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-063-full",
+              "number": 1,
+              "title": "ARC 63 – LỤC ĐẠO TIÊN NHÂN VÀ BA NGƯỜI THỪA KẾ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-063.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-064",
+          "number": 64,
+          "title": "ARC 64 – CUỘC GẶP GỠ VỚI LỤC ĐẠO TIÊN NHÂN: CỘI NGUỒN CỦA CHAKRA",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-064-full",
+              "number": 1,
+              "title": "ARC 64 – CUỘC GẶP GỠ VỚI LỤC ĐẠO TIÊN NHÂN: CỘI NGUỒN CỦA CHAKRA",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-064.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-065",
+          "number": 65,
+          "title": "ARC 65 – TAM HÙNG LỤC ĐẠO: TRẬN CHIẾN LÀM RUNG CHUYỂN NHẪN GIỚI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-065-full",
+              "number": 1,
+              "title": "ARC 65 – TAM HÙNG LỤC ĐẠO: TRẬN CHIẾN LÀM RUNG CHUYỂN NHẪN GIỚI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-065.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-066",
+          "number": 66,
+          "title": "ARC 66 – MADARA HOÀN CHỈNH: SỰ TIẾN HÓA CỦA MỘT HUYỀN THOẠI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-066-full",
+              "number": 1,
+              "title": "ARC 66 – MADARA HOÀN CHỈNH: SỰ TIẾN HÓA CỦA MỘT HUYỀN THOẠI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-066.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-067",
+          "number": 67,
+          "title": "ARC 67 – SỰ SỤP ĐỔ CỦA LIÊN MINH NHẪN GIẢ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-067-full",
+              "number": 1,
+              "title": "ARC 67 – SỰ SỤP ĐỔ CỦA LIÊN MINH NHẪN GIẢ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-067.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-068",
+          "number": 68,
+          "title": "ARC 68 – HAI UCHIHA, HAI CON ĐƯỜNG",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-068-full",
+              "number": 1,
+              "title": "ARC 68 – HAI UCHIHA, HAI CON ĐƯỜNG",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-068.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-069",
+          "number": 69,
+          "title": "ARC 69 – VÔ HẠN NGUYỆT ĐỘC: THẾ GIỚI CHÌM TRONG GIẤC MƠ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-069-full",
+              "number": 1,
+              "title": "ARC 69 – VÔ HẠN NGUYỆT ĐỘC: THẾ GIỚI CHÌM TRONG GIẤC MƠ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-069.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-070",
+          "number": 70,
+          "title": "ARC 70 – SỰ PHẢN BỘI CỦA HẮC ZETSU: KẺ THAO TÚNG LỊCH SỬ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-070-full",
+              "number": 1,
+              "title": "ARC 70 – SỰ PHẢN BỘI CỦA HẮC ZETSU: KẺ THAO TÚNG LỊCH SỬ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-070.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-071",
+          "number": 71,
+          "title": "ARC 71 – ŌTSUTSUKI KAGUYA: SỰ TRỞ LẠI CỦA NỮ THẦN CHAKRA",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-071-full",
+              "number": 1,
+              "title": "ARC 71 – ŌTSUTSUKI KAGUYA: SỰ TRỞ LẠI CỦA NỮ THẦN CHAKRA",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-071.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-072",
+          "number": 72,
+          "title": "ARC 72 – ĐẠI CHIẾN XUYÊN KHÔNG GIAN: SINH TỬ VỚI NỮ THẦN CHAKRA",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-072-full",
+              "number": 1,
+              "title": "ARC 72 – ĐẠI CHIẾN XUYÊN KHÔNG GIAN: SINH TỬ VỚI NỮ THẦN CHAKRA",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-072.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-073",
+          "number": 73,
+          "title": "ARC 73 – NHỮNG NGƯỜI ĐỒNG ĐỘI KHÔNG THỂ THAY THẾ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-073-full",
+              "number": 1,
+              "title": "ARC 73 – NHỮNG NGƯỜI ĐỒNG ĐỘI KHÔNG THỂ THAY THẾ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-073.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-074",
+          "number": 74,
+          "title": "ARC 74 – KAGUYA GIẢI PHÓNG SỨC MẠNH THẬP VĨ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-074-full",
+              "number": 1,
+              "title": "ARC 74 – KAGUYA GIẢI PHÓNG SỨC MẠNH THẬP VĨ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-074.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-075",
+          "number": 75,
+          "title": "ARC 75 – UCHIHA OBITO: LỜI CHUỘC TỘI CUỐI CÙNG",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-075-full",
+              "number": 1,
+              "title": "ARC 75 – UCHIHA OBITO: LỜI CHUỘC TỘI CUỐI CÙNG",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-075.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-076",
+          "number": 76,
+          "title": "ARC 76 – KAKASHI HATAKE: SỨC MẠNH CUỐI CÙNG CỦA OBITO",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-076-full",
+              "number": 1,
+              "title": "ARC 76 – KAKASHI HATAKE: SỨC MẠNH CUỐI CÙNG CỦA OBITO",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-076.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-077",
+          "number": 77,
+          "title": "ARC 77 – TRẬN CHIẾN CUỐI CÙNG VỚI KAGUYA",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-077-full",
+              "number": 1,
+              "title": "ARC 77 – TRẬN CHIẾN CUỐI CÙNG VỚI KAGUYA",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-077.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-078",
+          "number": 78,
+          "title": "ARC 78 – DI SẢN CUỐI CÙNG CỦA UCHIHA MADARA",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-078-full",
+              "number": 1,
+              "title": "ARC 78 – DI SẢN CUỐI CÙNG CỦA UCHIHA MADARA",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-078.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-079",
+          "number": 79,
+          "title": "ARC 79 – LỜI THỈNH CẦU VỚI CHÍN VĨ THÚ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-079-full",
+              "number": 1,
+              "title": "ARC 79 – LỜI THỈNH CẦU VỚI CHÍN VĨ THÚ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-079.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-080",
+          "number": 80,
+          "title": "ARC 80 – SÁNG TẠO VẠN VẬT: SỰ RA ĐỜI CỦA THẬP VĨ SHINGETSU",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-080-full",
+              "number": 1,
+              "title": "ARC 80 – SÁNG TẠO VẠN VẬT: SỰ RA ĐỜI CỦA THẬP VĨ SHINGETSU",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-080.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-081",
+          "number": 81,
+          "title": "ARC 81 – CUỘC CÁCH MẠNG CỦA UCHIHA SASUKE",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-081-full",
+              "number": 1,
+              "title": "ARC 81 – CUỘC CÁCH MẠNG CỦA UCHIHA SASUKE",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-081.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-082",
+          "number": 82,
+          "title": "ARC 82 – THUNG LŨNG TẬN CÙNG: TRẬN CHIẾN CUỐI CÙNG CỦA NARUTO VÀ SASUKE",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-082-full",
+              "number": 1,
+              "title": "ARC 82 – THUNG LŨNG TẬN CÙNG: TRẬN CHIẾN CUỐI CÙNG CỦA NARUTO VÀ SASUKE",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-082.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-083",
+          "number": 83,
+          "title": "ARC 83 – CƠN THỊNH NỘ CỦA NGƯỜI ANH TRAI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-083-full",
+              "number": 1,
+              "title": "ARC 83 – CƠN THỊNH NỘ CỦA NGƯỜI ANH TRAI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-083.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-084",
+          "number": 84,
+          "title": "ARC 84 – BA ANH EM TRỞ VỀ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-084-full",
+              "number": 1,
+              "title": "ARC 84 – BA ANH EM TRỞ VỀ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-084.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-085",
+          "number": 85,
+          "title": "ARC 85 – NGƯỜI EM ĐÃ CHỜ ĐỢI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-085-full",
+              "number": 1,
+              "title": "ARC 85 – NGƯỜI EM ĐÃ CHỜ ĐỢI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-085.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-086",
+          "number": 86,
+          "title": "ARC 86 – GIẤC MƠ VÀ HIỆN THỰC",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-086-full",
+              "number": 1,
+              "title": "ARC 86 – GIẤC MƠ VÀ HIỆN THỰC",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-086.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-087",
+          "number": 87,
+          "title": "ARC 87 – SỰ CHIA TAY CỦA BỐN HOKAGE",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-087-full",
+              "number": 1,
+              "title": "ARC 87 – SỰ CHIA TAY CỦA BỐN HOKAGE",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-087.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-088",
+          "number": 88,
+          "title": "ARC 88 – BÌNH MINH SAU ĐẠI CHIẾN",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-088-full",
+              "number": 1,
+              "title": "ARC 88 – BÌNH MINH SAU ĐẠI CHIẾN",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-088.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-089",
+          "number": 89,
+          "title": "ARC 89 – TRỞ VỀ LÀNG LÁ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-089-full",
+              "number": 1,
+              "title": "ARC 89 – TRỞ VỀ LÀNG LÁ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-089.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-090",
+          "number": 90,
+          "title": "ARC 90 – TAM HÙNG LÀNG LÁ: NHỮNG NGƯỜI HÙNG CỦA THỜI ĐẠI MỚI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-090-full",
+              "number": 1,
+              "title": "ARC 90 – TAM HÙNG LÀNG LÁ: NHỮNG NGƯỜI HÙNG CỦA THỜI ĐẠI MỚI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-090.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsuk-part-4",
+      "number": 4,
+      "roman": "IV",
+      "title": "Arc 91–120",
+      "summary": "",
+      "arcs": [
+        {
+          "id": "hsuk-arc-091",
+          "number": 91,
+          "title": "ARC 91 – PHIÊN TÒA THẾ KỶ: DANZŌ SHIMURA",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-091-full",
+              "number": 1,
+              "title": "ARC 91 – PHIÊN TÒA THẾ KỶ: DANZŌ SHIMURA",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-091.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-092",
+          "number": 92,
+          "title": "ARC 92 – SỰ THẬT SAU TÁM NĂM",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-092-full",
+              "number": 1,
+              "title": "ARC 92 – SỰ THẬT SAU TÁM NĂM",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-092.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-093",
+          "number": 93,
+          "title": "ARC 93 – TRÁCH NHIỆM CỦA NHỮNG NGƯỜI CẦM QUYỀN",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-093-full",
+              "number": 1,
+              "title": "ARC 93 – TRÁCH NHIỆM CỦA NHỮNG NGƯỜI CẦM QUYỀN",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-093.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-094",
+          "number": 94,
+          "title": "ARC 94 – NGÀY KONOHA CÚI ĐẦU",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-094-full",
+              "number": 1,
+              "title": "ARC 94 – NGÀY KONOHA CÚI ĐẦU",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-094.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-095",
+          "number": 95,
+          "title": "ARC 95 – TỐI HẬU THƯ DÀNH CHO KONOHA",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-095-full",
+              "number": 1,
+              "title": "ARC 95 – TỐI HẬU THƯ DÀNH CHO KONOHA",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-095.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-096",
+          "number": 96,
+          "title": "ARC 96 – CUỘC CHẠY ĐUA VŨ TRANG TRONG BÓNG TỐI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-096-full",
+              "number": 1,
+              "title": "ARC 96 – CUỘC CHẠY ĐUA VŨ TRANG TRONG BÓNG TỐI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-096.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-097",
+          "number": 97,
+          "title": "ARC 97 – HIỆP ƯỚC KIỂM SOÁT VŨ TRANG NHẪN GIỚI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-097-full",
+              "number": 1,
+              "title": "ARC 97 – HIỆP ƯỚC KIỂM SOÁT VŨ TRANG NHẪN GIỚI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-097.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-098",
+          "number": 98,
+          "title": "ARC 98 – LÀNG MƯA: QUỐC GIA BỊ BỎ RƠI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-098-full",
+              "number": 1,
+              "title": "ARC 98 – LÀNG MƯA: QUỐC GIA BỊ BỎ RƠI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-098.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-099",
+          "number": 99,
+          "title": "ARC 99 – CUỘC TRANH GIÀNH QUYỀN LỰC TẠI VŨ QUỐC",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-099-full",
+              "number": 1,
+              "title": "ARC 99 – CUỘC TRANH GIÀNH QUYỀN LỰC TẠI VŨ QUỐC",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-099.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-100",
+          "number": 100,
+          "title": "ARC 100 – HÒA BÌNH KHÔNG THỂ ÁP ĐẶT",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-100-full",
+              "number": 1,
+              "title": "ARC 100 – HÒA BÌNH KHÔNG THỂ ÁP ĐẶT",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-100.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-101",
+          "number": 101,
+          "title": "ARC 101 – BÌNH MINH TRÊN VŨ QUỐC",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-101-full",
+              "number": 1,
+              "title": "ARC 101 – BÌNH MINH TRÊN VŨ QUỐC",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-101.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-102",
+          "number": 102,
+          "title": "ARC 102 – TIẾNG NÓI CỦA CÁC TIỂU QUỐC",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-102-full",
+              "number": 1,
+              "title": "ARC 102 – TIẾNG NÓI CỦA CÁC TIỂU QUỐC",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-102.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-103",
+          "number": 103,
+          "title": "ARC 103 – HỘI NGHỊ QUỐC TẾ ĐẦU TIÊN CỦA NHẪN GIỚI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-103-full",
+              "number": 1,
+              "title": "ARC 103 – HỘI NGHỊ QUỐC TẾ ĐẦU TIÊN CỦA NHẪN GIỚI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-103.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-104",
+          "number": 104,
+          "title": "ARC 104 – THÀNH LẬP LIÊN HIỆP NHẪN GIỚI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-104-full",
+              "number": 1,
+              "title": "ARC 104 – THÀNH LẬP LIÊN HIỆP NHẪN GIỚI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-104.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-105",
+          "number": 105,
+          "title": "ARC 105 – HIỆP ƯỚC THIẾT QUỐC",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-105-full",
+              "number": 1,
+              "title": "ARC 105 – HIỆP ƯỚC THIẾT QUỐC",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-105.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-106",
+          "number": 106,
+          "title": "ARC 106 – KHỦNG HOẢNG KINH TẾ HẬU CHIẾN",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-106-full",
+              "number": 1,
+              "title": "ARC 106 – KHỦNG HOẢNG KINH TẾ HẬU CHIẾN",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-106.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-107",
+          "number": 107,
+          "title": "ARC 107 – CUỘC CẢI CÁCH KINH TẾ LÀNG LÁ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-107-full",
+              "number": 1,
+              "title": "ARC 107 – CUỘC CẢI CÁCH KINH TẾ LÀNG LÁ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-107.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-108",
+          "number": 108,
+          "title": "ARC 108 – LIÊN MINH Y TẾ QUỐC TẾ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-108-full",
+              "number": 1,
+              "title": "ARC 108 – LIÊN MINH Y TẾ QUỐC TẾ",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-108.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-109",
+          "number": 109,
+          "title": "ARC 109 – CON ĐƯỜNG THƯƠNG MẠI NHẪN GIỚI",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-109-full",
+              "number": 1,
+              "title": "ARC 109 – CON ĐƯỜNG THƯƠNG MẠI NHẪN GIỚI",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-109.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-110",
+          "number": 110,
+          "title": "ARC 110 – BIẾN ĐỘNG TẠI HUYẾT NGỤC",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-110-full",
+              "number": 1,
+              "title": "ARC 110 – BIẾN ĐỘNG TẠI HUYẾT NGỤC",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-110.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-111",
+          "number": 111,
+          "title": "ARC 111 – VỤ ÁM SÁT ĐẠI DANH",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-111-full",
+              "number": 1,
+              "title": "ARC 111 – VỤ ÁM SÁT ĐẠI DANH",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-111.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-112",
+          "number": 112,
+          "title": "ARC 112 – A DAY WITHOUT BEING HEROES",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-112-full",
+              "number": 1,
+              "title": "ARC 112 – A DAY WITHOUT BEING HEROES",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-112.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-113",
+          "number": 113,
+          "title": "ARC 113 – THE FUTURE THAT MUST NEVER EXIST",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-113-full",
+              "number": 1,
+              "title": "ARC 113 – THE FUTURE THAT MUST NEVER EXIST",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-113.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-114",
+          "number": 114,
+          "title": "ARC 114 – THE FIRST FRACTURE OF FATE",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-114-full",
+              "number": 1,
+              "title": "ARC 114 – THE FIRST FRACTURE OF FATE",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-114.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-115",
+          "number": 115,
+          "title": "ARC 115 – THE SIXTH HOKAGE",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-115-full",
+              "number": 1,
+              "title": "ARC 115 – THE SIXTH HOKAGE",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-115.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-116",
+          "number": 116,
+          "title": "ARC 116 – THE DAWN OF A NEW GENERATION",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-116-full",
+              "number": 1,
+              "title": "ARC 116 – THE DAWN OF A NEW GENERATION",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-116.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-117",
+          "number": 117,
+          "title": "ARC 117 – THE STRONGEST SHINOBI, THE NEWBORN FATHER",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-117-full",
+              "number": 1,
+              "title": "ARC 117 – THE STRONGEST SHINOBI, THE NEWBORN FATHER",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-117.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-118",
+          "number": 118,
+          "title": "ARC 118 – THE MASTER AND HIS STUDENTS",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-118-full",
+              "number": 1,
+              "title": "ARC 118 – THE MASTER AND HIS STUDENTS",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-118.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-119",
+          "number": 119,
+          "title": "ARC 119 – THE FIRST LESSON",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-119-full",
+              "number": 1,
+              "title": "ARC 119 – THE FIRST LESSON",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-119.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-120",
+          "number": 120,
+          "title": "ARC 120 – THE FIRST MISSION",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-120-full",
+              "number": 1,
+              "title": "ARC 120 – THE FIRST MISSION",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-120.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsuk-part-5",
+      "number": 5,
+      "roman": "V",
+      "title": "Arc 121–142",
+      "summary": "",
+      "arcs": [
+        {
+          "id": "hsuk-arc-121",
+          "number": 121,
+          "title": "ARC 121 – THE BROKEN BRIDGE",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-121-full",
+              "number": 1,
+              "title": "ARC 121 – THE BROKEN BRIDGE",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-121.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-122",
+          "number": 122,
+          "title": "ARC 122 – FOURTEEN DAYS OF GROWTH",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-122-full",
+              "number": 1,
+              "title": "ARC 122 – FOURTEEN DAYS OF GROWTH",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-122.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-123",
+          "number": 123,
+          "title": "ARC 123 – BEYOND THE MISSION RANK",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-123-full",
+              "number": 1,
+              "title": "ARC 123 – BEYOND THE MISSION RANK",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-123.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-124",
+          "number": 124,
+          "title": "ARC 124 – THE GREAT CHICKEN DISASTER",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-124-full",
+              "number": 1,
+              "title": "ARC 124 – THE GREAT CHICKEN DISASTER",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-124.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-125",
+          "number": 125,
+          "title": "ARC 125 – THE AWAKENING OF THE NEW MOON",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-125-full",
+              "number": 1,
+              "title": "ARC 125 – THE AWAKENING OF THE NEW MOON",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-125.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-126",
+          "number": 126,
+          "title": "ARC 126 – THE PERFECT RINNEGAN",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-126-full",
+              "number": 1,
+              "title": "ARC 126 – THE PERFECT RINNEGAN",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-126.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-127",
+          "number": 127,
+          "title": "ARC 127 – THE NEW TEAM SEVEN",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-127-full",
+              "number": 1,
+              "title": "ARC 127 – THE NEW TEAM SEVEN",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-127.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-128",
+          "number": 128,
+          "title": "ARC 128 – THE PATH TO CHŪNIN",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-128-full",
+              "number": 1,
+              "title": "ARC 128 – THE PATH TO CHŪNIN",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-128.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-129",
+          "number": 129,
+          "title": "ARC 129 – THE TEST OF THE SHINOBI MIND",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-129-full",
+              "number": 1,
+              "title": "ARC 129 – THE TEST OF THE SHINOBI MIND",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-129.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-130",
+          "number": 130,
+          "title": "ARC 130 – THE FOREST OF DEATH",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-130-full",
+              "number": 1,
+              "title": "ARC 130 – THE FOREST OF DEATH",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-130.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-131",
+          "number": 131,
+          "title": "ARC 131 – FIRE AGAINST THUNDER",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-131-full",
+              "number": 1,
+              "title": "ARC 131 – FIRE AGAINST THUNDER",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-131.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-132",
+          "number": 132,
+          "title": "ARC 132 – WATER AGAINST ICE",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-132-full",
+              "number": 1,
+              "title": "ARC 132 – WATER AGAINST ICE",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-132.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-133",
+          "number": 133,
+          "title": "ARC 133 – THE SHADOW MASTER'S GAMBIT",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-133-full",
+              "number": 1,
+              "title": "ARC 133 – THE SHADOW MASTER'S GAMBIT",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-133.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-134",
+          "number": 134,
+          "title": "ARC 134 – THIRTY DAYS TO EVOLVE",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-134-full",
+              "number": 1,
+              "title": "ARC 134 – THIRTY DAYS TO EVOLVE",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-134.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-135",
+          "number": 135,
+          "title": "ARC 135 – THE FLAME THAT SHATTERS THE EARTH",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-135-full",
+              "number": 1,
+              "title": "ARC 135 – THE FLAME THAT SHATTERS THE EARTH",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-135.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-136",
+          "number": 136,
+          "title": "ARC 136 – THE THOUSAND BIRDS IN THE MIST",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-136-full",
+              "number": 1,
+              "title": "ARC 136 – THE THOUSAND BIRDS IN THE MIST",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-136.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-137",
+          "number": 137,
+          "title": "ARC 137 – THE BATTLE OF FIRE AND ICE",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-137-full",
+              "number": 1,
+              "title": "ARC 137 – THE BATTLE OF FIRE AND ICE",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-137.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-138",
+          "number": 138,
+          "title": "ARC 138 – THE EYES THAT SEE EVERYTHING",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-138-full",
+              "number": 1,
+              "title": "ARC 138 – THE EYES THAT SEE EVERYTHING",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-138.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-139",
+          "number": 139,
+          "title": "ARC 139 – THE FLAME AGAINST DESTRUCTION",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-139-full",
+              "number": 1,
+              "title": "ARC 139 – THE FLAME AGAINST DESTRUCTION",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-139.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-140",
+          "number": 140,
+          "title": "ARC 140 – THE STORM THAT CHASES THE SUN",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-140-full",
+              "number": 1,
+              "title": "ARC 140 – THE STORM THAT CHASES THE SUN",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-140.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-141",
+          "number": 141,
+          "title": "ARC 141 – THE FORBIDDEN GATES",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-141-full",
+              "number": 1,
+              "title": "ARC 141 – THE FORBIDDEN GATES",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-141.md"
+            }
+          ]
+        },
+        {
+          "id": "hsuk-arc-142",
+          "number": 142,
+          "title": "ARC 142 – THE BURNING YOUTH",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "hsuk-arc-142-full",
+              "number": 1,
+              "title": "ARC 142 – THE BURNING YOUTH",
+              "updated": "2026-12-13",
+              "status": "published",
+              "file": "novels/series/ho-so-uchiha-karashi/main/arc-142.md"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [],
+  "examples": []
+}
