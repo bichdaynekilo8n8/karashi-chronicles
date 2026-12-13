@@ -800,6 +800,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-07-tap-02.md",
               "sourcePage": 74
+            },
+            {
+              "id": "arc-07-tap-03",
+              "number": 3,
+              "title": "Kỳ thi đầu vào",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:13:20.741Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-07-tap-03.md",
+              "sourcePage": 75
             }
           ]
         }
