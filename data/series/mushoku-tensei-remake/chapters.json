@@ -622,6 +622,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-06-tap-01.md",
               "sourcePage": 58
+            },
+            {
+              "id": "arc-06-tap-02",
+              "number": 2,
+              "title": "Gạo",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:38:06.779Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-06-tap-02.md",
+              "sourcePage": 59
             }
           ]
         }
