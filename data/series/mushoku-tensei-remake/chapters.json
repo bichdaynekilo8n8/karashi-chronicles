@@ -2548,6 +2548,25 @@
               "sourcePage": 236
             }
           ]
+        },
+        {
+          "id": "arc-21",
+          "number": 21,
+          "title": "Cliff",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-21-tap-01",
+              "number": 1,
+              "title": "Cliff trở về quê",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:45:57.257Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-21-tap-01.md",
+              "sourcePage": 237
+            }
+          ]
         }
       ]
     }
