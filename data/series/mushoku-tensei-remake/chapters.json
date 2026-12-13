@@ -1823,6 +1823,25 @@
               "sourcePage": 168
             }
           ]
+        },
+        {
+          "id": "arc-16",
+          "number": 16,
+          "title": "Nhân Thần",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-16-tap-01",
+              "number": 1,
+              "title": "Nhật ký (phần 1)",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:43:22.723Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-16-tap-01.md",
+              "sourcePage": 169
+            }
+          ]
         }
       ]
     }
