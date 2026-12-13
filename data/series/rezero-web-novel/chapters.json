@@ -982,6 +982,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-18.md",
               "sourcePage": 94
+            },
+            {
+              "id": "arc-03-tap-19",
+              "number": 19,
+              "title": "Lời nguyện của Phù thủy tóc bạc",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:58:02.870Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-19.md",
+              "sourcePage": 95
             }
           ]
         }
