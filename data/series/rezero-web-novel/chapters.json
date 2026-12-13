@@ -1312,6 +1312,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-50.md",
               "sourcePage": 127
+            },
+            {
+              "id": "arc-03-tap-51",
+              "number": 51,
+              "title": "Lời khẩn cầu",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:35:09.269Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-51.md",
+              "sourcePage": 128
             }
           ]
         }
