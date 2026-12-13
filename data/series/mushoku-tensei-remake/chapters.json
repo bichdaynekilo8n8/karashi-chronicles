@@ -1870,6 +1870,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-16-tap-04.md",
               "sourcePage": 172
+            },
+            {
+              "id": "arc-16-tap-05",
+              "number": 5,
+              "title": "Lá thư đến nơi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:45:00.920Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-16-tap-05.md",
+              "sourcePage": 173
             }
           ]
         }
