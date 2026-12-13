@@ -2595,6 +2595,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-21-tap-04.md",
               "sourcePage": 240
+            },
+            {
+              "id": "arc-21-tap-05",
+              "number": 5,
+              "title": "Giả vờ không biết",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:07:01.094Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-21-tap-05.md",
+              "sourcePage": 241
             }
           ]
         }
