@@ -1920,6 +1920,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-16-tap-09.md",
               "sourcePage": 177
+            },
+            {
+              "id": "arc-16-tap-10",
+              "number": 10,
+              "title": "Eris Greyrat (phần 1)",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:46:50.330Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-16-tap-10.md",
+              "sourcePage": 178
             }
           ]
         }
