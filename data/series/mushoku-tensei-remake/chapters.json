@@ -1642,6 +1642,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-06.md",
               "sourcePage": 151
+            },
+            {
+              "id": "arc-14-tap-07",
+              "number": 7,
+              "title": "Lễ cưới",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:12:45.053Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-07.md",
+              "sourcePage": 152
             }
           ]
         }
