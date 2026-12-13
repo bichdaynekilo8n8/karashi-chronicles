@@ -1232,6 +1232,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-42.md",
               "sourcePage": 119
+            },
+            {
+              "id": "arc-03-tap-43",
+              "number": 43,
+              "title": "Dục vọng của loài lợn",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:29:30.279Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-43.md",
+              "sourcePage": 120
             }
           ]
         }
