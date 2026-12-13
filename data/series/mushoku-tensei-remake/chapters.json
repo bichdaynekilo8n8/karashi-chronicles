@@ -2605,6 +2605,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-21-tap-05.md",
               "sourcePage": 241
+            },
+            {
+              "id": "arc-21-tap-06",
+              "number": 6,
+              "title": "Thế cờ chiếu hết",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:07:30.279Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-21-tap-06.md",
+              "sourcePage": 242
             }
           ]
         }
