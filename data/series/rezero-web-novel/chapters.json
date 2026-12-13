@@ -303,6 +303,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-03.md",
               "sourcePage": 27
+            },
+            {
+              "id": "arc-02-tap-04",
+              "number": 4,
+              "title": "Trại huấn luyện ở dị giới",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:31:50.587Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-04.md",
+              "sourcePage": 28
             }
           ]
         }
