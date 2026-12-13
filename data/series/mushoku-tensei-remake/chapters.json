@@ -2436,6 +2436,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-08.md",
               "sourcePage": 225
+            },
+            {
+              "id": "arc-20-tap-09",
+              "number": 9,
+              "title": "Đến chỗ Pax",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:41:22.128Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-09.md",
+              "sourcePage": 226
             }
           ]
         }
