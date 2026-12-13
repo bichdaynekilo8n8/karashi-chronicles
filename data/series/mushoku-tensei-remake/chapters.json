@@ -1266,6 +1266,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-08.md",
               "sourcePage": 117
+            },
+            {
+              "id": "arc-11-tap-09",
+              "number": 9,
+              "title": "Norn Greyrat",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:15:04.324Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-09.md",
+              "sourcePage": 118
             }
           ]
         }
