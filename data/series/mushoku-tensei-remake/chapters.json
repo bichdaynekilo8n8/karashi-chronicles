@@ -3025,6 +3025,25 @@
               "sourcePage": 281
             }
           ]
+        },
+        {
+          "id": "arc-24",
+          "number": 24,
+          "title": "Hồi kết",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-24-tap-01",
+              "number": 1,
+              "title": "Giấc mơ cuối cùng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T22:05:23.263Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-24-tap-01.md",
+              "sourcePage": 282
+            }
+          ]
         }
       ]
     }
