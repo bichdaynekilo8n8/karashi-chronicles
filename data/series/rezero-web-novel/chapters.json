@@ -1262,6 +1262,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-45.md",
               "sourcePage": 122
+            },
+            {
+              "id": "arc-03-tap-46",
+              "number": 46,
+              "title": "Hàm Bạch Kình",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:30:50.548Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-46.md",
+              "sourcePage": 123
             }
           ]
         }
