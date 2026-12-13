@@ -283,6 +283,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-01.md",
               "sourcePage": 25
+            },
+            {
+              "id": "arc-02-tap-02",
+              "number": 2,
+              "title": "Người canh giữ thư khố cấm và hai cô hầu gái sinh đôi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:30:48.898Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-02.md",
+              "sourcePage": 26
             }
           ]
         }
