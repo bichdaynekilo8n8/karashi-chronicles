@@ -1652,6 +1652,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-07.md",
               "sourcePage": 152
+            },
+            {
+              "id": "arc-14-tap-08",
+              "number": 8,
+              "title": "Hai tay hai đóa hoa",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:13:11.304Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-08.md",
+              "sourcePage": 153
             }
           ]
         }
