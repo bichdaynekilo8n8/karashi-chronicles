@@ -2585,6 +2585,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-21-tap-03.md",
               "sourcePage": 239
+            },
+            {
+              "id": "arc-21-tap-04",
+              "number": 4,
+              "title": "Đức Giáo hoàng và rồi…",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:06:29.243Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-21-tap-04.md",
+              "sourcePage": 240
             }
           ]
         }
