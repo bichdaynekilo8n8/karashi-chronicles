@@ -275,6 +275,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-03-tap-04.md",
               "sourcePage": 26
+            },
+            {
+              "id": "arc-03-tap-05",
+              "number": 5,
+              "title": "Ba ngày đến thị trấn gần nhất",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T14:04:11.444Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-03-tap-05.md",
+              "sourcePage": 27
             }
           ]
         }
