@@ -1256,6 +1256,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-07.md",
               "sourcePage": 116
+            },
+            {
+              "id": "arc-11-tap-08",
+              "number": 8,
+              "title": "Nỗi lòng người anh",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:14:40.044Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-08.md",
+              "sourcePage": 117
             }
           ]
         }
