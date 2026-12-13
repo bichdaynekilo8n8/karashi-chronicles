@@ -2376,6 +2376,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-02.md",
               "sourcePage": 219
+            },
+            {
+              "id": "arc-20-tap-03",
+              "number": 3,
+              "title": "Trở lại Shirone",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:38:47.283Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-03.md",
+              "sourcePage": 220
             }
           ]
         }
