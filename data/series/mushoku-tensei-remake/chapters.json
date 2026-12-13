@@ -583,6 +583,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-05-tap-06.md",
               "sourcePage": 54
+            },
+            {
+              "id": "arc-05-tap-07",
+              "number": 7,
+              "title": "Đến Trung Đại Lục",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:36:40.737Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-05-tap-07.md",
+              "sourcePage": 56
             }
           ]
         }
