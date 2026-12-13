@@ -1058,6 +1058,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-09-tap-08.md",
               "sourcePage": 98
+            },
+            {
+              "id": "arc-09-tap-09",
+              "number": 9,
+              "title": "Mưa trong rừng – Phần sau",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:46:30.536Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-09-tap-09.md",
+              "sourcePage": 99
             }
           ]
         }
