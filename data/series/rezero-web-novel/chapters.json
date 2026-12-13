@@ -1102,6 +1102,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-29.md",
               "sourcePage": 106
+            },
+            {
+              "id": "arc-03-tap-30",
+              "number": 30,
+              "title": "Ý chí của Rem",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:03:24.431Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-30.md",
+              "sourcePage": 107
             }
           ]
         }
