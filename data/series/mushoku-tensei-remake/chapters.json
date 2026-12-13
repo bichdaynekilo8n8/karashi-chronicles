@@ -2456,6 +2456,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-10.md",
               "sourcePage": 227
+            },
+            {
+              "id": "arc-20-tap-11",
+              "number": 11,
+              "title": "Sau chiến tranh",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:42:08.792Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-11.md",
+              "sourcePage": 228
             }
           ]
         }
