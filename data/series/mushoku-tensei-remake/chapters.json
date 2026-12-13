@@ -1137,6 +1137,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-10-tap-04.md",
               "sourcePage": 105
+            },
+            {
+              "id": "arc-10-tap-05",
+              "number": 5,
+              "title": "Tiệc cưới: Bắt đầu",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:09:05.404Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-10-tap-05.md",
+              "sourcePage": 106
             }
           ]
         }
