@@ -2734,6 +2734,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-22-tap-04.md",
               "sourcePage": 253
+            },
+            {
+              "id": "arc-22-tap-05",
+              "number": 5,
+              "title": "Trận chiến với Ma Vương Atofe",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:12:57.555Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-22-tap-05.md",
+              "sourcePage": 254
             }
           ]
         }
