@@ -197,6 +197,15 @@
               "publishedAt": "2026-12-13T13:32:34.324Z",
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-02-tap-06.md"
+            },
+            {
+              "id": "arc-02-tap-07",
+              "number": 7,
+              "title": "Lời hứa chắc chắn",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T13:33:06.550Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-02-tap-07.md"
             }
           ]
         }
