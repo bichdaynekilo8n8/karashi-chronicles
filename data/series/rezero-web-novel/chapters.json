@@ -743,6 +743,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-47.md",
               "sourcePage": 71
+            },
+            {
+              "id": "arc-02-tap-48",
+              "number": 48,
+              "title": "Tất tay",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:55:06.590Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-48.md",
+              "sourcePage": 72
             }
           ]
         }
