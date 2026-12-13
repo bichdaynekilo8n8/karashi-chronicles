@@ -2287,6 +2287,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-04.md",
               "sourcePage": 211
+            },
+            {
+              "id": "arc-19-tap-05",
+              "number": 5,
+              "title": "Dấu hiệu gia đình rạn nứt",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:42:14.507Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-05.md",
+              "sourcePage": 212
             }
           ]
         }
