@@ -353,6 +353,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-08.md",
               "sourcePage": 32
+            },
+            {
+              "id": "arc-02-tap-09",
+              "number": 9,
+              "title": "Công lao đổi bằng ba lần chết",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:54:12.280Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-09.md",
+              "sourcePage": 33
             }
           ]
         }
