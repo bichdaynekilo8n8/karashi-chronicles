@@ -24,6 +24,16 @@
           "status": "published",
           "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-02.md",
           "sourcePage": 22
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-03",
+          "number": 3,
+          "title": "Bản đồ thế giới: Thuyết minh",
+          "updated": "2026-12-13",
+          "publishedAt": "2026-12-13T14:37:40.600Z",
+          "status": "published",
+          "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-03.md",
+          "sourcePage": 37
         }
       ]
     }
