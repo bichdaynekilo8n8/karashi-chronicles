@@ -33,6 +33,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-01-tap-01.md",
               "sourcePage": 1
+            },
+            {
+              "id": "arc-01-tap-02",
+              "number": 2,
+              "title": "Đồng mười yên răng cưa không tiêu được",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:55:06.019Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-01-tap-02.md",
+              "sourcePage": 2
             }
           ]
         }
