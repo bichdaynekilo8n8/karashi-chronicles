@@ -184,6 +184,16 @@
           "status": "published",
           "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-18.md",
           "sourcePage": 233
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-19",
+          "number": 19,
+          "title": "Lễ trưởng thành",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T20:44:39.122Z",
+          "status": "published",
+          "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-19.md",
+          "sourcePage": 234
         }
       ]
     }
