@@ -2784,6 +2784,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-22-tap-08.md",
               "sourcePage": 258
+            },
+            {
+              "id": "arc-22-tap-09",
+              "number": 9,
+              "title": "Con đường phía trước của Nanahoshi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:15:16.749Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-22-tap-09.md",
+              "sourcePage": 259
             }
           ]
         }
