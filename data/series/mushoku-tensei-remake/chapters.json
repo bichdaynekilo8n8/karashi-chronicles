@@ -1900,6 +1900,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-16-tap-07.md",
               "sourcePage": 175
+            },
+            {
+              "id": "arc-16-tap-08",
+              "number": 8,
+              "title": "Vũng Lầy đối đầu Long Thần",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:46:05.560Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-16-tap-08.md",
+              "sourcePage": 176
             }
           ]
         }
