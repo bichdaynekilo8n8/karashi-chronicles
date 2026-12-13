@@ -2277,6 +2277,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-03.md",
               "sourcePage": 210
+            },
+            {
+              "id": "arc-19-tap-04",
+              "number": 4,
+              "title": "Tiến độ nghiên cứu",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:41:49.727Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-04.md",
+              "sourcePage": 211
             }
           ]
         }
