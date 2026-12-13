@@ -632,6 +632,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-06-tap-02.md",
               "sourcePage": 59
+            },
+            {
+              "id": "arc-06-tap-03",
+              "number": 3,
+              "title": "Vương quốc Shirone",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:04:22.184Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-06-tap-03.md",
+              "sourcePage": 60
             }
           ]
         }
