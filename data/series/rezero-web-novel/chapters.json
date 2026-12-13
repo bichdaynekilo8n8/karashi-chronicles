@@ -1971,6 +1971,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-26.md",
               "sourcePage": 192
+            },
+            {
+              "id": "arc-04-tap-27",
+              "number": 27,
+              "title": "Tiếng thì thầm",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T22:25:00.980Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-27.md",
+              "sourcePage": 193
             }
           ]
         }
