@@ -939,6 +939,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-08-tap-09.md",
               "sourcePage": 87
+            },
+            {
+              "id": "arc-08-tap-10",
+              "number": 10,
+              "title": "Chiếc mặt nạ trắng – Phần sau",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:41:28.918Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-08-tap-10.md",
+              "sourcePage": 88
             }
           ]
         }
