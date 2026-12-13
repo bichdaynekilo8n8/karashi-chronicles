@@ -494,6 +494,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-04-tap-09.md",
               "sourcePage": 47
+            },
+            {
+              "id": "arc-04-tap-10",
+              "number": 10,
+              "title": "Thánh Kiếm lộ",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:07:29.713Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-04-tap-10.md",
+              "sourcePage": 48
             }
           ]
         }
