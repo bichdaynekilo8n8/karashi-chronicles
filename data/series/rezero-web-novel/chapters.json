@@ -2611,6 +2611,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-88.md",
               "sourcePage": 256
+            },
+            {
+              "id": "arc-04-tap-89",
+              "number": 89,
+              "title": "Ký ức về tuyết",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T23:54:42.541Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-89.md",
+              "sourcePage": 257
             }
           ]
         }
