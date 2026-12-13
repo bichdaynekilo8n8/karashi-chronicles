@@ -795,6 +795,25 @@
               "sourcePage": 73
             }
           ]
+        },
+        {
+          "id": "arc-03",
+          "number": 3,
+          "title": "Trở lại vương đô",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-03-tap-01",
+              "number": 1,
+              "title": "Buổi sớm yên bình",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:59:16.021Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-01.md",
+              "sourcePage": 77
+            }
+          ]
         }
       ]
     }
