@@ -972,6 +972,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-17.md",
               "sourcePage": 93
+            },
+            {
+              "id": "arc-03-tap-18",
+              "number": 18,
+              "title": "Thương nhân tham lam",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:56:16.364Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-18.md",
+              "sourcePage": 94
             }
           ]
         }
