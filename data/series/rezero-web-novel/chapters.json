@@ -573,6 +573,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-30.md",
               "sourcePage": 54
+            },
+            {
+              "id": "arc-02-tap-31",
+              "number": 31,
+              "title": "Tiếng nức nở của gã hề",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:26:04.636Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-31.md",
+              "sourcePage": 55
             }
           ]
         }
