@@ -1132,6 +1132,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-32.md",
               "sourcePage": 109
+            },
+            {
+              "id": "arc-03-tap-33",
+              "number": 33,
+              "title": "Trắng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:04:45.900Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-33.md",
+              "sourcePage": 110
             }
           ]
         }
