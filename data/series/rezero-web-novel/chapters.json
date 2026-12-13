@@ -16,6 +16,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-01.md",
           "sourcePage": 24
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-02",
+          "number": 2,
+          "title": "Mật đàm dưới ánh trăng",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T18:56:07.054Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-02.md",
+          "sourcePage": 74
         }
       ]
     }
