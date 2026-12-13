@@ -2188,6 +2188,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-18-tap-10.md",
               "sourcePage": 202
+            },
+            {
+              "id": "arc-18-tap-11",
+              "number": 11,
+              "title": "Luke mất kiểm soát",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:38:25.144Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-18-tap-11.md",
+              "sourcePage": 203
             }
           ]
         }
