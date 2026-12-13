@@ -2645,6 +2645,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-21-tap-09.md",
               "sourcePage": 245
+            },
+            {
+              "id": "arc-21-tap-10",
+              "number": 10,
+              "title": "Vì gia đình, vì con gái",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:09:15.320Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-21-tap-10.md",
+              "sourcePage": 246
             }
           ]
         }
