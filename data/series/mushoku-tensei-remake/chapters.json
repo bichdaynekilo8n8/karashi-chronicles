@@ -1216,6 +1216,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-04.md",
               "sourcePage": 112
+            },
+            {
+              "id": "arc-11-tap-05",
+              "number": 5,
+              "title": "Chuyện thu xếp cho hai chị em",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:12:28.760Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-05.md",
+              "sourcePage": 113
             }
           ]
         }
