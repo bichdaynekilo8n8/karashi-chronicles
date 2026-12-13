@@ -2121,6 +2121,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-41.md",
               "sourcePage": 207
+            },
+            {
+              "id": "arc-04-tap-42",
+              "number": 42,
+              "title": "Giá trị của một mạng sống",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T22:31:31.821Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-42.md",
+              "sourcePage": 208
             }
           ]
         }
