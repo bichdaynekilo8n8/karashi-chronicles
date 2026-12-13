@@ -1969,6 +1969,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-17-tap-02.md",
               "sourcePage": 181
+            },
+            {
+              "id": "arc-17-tap-03",
+              "number": 3,
+              "title": "Bước vào nhiệm vụ đầu tiên",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:11:37.272Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-17-tap-03.md",
+              "sourcePage": 182
             }
           ]
         }
