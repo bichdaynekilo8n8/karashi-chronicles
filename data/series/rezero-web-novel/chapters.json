@@ -892,6 +892,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-09.md",
               "sourcePage": 85
+            },
+            {
+              "id": "arc-03-tap-10",
+              "number": 10,
+              "title": "Gặp lại và chia tay",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:03:40.299Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-10.md",
+              "sourcePage": 86
             }
           ]
         }
