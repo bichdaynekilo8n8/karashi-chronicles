@@ -2794,6 +2794,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-22-tap-09.md",
               "sourcePage": 259
+            },
+            {
+              "id": "arc-22-tap-10",
+              "number": 10,
+              "title": "Ma Nhãn thứ hai",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:36:21.959Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-22-tap-10.md",
+              "sourcePage": 260
             }
           ]
         }
