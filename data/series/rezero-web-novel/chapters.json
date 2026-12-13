@@ -293,6 +293,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-02.md",
               "sourcePage": 26
+            },
+            {
+              "id": "arc-02-tap-03",
+              "number": 3,
+              "title": "Tôi hết đi lấy chồng được rồi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:31:15.168Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-03.md",
+              "sourcePage": 27
             }
           ]
         }
