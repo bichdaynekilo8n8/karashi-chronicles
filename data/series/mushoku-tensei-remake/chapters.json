@@ -94,6 +94,16 @@
           "status": "published",
           "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-09.md",
           "sourcePage": 90
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-10",
+          "number": 10,
+          "title": "Nghiên cứu búp bê và quan hệ chủ tớ",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T17:13:43.109Z",
+          "status": "published",
+          "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-10.md",
+          "sourcePage": 115
         }
       ]
     }
