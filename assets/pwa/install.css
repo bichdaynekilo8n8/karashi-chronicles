@@ -1,0 +1,13 @@
+.pwa-bar[hidden], .pwa-bar [hidden] { display: none !important; }
+.pwa-bar { margin-block: .65rem 0; position: relative; }
+.pwa-bar-inner { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.pwa-bar details { position: relative; }
+.pwa-bar summary { cursor: pointer; list-style: none; min-height: 2.75rem; }
+.pwa-bar summary::-webkit-details-marker { display: none; }
+.pwa-install-panel {
+  border: 1px solid currentColor; border-radius: .7rem;
+  padding: .8rem 1rem; margin-block: .55rem;
+  max-width: 40rem; font-size: .95rem;
+}
+.pwa-install-panel p { margin: .4rem 0; }
+.pwa-bar [data-offline] { font-size: .9rem; }
