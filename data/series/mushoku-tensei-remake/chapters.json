@@ -1375,6 +1375,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-06.md",
               "sourcePage": 127
+            },
+            {
+              "id": "arc-12-tap-07",
+              "number": 7,
+              "title": "Những chiến binh sa mạc",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:39:31.523Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-07.md",
+              "sourcePage": 128
             }
           ]
         }
