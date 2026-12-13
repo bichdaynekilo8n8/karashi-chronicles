@@ -1841,6 +1841,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-13.md",
               "sourcePage": 179
+            },
+            {
+              "id": "arc-04-tap-14",
+              "number": 14,
+              "title": "Hỏi đáp",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:58:37.380Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-14.md",
+              "sourcePage": 180
             }
           ]
         }
