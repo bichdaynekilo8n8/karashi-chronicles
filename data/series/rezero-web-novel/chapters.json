@@ -103,6 +103,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-01-tap-08.md",
               "sourcePage": 8
+            },
+            {
+              "id": "arc-01-tap-09",
+              "number": 9,
+              "title": "Vị đắng của rượu",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:58:26.280Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-01-tap-09.md",
+              "sourcePage": 9
             }
           ]
         }
