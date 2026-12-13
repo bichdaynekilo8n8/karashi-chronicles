@@ -2633,7 +2633,7 @@
       "number": 14,
       "roman": "XIV",
       "title": "Những trận đấu của Đội 7",
-      "summary": "13 chương theo thứ tự bản biên tập.",
+      "summary": "14 chương theo thứ tự bản biên tập.",
       "arcs": [
         {
           "id": "definitive-source-131",
@@ -2906,6 +2906,28 @@
               "status": "published",
               "updated": "2026-12-14",
               "publishedAt": "2026-12-13T17:42:29.797Z"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-144",
+          "number": 144,
+          "readingOrder": 133,
+          "title": "Bài học cuối cùng của Đội 7",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            144
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-144",
+              "number": 1,
+              "title": "Bài học cuối cùng của Đội 7",
+              "file": "novels/main/definitive/definitive-part-14/arc-144.md",
+              "status": "published",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:49:27.936Z"
             }
           ]
         }
