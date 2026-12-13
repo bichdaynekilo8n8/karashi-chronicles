@@ -2029,6 +2029,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-17-tap-07.md",
               "sourcePage": 187
+            },
+            {
+              "id": "arc-17-tap-08",
+              "number": 8,
+              "title": "Hợp tác",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:13:50.369Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-17-tap-08.md",
+              "sourcePage": 188
             }
           ]
         }
