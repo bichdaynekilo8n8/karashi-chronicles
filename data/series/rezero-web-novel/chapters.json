@@ -832,6 +832,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-03.md",
               "sourcePage": 79
+            },
+            {
+              "id": "arc-03-tap-04",
+              "number": 4,
+              "title": "Trắc trở trước chuyến đi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:00:36.988Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-04.md",
+              "sourcePage": 80
             }
           ]
         }
