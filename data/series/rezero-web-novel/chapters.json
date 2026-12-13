@@ -942,6 +942,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-14.md",
               "sourcePage": 90
+            },
+            {
+              "id": "arc-03-tap-15",
+              "number": 15,
+              "title": "Một nhóm chẳng thể hòa thuận",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:54:57.335Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-15.md",
+              "sourcePage": 91
             }
           ]
         }
