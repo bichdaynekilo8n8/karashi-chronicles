@@ -34,6 +34,16 @@
           "status": "published",
           "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-03.md",
           "sourcePage": 37
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-04",
+          "number": 4,
+          "title": "Lỡ mất nhau (Ngoại truyện)",
+          "updated": "2026-12-13",
+          "publishedAt": "2026-12-13T15:04:06.219Z",
+          "status": "published",
+          "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-04.md",
+          "sourcePage": 41
         }
       ]
     }
