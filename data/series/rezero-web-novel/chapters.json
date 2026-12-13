@@ -433,6 +433,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-16.md",
               "sourcePage": 40
+            },
+            {
+              "id": "arc-02-tap-17",
+              "number": 17,
+              "title": "Tiếng xích",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:59:01.095Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-17.md",
+              "sourcePage": 41
             }
           ]
         }
