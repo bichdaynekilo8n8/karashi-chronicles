@@ -902,6 +902,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-10.md",
               "sourcePage": 86
+            },
+            {
+              "id": "arc-03-tap-11",
+              "number": 11,
+              "title": "Ba người chụm lại, nảy ra mưu quỷ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:04:05.018Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-11.md",
+              "sourcePage": 87
             }
           ]
         }
