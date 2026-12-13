@@ -1424,6 +1424,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-02.md",
               "sourcePage": 131
+            },
+            {
+              "id": "arc-13-tap-03",
+              "number": 3,
+              "title": "Cảm xúc của cô ấy lúc đó",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:41:20.996Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-03.md",
+              "sourcePage": 132
             }
           ]
         }
