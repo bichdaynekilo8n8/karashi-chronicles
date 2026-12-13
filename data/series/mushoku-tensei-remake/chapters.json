@@ -1385,6 +1385,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-07.md",
               "sourcePage": 128
+            },
+            {
+              "id": "arc-12-tap-08",
+              "number": 8,
+              "title": "Đến nơi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:40:02.602Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-08.md",
+              "sourcePage": 129
             }
           ]
         }
