@@ -553,6 +553,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-05-tap-04.md",
               "sourcePage": 52
+            },
+            {
+              "id": "arc-05-tap-05",
+              "number": 5,
+              "title": "Xác định lại hướng đi",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:35:12.891Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-05-tap-05.md",
+              "sourcePage": 53
             }
           ]
         }
