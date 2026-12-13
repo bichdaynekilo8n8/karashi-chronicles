@@ -1322,6 +1322,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-51.md",
               "sourcePage": 128
+            },
+            {
+              "id": "arc-03-tap-52",
+              "number": 52,
+              "title": "Từ số không",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:35:33.652Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-52.md",
+              "sourcePage": 129
             }
           ]
         }
