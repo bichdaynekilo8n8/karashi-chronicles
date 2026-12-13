@@ -1335,6 +1335,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-02.md",
               "sourcePage": 123
+            },
+            {
+              "id": "arc-12-tap-03",
+              "number": 3,
+              "title": "Chạm trán thiên địch",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:37:09.053Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-03.md",
+              "sourcePage": 124
             }
           ]
         }
