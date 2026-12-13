@@ -642,6 +642,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-06-tap-03.md",
               "sourcePage": 60
+            },
+            {
+              "id": "arc-06-tap-04",
+              "number": 4,
+              "title": "Khi thần vắng mặt",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:07:05.655Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-06-tap-04.md",
+              "sourcePage": 61
             }
           ]
         }
