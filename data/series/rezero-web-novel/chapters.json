@@ -1092,6 +1092,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-28.md",
               "sourcePage": 105
+            },
+            {
+              "id": "arc-03-tap-29",
+              "number": 29,
+              "title": "Tình thế bắt đầu thay đổi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:03:00.434Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-29.md",
+              "sourcePage": 106
             }
           ]
         }
