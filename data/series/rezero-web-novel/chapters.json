@@ -2711,6 +2711,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-98.md",
               "sourcePage": 266
+            },
+            {
+              "id": "arc-04-tap-99",
+              "number": 99,
+              "title": "Một mình sau cánh cửa đóng kín",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T23:59:29.384Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-99.md",
+              "sourcePage": 267
             }
           ]
         }
