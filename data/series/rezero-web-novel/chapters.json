@@ -872,6 +872,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-07.md",
               "sourcePage": 83
+            },
+            {
+              "id": "arc-03-tap-08",
+              "number": 8,
+              "title": "Kết cục của vụ cá cược",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:02:52.713Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-08.md",
+              "sourcePage": 84
             }
           ]
         }
