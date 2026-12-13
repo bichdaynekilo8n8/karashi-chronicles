@@ -194,6 +194,16 @@
           "status": "published",
           "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-19.md",
           "sourcePage": 234
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-20",
+          "number": 20,
+          "title": "Chó Điên và Thần Tử",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T21:10:47.810Z",
+          "status": "published",
+          "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-20.md",
+          "sourcePage": 249
         }
       ]
     }
