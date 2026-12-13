@@ -113,6 +113,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-01-tap-09.md",
               "sourcePage": 9
+            },
+            {
+              "id": "arc-01-tap-10",
+              "number": 10,
+              "title": "Cách tung quân bài tẩy",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:58:46.413Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-01-tap-10.md",
+              "sourcePage": 10
             }
           ]
         }
