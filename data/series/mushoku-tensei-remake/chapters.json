@@ -54,6 +54,16 @@
           "status": "published",
           "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-05.md",
           "sourcePage": 55
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-06",
+          "number": 6,
+          "title": "Roxy trở về",
+          "updated": "2026-12-13",
+          "publishedAt": "2026-12-13T15:37:06.066Z",
+          "status": "published",
+          "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-06.md",
+          "sourcePage": 57
         }
       ]
     }
