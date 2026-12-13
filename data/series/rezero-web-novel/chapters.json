@@ -1951,6 +1951,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-24.md",
               "sourcePage": 190
+            },
+            {
+              "id": "arc-04-tap-25",
+              "number": 25,
+              "title": "Khu rừng băng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T22:24:05.301Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-25.md",
+              "sourcePage": 191
             }
           ]
         }
