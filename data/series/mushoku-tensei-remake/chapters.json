@@ -1592,6 +1592,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-01.md",
               "sourcePage": 146
+            },
+            {
+              "id": "arc-14-tap-02",
+              "number": 2,
+              "title": "Năm thứ ba",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:10:25.679Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-02.md",
+              "sourcePage": 147
             }
           ]
         }
