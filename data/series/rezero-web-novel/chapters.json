@@ -1941,6 +1941,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-23.md",
               "sourcePage": 189
+            },
+            {
+              "id": "arc-04-tap-24",
+              "number": 24,
+              "title": "Khoan đã",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T22:03:30.775Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-24.md",
+              "sourcePage": 190
             }
           ]
         }
