@@ -1082,6 +1082,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-27.md",
               "sourcePage": 104
+            },
+            {
+              "id": "arc-03-tap-28",
+              "number": 28,
+              "title": "Muốn tiến lên mà cứ ngoái lại",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:02:36.082Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-28.md",
+              "sourcePage": 105
             }
           ]
         }
