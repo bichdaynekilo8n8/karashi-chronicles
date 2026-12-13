@@ -133,6 +133,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-01-tap-11.md",
               "sourcePage": 11
+            },
+            {
+              "id": "arc-01-tap-12",
+              "number": 12,
+              "title": "Chống cự quá muộn",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:23:24.596Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-01-tap-12.md",
+              "sourcePage": 12
             }
           ]
         }
