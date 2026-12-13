@@ -106,6 +106,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-10.md",
           "sourcePage": 166
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-11",
+          "number": 11,
+          "title": "Tiệc trà",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T23:25:48.108Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-11.md",
+          "sourcePage": 238
         }
       ]
     }
