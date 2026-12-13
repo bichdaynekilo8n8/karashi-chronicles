@@ -822,6 +822,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-02.md",
               "sourcePage": 78
+            },
+            {
+              "id": "arc-03-tap-03",
+              "number": 3,
+              "title": "Kế hoạch đi vương đô",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:00:06.628Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-03.md",
+              "sourcePage": 79
             }
           ]
         }
