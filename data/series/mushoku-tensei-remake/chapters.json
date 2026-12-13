@@ -506,6 +506,25 @@
               "sourcePage": 48
             }
           ]
+        },
+        {
+          "id": "arc-05",
+          "number": 5,
+          "title": "Gặp lại",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-05-tap-01",
+              "number": 1,
+              "title": "Thánh quốc Milis",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:08:25.372Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-05-tap-01.md",
+              "sourcePage": 49
+            }
+          ]
         }
       ]
     }
