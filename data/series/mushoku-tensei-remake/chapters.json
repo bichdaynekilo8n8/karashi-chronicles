@@ -1038,6 +1038,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-09-tap-06.md",
               "sourcePage": 96
+            },
+            {
+              "id": "arc-09-tap-07",
+              "number": 7,
+              "title": "Bí mật được giữ kín",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:45:41.502Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-09-tap-07.md",
+              "sourcePage": 97
             }
           ]
         }
