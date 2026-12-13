@@ -2198,6 +2198,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-18-tap-11.md",
               "sourcePage": 203
+            },
+            {
+              "id": "arc-18-tap-12",
+              "number": 12,
+              "title": "Sự thật về Orsted và mười ngày ở vương đô",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:38:52.252Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-18-tap-12.md",
+              "sourcePage": 204
             }
           ]
         }
