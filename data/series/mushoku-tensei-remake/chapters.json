@@ -2446,6 +2446,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-09.md",
               "sourcePage": 226
+            },
+            {
+              "id": "arc-20-tap-10",
+              "number": 10,
+              "title": "Ai cũng cố gắng mà chẳng đi đến đâu",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:41:43.274Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-10.md",
+              "sourcePage": 227
             }
           ]
         }
