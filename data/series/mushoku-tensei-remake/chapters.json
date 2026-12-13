@@ -1840,6 +1840,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-16-tap-01.md",
               "sourcePage": 169
+            },
+            {
+              "id": "arc-16-tap-02",
+              "number": 2,
+              "title": "Nhật ký (phần 2)",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:43:51.933Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-16-tap-02.md",
+              "sourcePage": 170
             }
           ]
         }
