@@ -2575,6 +2575,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-21-tap-02.md",
               "sourcePage": 238
+            },
+            {
+              "id": "arc-21-tap-03",
+              "number": 3,
+              "title": "Trụ sở Giáo đoàn Milis",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:46:42.422Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-21-tap-03.md",
+              "sourcePage": 239
             }
           ]
         }
