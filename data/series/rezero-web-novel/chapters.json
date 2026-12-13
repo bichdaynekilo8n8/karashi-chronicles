@@ -1452,6 +1452,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-64.md",
               "sourcePage": 141
+            },
+            {
+              "id": "arc-03-tap-65",
+              "number": 65,
+              "title": "Hậu quả của Lười Biếng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:00:33.220Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-65.md",
+              "sourcePage": 142
             }
           ]
         }
