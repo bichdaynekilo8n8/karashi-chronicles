@@ -523,6 +523,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-25.md",
               "sourcePage": 49
+            },
+            {
+              "id": "arc-02-tap-26",
+              "number": 26,
+              "title": "Lựa chọn thứ ba",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:04:46.023Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-26.md",
+              "sourcePage": 50
             }
           ]
         }
