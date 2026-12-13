@@ -1791,6 +1791,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-08.md",
               "sourcePage": 165
+            },
+            {
+              "id": "arc-15-tap-09",
+              "number": 9,
+              "title": "Một ngày ở thành trì trên không",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:37:16.698Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-09.md",
+              "sourcePage": 166
             }
           ]
         }
