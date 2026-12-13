@@ -2476,6 +2476,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-12.md",
               "sourcePage": 229
+            },
+            {
+              "id": "arc-20-tap-13",
+              "number": 13,
+              "title": "Cứ vui lên cũng được",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:42:59.153Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-13.md",
+              "sourcePage": 230
             }
           ]
         }
