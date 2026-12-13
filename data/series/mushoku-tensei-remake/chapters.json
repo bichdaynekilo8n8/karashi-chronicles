@@ -2168,6 +2168,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-18-tap-08.md",
               "sourcePage": 200
+            },
+            {
+              "id": "arc-18-tap-09",
+              "number": 9,
+              "title": "Chiến trường của Ariel",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:37:39.985Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-18-tap-09.md",
+              "sourcePage": 201
             }
           ]
         }
