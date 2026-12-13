@@ -473,6 +473,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-20.md",
               "sourcePage": 44
+            },
+            {
+              "id": "arc-02-tap-21",
+              "number": 21,
+              "title": "Trò đuổi bắt lúc chạng vạng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:01:43.167Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-21.md",
+              "sourcePage": 45
             }
           ]
         }
