@@ -56,6 +56,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-05.md",
           "sourcePage": 102
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-06",
+          "number": 6,
+          "title": "Một cảnh trên xe rồng",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T21:30:26.229Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-06.md",
+          "sourcePage": 162
         }
       ]
     }
