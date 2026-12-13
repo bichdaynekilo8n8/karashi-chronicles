@@ -1642,6 +1642,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-83.md",
               "sourcePage": 160
+            },
+            {
+              "id": "arc-03-tap-84",
+              "number": 84,
+              "title": "Một câu chuyện chỉ có vậy",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:30:03.246Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-84.md",
+              "sourcePage": 161
             }
           ]
         }
