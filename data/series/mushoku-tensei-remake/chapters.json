@@ -2754,6 +2754,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-22-tap-05.md",
               "sourcePage": 254
+            },
+            {
+              "id": "arc-22-tap-06",
+              "number": 6,
+              "title": "Người thứ tư",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:13:59.226Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-22-tap-06.md",
+              "sourcePage": 256
             }
           ]
         }
