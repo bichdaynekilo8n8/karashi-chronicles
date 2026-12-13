@@ -1721,6 +1721,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-01.md",
               "sourcePage": 167
+            },
+            {
+              "id": "arc-04-tap-02",
+              "number": 2,
+              "title": "Lời mắng và lời cảm ơn",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:34:55.598Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-02.md",
+              "sourcePage": 168
             }
           ]
         }
