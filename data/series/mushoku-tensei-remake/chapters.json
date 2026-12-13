@@ -672,6 +672,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-06-tap-06.md",
               "sourcePage": 63
+            },
+            {
+              "id": "arc-06-tap-07",
+              "number": 7,
+              "title": "Ngày cô em gái trở thành hầu gái",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:08:30.441Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-06-tap-07.md",
+              "sourcePage": 64
             }
           ]
         }
