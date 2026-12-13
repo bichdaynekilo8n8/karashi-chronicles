@@ -2633,7 +2633,7 @@
       "number": 14,
       "roman": "XIV",
       "title": "Những trận đấu của Đội 7",
-      "summary": "12 chương theo thứ tự bản biên tập.",
+      "summary": "13 chương theo thứ tự bản biên tập.",
       "arcs": [
         {
           "id": "definitive-source-131",
@@ -2884,6 +2884,28 @@
               "file": "novels/main/definitive/definitive-part-14/arc-142.md",
               "status": "published",
               "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-143",
+          "number": 143,
+          "readingOrder": 132,
+          "title": "Ngọn lửa cuối cùng",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            143
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-143",
+              "number": 1,
+              "title": "Ngọn lửa cuối cùng",
+              "file": "novels/main/definitive/definitive-part-14/arc-143.md",
+              "status": "published",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:42:29.797Z"
             }
           ]
         }
