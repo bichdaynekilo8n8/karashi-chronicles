@@ -1524,6 +1524,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-12.md",
               "sourcePage": 141
+            },
+            {
+              "id": "arc-13-tap-13",
+              "number": 13,
+              "title": "Báo tin",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:06:22.720Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-13.md",
+              "sourcePage": 142
             }
           ]
         }
