@@ -1704,6 +1704,25 @@
               "sourcePage": 156
             }
           ]
+        },
+        {
+          "id": "arc-15",
+          "number": 15,
+          "title": "Triệu hoán",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-15-tap-01",
+              "number": 1,
+              "title": "Thành trì trên không",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:16:29.979Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-01.md",
+              "sourcePage": 158
+            }
+          ]
         }
       ]
     }
