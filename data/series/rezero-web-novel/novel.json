@@ -11,6 +11,10 @@
     "Phiêu lưu",
     "Tâm lý"
   ],
-  "coverAlt": "Bìa minh họa Re:Zero",
-  "footer": "Nguyên tác: Tappei Nagatsuki (鼠色猫), n2267be trên Shōsetsuka ni Narō. Bản dịch tiếng Việt; không phải ấn phẩm chính thức."
+  "coverAlt": "Minh họa gốc: một lữ khách bước qua vòng đồng hồ vỡ vào kinh thành",
+  "footer": "Nguyên tác: Tappei Nagatsuki (鼠色猫), n2267be trên Shōsetsuka ni Narō. Bản dịch tiếng Việt; không phải ấn phẩm chính thức.",
+  "cover": "assets/illustrations/series/rezero-web-novel/cover.webp",
+  "banner": "assets/illustrations/series/rezero-web-novel/banner.webp",
+  "readerBackground": "assets/illustrations/series/rezero-web-novel/banner.webp",
+  "bannerLayout": "full"
 }
