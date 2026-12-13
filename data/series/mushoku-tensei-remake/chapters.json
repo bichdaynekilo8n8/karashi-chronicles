@@ -2687,6 +2687,25 @@
               "sourcePage": 248
             }
           ]
+        },
+        {
+          "id": "arc-22",
+          "number": 22,
+          "title": "Tổ chức",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-22-tap-01",
+              "number": 1,
+              "title": "Trở về, báo cáo, rồi lên đường",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:11:14.508Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-22-tap-01.md",
+              "sourcePage": 250
+            }
+          ]
         }
       ]
     }
