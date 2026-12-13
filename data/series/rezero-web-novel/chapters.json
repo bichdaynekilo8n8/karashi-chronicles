@@ -693,6 +693,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-42.md",
               "sourcePage": 66
+            },
+            {
+              "id": "arc-02-tap-43",
+              "number": 43,
+              "title": "Điều kiện để vùng vẫy sống sót",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:31:25.011Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-43.md",
+              "sourcePage": 67
             }
           ]
         }
