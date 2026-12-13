@@ -393,6 +393,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-12.md",
               "sourcePage": 36
+            },
+            {
+              "id": "arc-02-tap-13",
+              "number": 13,
+              "title": "Buổi sáng đã hẹn còn xa",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:56:20.057Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-13.md",
+              "sourcePage": 37
             }
           ]
         }
