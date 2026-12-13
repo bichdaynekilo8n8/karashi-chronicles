@@ -1325,6 +1325,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-01.md",
               "sourcePage": 122
+            },
+            {
+              "id": "arc-12-tap-02",
+              "number": 2,
+              "title": "Đến Đại lục Begaritt",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:36:44.320Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-02.md",
+              "sourcePage": 123
             }
           ]
         }
