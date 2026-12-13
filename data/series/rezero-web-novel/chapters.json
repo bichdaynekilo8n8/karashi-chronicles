@@ -463,6 +463,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-19.md",
               "sourcePage": 43
+            },
+            {
+              "id": "arc-02-tap-20",
+              "number": 20,
+              "title": "Cô lập giữa chạng vạng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:01:17.551Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-20.md",
+              "sourcePage": 44
             }
           ]
         }
