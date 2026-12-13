@@ -1931,6 +1931,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-22.md",
               "sourcePage": 188
+            },
+            {
+              "id": "arc-04-tap-23",
+              "number": 23,
+              "title": "Một bước tiến",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T22:03:05.614Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-23.md",
+              "sourcePage": 189
             }
           ]
         }
