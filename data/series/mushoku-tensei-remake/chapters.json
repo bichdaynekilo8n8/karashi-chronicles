@@ -1169,6 +1169,25 @@
               "sourcePage": 108
             }
           ]
+        },
+        {
+          "id": "arc-11",
+          "number": 11,
+          "title": "Hai cô em gái",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-11-tap-01",
+              "number": 1,
+              "title": "Lá thư",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:10:20.679Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-01.md",
+              "sourcePage": 109
+            }
+          ]
         }
       ]
     }
