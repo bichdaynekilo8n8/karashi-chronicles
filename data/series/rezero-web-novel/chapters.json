@@ -1861,6 +1861,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-15.md",
               "sourcePage": 181
+            },
+            {
+              "id": "arc-04-tap-16",
+              "number": 16,
+              "title": "Buổi sáng nhà Natsuki",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:59:24.129Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-16.md",
+              "sourcePage": 182
             }
           ]
         }
