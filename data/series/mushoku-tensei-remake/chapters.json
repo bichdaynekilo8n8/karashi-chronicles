@@ -859,6 +859,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-08-tap-01.md",
               "sourcePage": 79
+            },
+            {
+              "id": "arc-08-tap-02",
+              "number": 2,
+              "title": "Sức mạnh ngoài tầm với – Phần sau",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:34:36.132Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-08-tap-02.md",
+              "sourcePage": 80
             }
           ]
         }
