@@ -163,6 +163,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-01-tap-14.md",
               "sourcePage": 14
+            },
+            {
+              "id": "arc-01-tap-15",
+              "number": 15,
+              "title": "Lần thứ tư mới thành",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:25:00.787Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-01-tap-15.md",
+              "sourcePage": 15
             }
           ]
         }
