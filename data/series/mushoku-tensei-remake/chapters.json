@@ -1860,6 +1860,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-16-tap-03.md",
               "sourcePage": 171
+            },
+            {
+              "id": "arc-16-tap-04",
+              "number": 4,
+              "title": "Giả thuyết của Nanahoshi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:44:37.744Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-16-tap-04.md",
+              "sourcePage": 172
             }
           ]
         }
