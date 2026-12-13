@@ -2301,6 +2301,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-59.md",
               "sourcePage": 225
+            },
+            {
+              "id": "arc-04-tap-60",
+              "number": 60,
+              "title": "Chuyện về hồi kết cuối cùng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T23:00:39.375Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-60.md",
+              "sourcePage": 226
             }
           ]
         }
