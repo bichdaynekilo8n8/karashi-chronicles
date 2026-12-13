@@ -2230,6 +2230,25 @@
               "sourcePage": 206
             }
           ]
+        },
+        {
+          "id": "arc-19",
+          "number": 19,
+          "title": "Thuộc hạ",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-19-tap-01",
+              "number": 1,
+              "title": "Tình hình gần đây",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:39:58.061Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-01.md",
+              "sourcePage": 207
+            }
+          ]
         }
       ]
     }
