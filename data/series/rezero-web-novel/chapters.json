@@ -633,6 +633,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-36.md",
               "sourcePage": 60
+            },
+            {
+              "id": "arc-02-tap-37",
+              "number": 37,
+              "title": "Thân phận của chú thuật sư",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:28:25.628Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-37.md",
+              "sourcePage": 61
             }
           ]
         }
