@@ -1464,6 +1464,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-06.md",
               "sourcePage": 135
+            },
+            {
+              "id": "arc-13-tap-07",
+              "number": 7,
+              "title": "Hộ Vệ của Mê cung Dịch chuyển",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:44:25.308Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-07.md",
+              "sourcePage": 136
             }
           ]
         }
