@@ -2466,6 +2466,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-11.md",
               "sourcePage": 228
+            },
+            {
+              "id": "arc-20-tap-12",
+              "number": 12,
+              "title": "Con đường Zanoba chọn",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:42:31.830Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-12.md",
+              "sourcePage": 229
             }
           ]
         }
