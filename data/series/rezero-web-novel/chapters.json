@@ -952,6 +952,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-15.md",
               "sourcePage": 91
+            },
+            {
+              "id": "arc-03-tap-16",
+              "number": 16,
+              "title": "Trình bày chủ trương",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:55:27.821Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-16.md",
+              "sourcePage": 92
             }
           ]
         }
