@@ -414,6 +414,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-04-tap-02.md",
               "sourcePage": 39
+            },
+            {
+              "id": "arc-04-tap-03",
+              "number": 3,
+              "title": "Lỡ mất nhau (Phần 2)",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:03:29.124Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-04-tap-03.md",
+              "sourcePage": 40
             }
           ]
         }
