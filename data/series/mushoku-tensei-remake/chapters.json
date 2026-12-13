@@ -444,6 +444,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-04-tap-04.md",
               "sourcePage": 42
+            },
+            {
+              "id": "arc-04-tap-05",
+              "number": 5,
+              "title": "Ác quỷ trong kho",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:04:57.251Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-04-tap-05.md",
+              "sourcePage": 43
             }
           ]
         }
