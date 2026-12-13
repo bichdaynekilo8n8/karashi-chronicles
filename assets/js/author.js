@@ -1,13 +1,13 @@
 import {loadCatalog, loadNovel, loadSeriesIndex, indexCatalog, episodeFile, episodeUrl, two,
-  currentSeries, chapterDirectory, imageFile} from './model.js?v=reading-batch-1';
+  currentSeries, chapterDirectory, imageFile} from './model.js?v=definitive-1';
 import {markdownFragment, countWords} from './markdown.js';
-import {esc, icon, showError, main} from './ui.js?v=reading-batch-1';
+import {esc, icon, showError, main} from './ui.js?v=definitive-1';
 import {appendEpisode, github, githubPublisher, groupIn, maxUploadBytes, onPublicPages, owner,
   prepareEpisode, prepareSeries, suggestedId, tokenSetup} from './publisher.js?v=content-delete-1';
 import {artworkFields, bindArtwork} from './artwork.js?v=series-artwork';
 import {authorPage, storyPage} from './series-links.js';
 import {editingForms, bindEditing} from './author-edit.js?v=content-delete-1';
-import {batchUploadForm, bindBatchUpload} from './author-batch.js?v=reading-batch-1';
+import {batchUploadForm, bindBatchUpload} from './author-batch.js?v=definitive-1';
 import {deletionForm, bindDeletion} from './author-delete.js';
 
 const tokenKey = 'karashi-chronicles:github-author';

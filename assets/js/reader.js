@@ -1,8 +1,8 @@
 import {loadCatalog, loadEpisode, validId, episodeFile, episodeUrl, readingState, saveReading, settings,
-  saveState, isPublished, two, formatDate, seriesPage, currentSeries, loadNovel, imageFile} from './model.js?v=reading-batch-1';
-import {esc, icon, main, showError} from './ui.js?v=reading-batch-1';
+  saveState, isPublished, two, formatDate, seriesPage, currentSeries, loadNovel, imageFile} from './model.js?v=definitive-1';
+import {esc, icon, main, showError} from './ui.js?v=definitive-1';
 import {markdownFragment, countWords} from './markdown.js';
-import {bindChapterPicker, chapterPickerDialog} from './chapter-picker.js?v=reading-batch-1';
+import {bindChapterPicker, chapterPickerDialog} from './chapter-picker.js?v=definitive-1';
 
 function navLink(episode, direction) {
   if (!episode) return '<span></span>';

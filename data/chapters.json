@@ -1,6 +1,2895 @@
 {
   "version": 1,
-  "parts": [],
+  "parts": [
+    {
+      "id": "definitive-part-01",
+      "number": 1,
+      "roman": "I",
+      "title": "Một mái nhà cho ba đứa trẻ",
+      "summary": "5 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-001",
+          "number": 1,
+          "readingOrder": 1,
+          "title": "Ngày bốn tháng bảy",
+          "theme": "",
+          "summary": "ARC nguồn: 001–003.",
+          "sourceArcs": [
+            1,
+            2,
+            3
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-001",
+              "number": 1,
+              "title": "Ngày bốn tháng bảy",
+              "file": "novels/main/definitive/definitive-part-01/arc-001.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-004",
+          "number": 4,
+          "readingOrder": 2,
+          "title": "Hôm sau trời nắng",
+          "theme": "",
+          "summary": "ARC nguồn: 004, 006–009.",
+          "sourceArcs": [
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-004",
+              "number": 1,
+              "title": "Hôm sau trời nắng",
+              "file": "novels/main/definitive/definitive-part-01/arc-004.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-005",
+          "number": 5,
+          "readingOrder": 3,
+          "title": "Trước khi trời sáng",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            5
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-005",
+              "number": 1,
+              "title": "Trước khi trời sáng",
+              "file": "novels/main/definitive/definitive-part-01/arc-005.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-010",
+          "number": 10,
+          "readingOrder": 4,
+          "title": "Chìa khóa nhà",
+          "theme": "",
+          "summary": "ARC nguồn: 010–012.",
+          "sourceArcs": [
+            10,
+            11,
+            12
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-010",
+              "number": 1,
+              "title": "Chìa khóa nhà",
+              "file": "novels/main/definitive/definitive-part-01/arc-010.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-013",
+          "number": 13,
+          "readingOrder": 5,
+          "title": "Phía bên kia vách đá",
+          "theme": "",
+          "summary": "ARC nguồn: 013–016.",
+          "sourceArcs": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-013",
+              "number": 1,
+              "title": "Phía bên kia vách đá",
+              "file": "novels/main/definitive/definitive-part-01/arc-013.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-02",
+      "number": 2,
+      "roman": "II",
+      "title": "Những người rời làng",
+      "summary": "6 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-017",
+          "number": 17,
+          "readingOrder": 6,
+          "title": "Lời hẹn bên ngoài phòng cấp cứu",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            17
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-017",
+              "number": 1,
+              "title": "Lời hẹn bên ngoài phòng cấp cứu",
+              "file": "novels/main/definitive/definitive-part-02/arc-017.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-018",
+          "number": 18,
+          "readingOrder": 7,
+          "title": "Năm năm mới gặp lại",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            18
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-018",
+              "number": 1,
+              "title": "Năm năm mới gặp lại",
+              "file": "novels/main/definitive/definitive-part-02/arc-018.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-019",
+          "number": 19,
+          "readingOrder": 8,
+          "title": "Ngã rẽ của hai anh em Uchiha",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            19
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-019",
+              "number": 1,
+              "title": "Ngã rẽ của hai anh em Uchiha",
+              "file": "novels/main/definitive/definitive-part-02/arc-019.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-020",
+          "number": 20,
+          "readingOrder": 9,
+          "title": "Khép lại quá khứ, bắt đầu hành trình mới",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            20
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-020",
+              "number": 1,
+              "title": "Khép lại quá khứ, bắt đầu hành trình mới",
+              "file": "novels/main/definitive/definitive-part-02/arc-020.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-021",
+          "number": 21,
+          "readingOrder": 10,
+          "title": "Những ngôi nhà mọc lên từ đất",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            21
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-021",
+              "number": 1,
+              "title": "Những ngôi nhà mọc lên từ đất",
+              "file": "novels/main/definitive/definitive-part-02/arc-021.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-022",
+          "number": 22,
+          "readingOrder": 11,
+          "title": "Vạn Thuật Kính Ảnh",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            22
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-022",
+              "number": 1,
+              "title": "Vạn Thuật Kính Ảnh",
+              "file": "novels/main/definitive/definitive-part-02/arc-022.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-03",
+      "number": 3,
+      "roman": "III",
+      "title": "Thư gửi về Konoha",
+      "summary": "10 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-023",
+          "number": 23,
+          "readingOrder": 12,
+          "title": "Những lá thư chưa từng được hồi đáp",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            23
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-023",
+              "number": 1,
+              "title": "Những lá thư chưa từng được hồi đáp",
+              "file": "novels/main/definitive/definitive-part-03/arc-023.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-024",
+          "number": 24,
+          "readingOrder": 13,
+          "title": "Mối đe dọa mang tên Akatsuki",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            24
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-024",
+              "number": 1,
+              "title": "Mối đe dọa mang tên Akatsuki",
+              "file": "novels/main/definitive/definitive-part-03/arc-024.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-025",
+          "number": 25,
+          "readingOrder": 14,
+          "title": "Huấn luyện Naruto",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            25
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-025",
+              "number": 1,
+              "title": "Huấn luyện Naruto",
+              "file": "novels/main/definitive/definitive-part-03/arc-025.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-026",
+          "number": 26,
+          "readingOrder": 15,
+          "title": "Điếu thuốc cuối của Asuma",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            26
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-026",
+              "number": 1,
+              "title": "Điếu thuốc cuối của Asuma",
+              "file": "novels/main/definitive/definitive-part-03/arc-026.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-027",
+          "number": 27,
+          "readingOrder": 16,
+          "title": "Lời hứa của người đã khuất",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            27
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-027",
+              "number": 1,
+              "title": "Lời hứa của người đã khuất",
+              "file": "novels/main/definitive/definitive-part-03/arc-027.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-028",
+          "number": 28,
+          "readingOrder": 17,
+          "title": "Quân vua và nước cờ cuối cùng",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            28
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-028",
+              "number": 1,
+              "title": "Quân vua và nước cờ cuối cùng",
+              "file": "novels/main/definitive/definitive-part-03/arc-028.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-029",
+          "number": 29,
+          "readingOrder": 18,
+          "title": "Dưới mưa Vũ Quốc",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            29
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-029",
+              "number": 1,
+              "title": "Dưới mưa Vũ Quốc",
+              "file": "novels/main/definitive/definitive-part-03/arc-029.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-030",
+          "number": 30,
+          "readingOrder": 19,
+          "title": "Năm giây giữa hai lần trời sập",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            30
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-030",
+              "number": 1,
+              "title": "Năm giây giữa hai lần trời sập",
+              "file": "novels/main/definitive/definitive-part-03/arc-030.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-031",
+          "number": 31,
+          "readingOrder": 20,
+          "title": "Người anh hùng của Làng Lá và sự thật về Rinnegan",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            31
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-031",
+              "number": 1,
+              "title": "Người anh hùng của Làng Lá và sự thật về Rinnegan",
+              "file": "novels/main/definitive/definitive-part-03/arc-031.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-032",
+          "number": 32,
+          "readingOrder": 21,
+          "title": "Lời tiễn biệt người cha thứ hai",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            32
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-032",
+              "number": 1,
+              "title": "Lời tiễn biệt người cha thứ hai",
+              "file": "novels/main/definitive/definitive-part-03/arc-032.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-04",
+      "number": 4,
+      "roman": "IV",
+      "title": "Cái tên sau những chiếc mặt nạ",
+      "summary": "9 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-033",
+          "number": 33,
+          "readingOrder": 22,
+          "title": "Chiếc ghế Hokage",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            33
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-033",
+              "number": 1,
+              "title": "Chiếc ghế Hokage",
+              "file": "novels/main/definitive/definitive-part-04/arc-033.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-034",
+          "number": 34,
+          "readingOrder": 23,
+          "title": "Bóng tối dưới lòng Konoha",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            34
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-034",
+              "number": 1,
+              "title": "Bóng tối dưới lòng Konoha",
+              "file": "novels/main/definitive/definitive-part-04/arc-034.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-035",
+          "number": 35,
+          "readingOrder": 24,
+          "title": "Sau lớp mặt nạ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            35
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-035",
+              "number": 1,
+              "title": "Sau lớp mặt nạ",
+              "file": "novels/main/definitive/definitive-part-04/arc-035.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-036",
+          "number": 36,
+          "readingOrder": 25,
+          "title": "Con mắt của Shisui",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            36
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-036",
+              "number": 1,
+              "title": "Con mắt của Shisui",
+              "file": "novels/main/definitive/definitive-part-04/arc-036.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-037",
+          "number": 37,
+          "readingOrder": 26,
+          "title": "Hai con đường trong bóng tối",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            37
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-037",
+              "number": 1,
+              "title": "Hai con đường trong bóng tối",
+              "file": "novels/main/definitive/definitive-part-04/arc-037.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-038",
+          "number": 38,
+          "readingOrder": 27,
+          "title": "Kẻ không xứng đáng được tha thứ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            38
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-038",
+              "number": 1,
+              "title": "Kẻ không xứng đáng được tha thứ",
+              "file": "novels/main/definitive/definitive-part-04/arc-038.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-039",
+          "number": 39,
+          "readingOrder": 28,
+          "title": "Phán quyết trong Kamui",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            39
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-039",
+              "number": 1,
+              "title": "Phán quyết trong Kamui",
+              "file": "novels/main/definitive/definitive-part-04/arc-039.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-040",
+          "number": 40,
+          "readingOrder": 29,
+          "title": "Ngày Gốc sụp đổ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            40
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-040",
+              "number": 1,
+              "title": "Ngày Gốc sụp đổ",
+              "file": "novels/main/definitive/definitive-part-04/arc-040.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-041",
+          "number": 41,
+          "readingOrder": 30,
+          "title": "Sự thật dưới lòng Konoha",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            41
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-041",
+              "number": 1,
+              "title": "Sự thật dưới lòng Konoha",
+              "file": "novels/main/definitive/definitive-part-04/arc-041.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-05",
+      "number": 5,
+      "roman": "V",
+      "title": "Hai người, hai chiến tuyến",
+      "summary": "13 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-042",
+          "number": 42,
+          "readingOrder": 31,
+          "title": "Lời tuyên chiến",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            42
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-042",
+              "number": 1,
+              "title": "Lời tuyên chiến",
+              "file": "novels/main/definitive/definitive-part-05/arc-042.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-043",
+          "number": 43,
+          "readingOrder": 32,
+          "title": "Gặp lại giữa sương mù",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            43
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-043",
+              "number": 1,
+              "title": "Gặp lại giữa sương mù",
+              "file": "novels/main/definitive/definitive-part-05/arc-043.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-044",
+          "number": 44,
+          "readingOrder": 33,
+          "title": "Một chỗ trong đội y tế",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            44
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-044",
+              "number": 1,
+              "title": "Một chỗ trong đội y tế",
+              "file": "novels/main/definitive/definitive-part-05/arc-044.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-045",
+          "number": 45,
+          "readingOrder": 34,
+          "title": "Bệnh viện đi cùng chiến tuyến",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            45
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-045",
+              "number": 1,
+              "title": "Bệnh viện đi cùng chiến tuyến",
+              "file": "novels/main/definitive/definitive-part-05/arc-045.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-046",
+          "number": 46,
+          "readingOrder": 35,
+          "title": "Năm làng, một lời thề",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            46
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-046",
+              "number": 1,
+              "title": "Năm làng, một lời thề",
+              "file": "novels/main/definitive/definitive-part-05/arc-046.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-048",
+          "number": 48,
+          "readingOrder": 36,
+          "title": "Quân bài cuối của Konoha",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            48
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-048",
+              "number": 1,
+              "title": "Quân bài cuối của Konoha",
+              "file": "novels/main/definitive/definitive-part-05/arc-048.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-047",
+          "number": 47,
+          "readingOrder": 37,
+          "title": "Giới hạn cuối cùng",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            47
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-047",
+              "number": 1,
+              "title": "Giới hạn cuối cùng",
+              "file": "novels/main/definitive/definitive-part-05/arc-047.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-049",
+          "number": 49,
+          "readingOrder": 38,
+          "title": "Đại chiến Nhẫn giả lần thứ tư",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            49
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-049",
+              "number": 1,
+              "title": "Đại chiến Nhẫn giả lần thứ tư",
+              "file": "novels/main/definitive/definitive-part-05/arc-049.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-050",
+          "number": 50,
+          "readingOrder": 39,
+          "title": "Lá thư giữa chiến trường",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            50
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-050",
+              "number": 1,
+              "title": "Lá thư giữa chiến trường",
+              "file": "novels/main/definitive/definitive-part-05/arc-050.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-051",
+          "number": 51,
+          "readingOrder": 40,
+          "title": "Kẻ mang gương mặt người thương",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            51
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-051",
+              "number": 1,
+              "title": "Kẻ mang gương mặt người thương",
+              "file": "novels/main/definitive/definitive-part-05/arc-051.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-052",
+          "number": 52,
+          "readingOrder": 41,
+          "title": "Trước giờ xuất trận",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            52
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-052",
+              "number": 1,
+              "title": "Trước giờ xuất trận",
+              "file": "novels/main/definitive/definitive-part-05/arc-052.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-053",
+          "number": 53,
+          "readingOrder": 42,
+          "title": "Năm Kage trước Madara",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            53
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-053",
+              "number": 1,
+              "title": "Năm Kage trước Madara",
+              "file": "novels/main/definitive/definitive-part-05/arc-053.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-054",
+          "number": 54,
+          "readingOrder": 43,
+          "title": "Người trở về từ hư không",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            54
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-054",
+              "number": 1,
+              "title": "Người trở về từ hư không",
+              "file": "novels/main/definitive/definitive-part-05/arc-054.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-06",
+      "number": 6,
+      "roman": "VI",
+      "title": "Cái giá của sức mạnh",
+      "summary": "14 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-055",
+          "number": 55,
+          "readingOrder": 44,
+          "title": "Cuộc giải cứu Cửu Vĩ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            55
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-055",
+              "number": 1,
+              "title": "Cuộc giải cứu Cửu Vĩ",
+              "file": "novels/main/definitive/definitive-part-06/arc-055.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-056",
+          "number": 56,
+          "readingOrder": 45,
+          "title": "Câu hỏi của Đệ Nhị",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            56
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-056",
+              "number": 1,
+              "title": "Câu hỏi của Đệ Nhị",
+              "file": "novels/main/definitive/definitive-part-06/arc-056.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-057",
+          "number": 57,
+          "readingOrder": 46,
+          "title": "Lựa chọn của Kurama",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            57
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-057",
+              "number": 1,
+              "title": "Lựa chọn của Kurama",
+              "file": "novels/main/definitive/definitive-part-06/arc-057.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-058",
+          "number": 58,
+          "readingOrder": 47,
+          "title": "Obito Lục Đạo",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            58
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-058",
+              "number": 1,
+              "title": "Obito Lục Đạo",
+              "file": "novels/main/definitive/definitive-part-06/arc-058.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-059",
+          "number": 59,
+          "readingOrder": 48,
+          "title": "Viên Cầu Đạo Ngọc đầu tiên",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            59
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-059",
+              "number": 1,
+              "title": "Viên Cầu Đạo Ngọc đầu tiên",
+              "file": "novels/main/definitive/definitive-part-06/arc-059.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-060",
+          "number": 60,
+          "readingOrder": 49,
+          "title": "Hai Uchiha trên chiến trường",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            60
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-060",
+              "number": 1,
+              "title": "Hai Uchiha trên chiến trường",
+              "file": "novels/main/definitive/definitive-part-06/arc-060.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-061",
+          "number": 61,
+          "readingOrder": 50,
+          "title": "Ngọn lửa tuổi trẻ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            61
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-061",
+              "number": 1,
+              "title": "Ngọn lửa tuổi trẻ",
+              "file": "novels/main/definitive/definitive-part-06/arc-061.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-062",
+          "number": 62,
+          "readingOrder": 51,
+          "title": "Giành lại sinh mệnh từ Tử Môn",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            62
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-062",
+              "number": 1,
+              "title": "Giành lại sinh mệnh từ Tử Môn",
+              "file": "novels/main/definitive/definitive-part-06/arc-062.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-063",
+          "number": 63,
+          "readingOrder": 52,
+          "title": "Ba người thừa kế",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            63
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-063",
+              "number": 1,
+              "title": "Ba người thừa kế",
+              "file": "novels/main/definitive/definitive-part-06/arc-063.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-064",
+          "number": 64,
+          "readingOrder": 53,
+          "title": "Cội nguồn chakra",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            64
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-064",
+              "number": 1,
+              "title": "Cội nguồn chakra",
+              "file": "novels/main/definitive/definitive-part-06/arc-064.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-065",
+          "number": 65,
+          "readingOrder": 54,
+          "title": "Ba anh em cùng một chiến tuyến",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            65
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-065",
+              "number": 1,
+              "title": "Ba anh em cùng một chiến tuyến",
+              "file": "novels/main/definitive/definitive-part-06/arc-065.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-066",
+          "number": 66,
+          "readingOrder": 55,
+          "title": "Bốn chiếc bóng của Madara",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            66
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-066",
+              "number": 1,
+              "title": "Bốn chiếc bóng của Madara",
+              "file": "novels/main/definitive/definitive-part-06/arc-066.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-067",
+          "number": 67,
+          "readingOrder": 56,
+          "title": "Liên minh tan vỡ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            67
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-067",
+              "number": 1,
+              "title": "Liên minh tan vỡ",
+              "file": "novels/main/definitive/definitive-part-06/arc-067.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-068",
+          "number": 68,
+          "readingOrder": 57,
+          "title": "Hai Uchiha, hai con đường",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            68
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-068",
+              "number": 1,
+              "title": "Hai Uchiha, hai con đường",
+              "file": "novels/main/definitive/definitive-part-06/arc-068.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-07",
+      "number": 7,
+      "roman": "VII",
+      "title": "Những người còn thức",
+      "summary": "12 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-069",
+          "number": 69,
+          "readingOrder": 58,
+          "title": "Vô Hạn Nguyệt Độc",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            69
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-069",
+              "number": 1,
+              "title": "Vô Hạn Nguyệt Độc",
+              "file": "novels/main/definitive/definitive-part-07/arc-069.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-070",
+          "number": 70,
+          "readingOrder": 59,
+          "title": "Bàn tay của Hắc Zetsu",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            70
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-070",
+              "number": 1,
+              "title": "Bàn tay của Hắc Zetsu",
+              "file": "novels/main/definitive/definitive-part-07/arc-070.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-071",
+          "number": 71,
+          "readingOrder": 60,
+          "title": "Ōtsutsuki Kaguya",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            71
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-071",
+              "number": 1,
+              "title": "Ōtsutsuki Kaguya",
+              "file": "novels/main/definitive/definitive-part-07/arc-071.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-072",
+          "number": 72,
+          "readingOrder": 61,
+          "title": "Giữa những chiều không gian",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            72
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-072",
+              "number": 1,
+              "title": "Giữa những chiều không gian",
+              "file": "novels/main/definitive/definitive-part-07/arc-072.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-073",
+          "number": 73,
+          "readingOrder": 62,
+          "title": "Những người đồng đội không thể thay thế",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            73
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-073",
+              "number": 1,
+              "title": "Những người đồng đội không thể thay thế",
+              "file": "novels/main/definitive/definitive-part-07/arc-073.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-074",
+          "number": 74,
+          "readingOrder": 63,
+          "title": "Kaguya giải phóng sức mạnh Thập Vĩ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            74
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-074",
+              "number": 1,
+              "title": "Kaguya giải phóng sức mạnh Thập Vĩ",
+              "file": "novels/main/definitive/definitive-part-07/arc-074.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-075",
+          "number": 75,
+          "readingOrder": 64,
+          "title": "Lời chuộc tội của Obito",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            75
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-075",
+              "number": 1,
+              "title": "Lời chuộc tội của Obito",
+              "file": "novels/main/definitive/definitive-part-07/arc-075.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-076",
+          "number": 76,
+          "readingOrder": 65,
+          "title": "Đôi mắt bạn để lại",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            76
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-076",
+              "number": 1,
+              "title": "Đôi mắt bạn để lại",
+              "file": "novels/main/definitive/definitive-part-07/arc-076.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-077",
+          "number": 77,
+          "readingOrder": 66,
+          "title": "Trận chiến cuối cùng với Kaguya",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            77
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-077",
+              "number": 1,
+              "title": "Trận chiến cuối cùng với Kaguya",
+              "file": "novels/main/definitive/definitive-part-07/arc-077.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-078",
+          "number": 78,
+          "readingOrder": 67,
+          "title": "Di sản cuối cùng của Uchiha Madara",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            78
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-078",
+              "number": 1,
+              "title": "Di sản cuối cùng của Uchiha Madara",
+              "file": "novels/main/definitive/definitive-part-07/arc-078.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-079",
+          "number": 79,
+          "readingOrder": 68,
+          "title": "Lời thỉnh cầu với chín Vĩ thú",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            79
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-079",
+              "number": 1,
+              "title": "Lời thỉnh cầu với chín Vĩ thú",
+              "file": "novels/main/definitive/definitive-part-07/arc-079.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-080",
+          "number": 80,
+          "readingOrder": 69,
+          "title": "Ngày Shingetsu ra đời",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            80
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-080",
+              "number": 1,
+              "title": "Ngày Shingetsu ra đời",
+              "file": "novels/main/definitive/definitive-part-07/arc-080.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-08",
+      "number": 8,
+      "roman": "VIII",
+      "title": "Con đường về nhà",
+      "summary": "10 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-081",
+          "number": 81,
+          "readingOrder": 70,
+          "title": "Cuộc cách mạng của Uchiha Sasuke",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            81
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-081",
+              "number": 1,
+              "title": "Cuộc cách mạng của Uchiha Sasuke",
+              "file": "novels/main/definitive/definitive-part-08/arc-081.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-082",
+          "number": 82,
+          "readingOrder": 71,
+          "title": "Thung lũng Tận Cùng",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            82
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-082",
+              "number": 1,
+              "title": "Thung lũng Tận Cùng",
+              "file": "novels/main/definitive/definitive-part-08/arc-082.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-083",
+          "number": 83,
+          "readingOrder": 72,
+          "title": "Cơn thịnh nộ của người anh trai",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            83
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-083",
+              "number": 1,
+              "title": "Cơn thịnh nộ của người anh trai",
+              "file": "novels/main/definitive/definitive-part-08/arc-083.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-084",
+          "number": 84,
+          "readingOrder": 73,
+          "title": "Ba anh em trở về",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            84
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-084",
+              "number": 1,
+              "title": "Ba anh em trở về",
+              "file": "novels/main/definitive/definitive-part-08/arc-084.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-085",
+          "number": 85,
+          "readingOrder": 74,
+          "title": "Người em đã chờ đợi",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            85
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-085",
+              "number": 1,
+              "title": "Người em đã chờ đợi",
+              "file": "novels/main/definitive/definitive-part-08/arc-085.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-086",
+          "number": 86,
+          "readingOrder": 75,
+          "title": "Giấc mơ và hiện thực",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            86
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-086",
+              "number": 1,
+              "title": "Giấc mơ và hiện thực",
+              "file": "novels/main/definitive/definitive-part-08/arc-086.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-087",
+          "number": 87,
+          "readingOrder": 76,
+          "title": "Sự chia tay của bốn Hokage",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            87
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-087",
+              "number": 1,
+              "title": "Sự chia tay của bốn Hokage",
+              "file": "novels/main/definitive/definitive-part-08/arc-087.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-088",
+          "number": 88,
+          "readingOrder": 77,
+          "title": "Bình minh sau Đại chiến",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            88
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-088",
+              "number": 1,
+              "title": "Bình minh sau Đại chiến",
+              "file": "novels/main/definitive/definitive-part-08/arc-088.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-089",
+          "number": 89,
+          "readingOrder": 78,
+          "title": "Trở về Làng Lá",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            89
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-089",
+              "number": 1,
+              "title": "Trở về Làng Lá",
+              "file": "novels/main/definitive/definitive-part-08/arc-089.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-090",
+          "number": 90,
+          "readingOrder": 79,
+          "title": "Bức ảnh của ba anh em",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            90
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-090",
+              "number": 1,
+              "title": "Bức ảnh của ba anh em",
+              "file": "novels/main/definitive/definitive-part-08/arc-090.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-09",
+      "number": 9,
+      "roman": "IX",
+      "title": "Lời xin lỗi của Konoha",
+      "summary": "7 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-091",
+          "number": 91,
+          "readingOrder": 80,
+          "title": "Phiên tòa xét xử Shimura Danzō",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            91
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-091",
+              "number": 1,
+              "title": "Phiên tòa xét xử Shimura Danzō",
+              "file": "novels/main/definitive/definitive-part-09/arc-091.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-092",
+          "number": 92,
+          "readingOrder": 81,
+          "title": "Sự thật sau những năm dài",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            92
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-092",
+              "number": 1,
+              "title": "Sự thật sau những năm dài",
+              "file": "novels/main/definitive/definitive-part-09/arc-092.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-093",
+          "number": 93,
+          "readingOrder": 82,
+          "title": "Trách nhiệm của những người cầm quyền",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            93
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-093",
+              "number": 1,
+              "title": "Trách nhiệm của những người cầm quyền",
+              "file": "novels/main/definitive/definitive-part-09/arc-093.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-094",
+          "number": 94,
+          "readingOrder": 83,
+          "title": "Ngày Konoha cúi đầu",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            94
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-094",
+              "number": 1,
+              "title": "Ngày Konoha cúi đầu",
+              "file": "novels/main/definitive/definitive-part-09/arc-094.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-095",
+          "number": 95,
+          "readingOrder": 84,
+          "title": "Tối hậu thư dành cho Konoha",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            95
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-095",
+              "number": 1,
+              "title": "Tối hậu thư dành cho Konoha",
+              "file": "novels/main/definitive/definitive-part-09/arc-095.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-096",
+          "number": 96,
+          "readingOrder": 85,
+          "title": "Cuộc chạy đua vũ trang trong bóng tối",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            96
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-096",
+              "number": 1,
+              "title": "Cuộc chạy đua vũ trang trong bóng tối",
+              "file": "novels/main/definitive/definitive-part-09/arc-096.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-097",
+          "number": 97,
+          "readingOrder": 86,
+          "title": "Hiệp ước kiểm soát vũ trang Nhẫn giới",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            97
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-097",
+              "number": 1,
+              "title": "Hiệp ước kiểm soát vũ trang Nhẫn giới",
+              "file": "novels/main/definitive/definitive-part-09/arc-097.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-10",
+      "number": 10,
+      "roman": "X",
+      "title": "Những chiếc ghế quanh bàn họp",
+      "summary": "12 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-098",
+          "number": 98,
+          "readingOrder": 87,
+          "title": "Quốc gia bị bỏ quên",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            98
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-098",
+              "number": 1,
+              "title": "Quốc gia bị bỏ quên",
+              "file": "novels/main/definitive/definitive-part-10/arc-098.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-099",
+          "number": 99,
+          "readingOrder": 88,
+          "title": "Cuộc tranh giành quyền lực tại Vũ Quốc",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            99
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-099",
+              "number": 1,
+              "title": "Cuộc tranh giành quyền lực tại Vũ Quốc",
+              "file": "novels/main/definitive/definitive-part-10/arc-099.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-100",
+          "number": 100,
+          "readingOrder": 89,
+          "title": "Hòa bình không thể áp đặt",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            100
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-100",
+              "number": 1,
+              "title": "Hòa bình không thể áp đặt",
+              "file": "novels/main/definitive/definitive-part-10/arc-100.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-101",
+          "number": 101,
+          "readingOrder": 90,
+          "title": "Bình minh trên Vũ Quốc",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            101
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-101",
+              "number": 1,
+              "title": "Bình minh trên Vũ Quốc",
+              "file": "novels/main/definitive/definitive-part-10/arc-101.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-102",
+          "number": 102,
+          "readingOrder": 91,
+          "title": "Tiếng nói của các tiểu quốc",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            102
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-102",
+              "number": 1,
+              "title": "Tiếng nói của các tiểu quốc",
+              "file": "novels/main/definitive/definitive-part-10/arc-102.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-103",
+          "number": 103,
+          "readingOrder": 92,
+          "title": "Hội nghị quốc tế đầu tiên của Nhẫn giới",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            103
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-103",
+              "number": 1,
+              "title": "Hội nghị quốc tế đầu tiên của Nhẫn giới",
+              "file": "novels/main/definitive/definitive-part-10/arc-103.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-104",
+          "number": 104,
+          "readingOrder": 93,
+          "title": "Liên hiệp Nhẫn giới",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            104
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-104",
+              "number": 1,
+              "title": "Liên hiệp Nhẫn giới",
+              "file": "novels/main/definitive/definitive-part-10/arc-104.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-105",
+          "number": 105,
+          "readingOrder": 94,
+          "title": "Hiệp ước Thiết Quốc",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            105
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-105",
+              "number": 1,
+              "title": "Hiệp ước Thiết Quốc",
+              "file": "novels/main/definitive/definitive-part-10/arc-105.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-106",
+          "number": 106,
+          "readingOrder": 95,
+          "title": "Khủng hoảng kinh tế hậu chiến",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            106
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-106",
+              "number": 1,
+              "title": "Khủng hoảng kinh tế hậu chiến",
+              "file": "novels/main/definitive/definitive-part-10/arc-106.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-107",
+          "number": 107,
+          "readingOrder": 96,
+          "title": "Cuộc cải cách kinh tế Làng Lá",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            107
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-107",
+              "number": 1,
+              "title": "Cuộc cải cách kinh tế Làng Lá",
+              "file": "novels/main/definitive/definitive-part-10/arc-107.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-108",
+          "number": 108,
+          "readingOrder": 97,
+          "title": "Liên minh y tế quốc tế",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            108
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-108",
+              "number": 1,
+              "title": "Liên minh y tế quốc tế",
+              "file": "novels/main/definitive/definitive-part-10/arc-108.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-109",
+          "number": 109,
+          "readingOrder": 98,
+          "title": "Con đường thương mại Nhẫn giới",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            109
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-109",
+              "number": 1,
+              "title": "Con đường thương mại Nhẫn giới",
+              "file": "novels/main/definitive/definitive-part-10/arc-109.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-11",
+      "number": 11,
+      "roman": "XI",
+      "title": "Tương lai có thể đổi thay",
+      "summary": "6 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-110",
+          "number": 110,
+          "readingOrder": 99,
+          "title": "Biến động tại Huyết Ngục",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            110
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-110",
+              "number": 1,
+              "title": "Biến động tại Huyết Ngục",
+              "file": "novels/main/definitive/definitive-part-11/arc-110.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-111",
+          "number": 111,
+          "readingOrder": 100,
+          "title": "Vụ ám sát Đại danh",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            111
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-111",
+              "number": 1,
+              "title": "Vụ ám sát Đại danh",
+              "file": "novels/main/definitive/definitive-part-11/arc-111.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-112",
+          "number": 112,
+          "readingOrder": 101,
+          "title": "Một ngày không làm anh hùng",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            112
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-112",
+              "number": 1,
+              "title": "Một ngày không làm anh hùng",
+              "file": "novels/main/definitive/definitive-part-11/arc-112.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-113",
+          "number": 113,
+          "readingOrder": 102,
+          "title": "Tương lai không được phép tồn tại",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            113
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-113",
+              "number": 1,
+              "title": "Tương lai không được phép tồn tại",
+              "file": "novels/main/definitive/definitive-part-11/arc-113.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-114",
+          "number": 114,
+          "readingOrder": 103,
+          "title": "Vết nứt đầu tiên của định mệnh",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            114
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-114",
+              "number": 1,
+              "title": "Vết nứt đầu tiên của định mệnh",
+              "file": "novels/main/definitive/definitive-part-11/arc-114.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-115",
+          "number": 115,
+          "readingOrder": 104,
+          "title": "Hokage Đệ Lục",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            115
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-115",
+              "number": 1,
+              "title": "Hokage Đệ Lục",
+              "file": "novels/main/definitive/definitive-part-11/arc-115.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-12",
+      "number": 12,
+      "roman": "XII",
+      "title": "Làm cha, làm thầy",
+      "summary": "9 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-116",
+          "number": 116,
+          "readingOrder": 105,
+          "title": "Bình minh của thế hệ mới",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            116
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-116",
+              "number": 1,
+              "title": "Bình minh của thế hệ mới",
+              "file": "novels/main/definitive/definitive-part-12/arc-116.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-117",
+          "number": 117,
+          "readingOrder": 106,
+          "title": "Một ngày làm cha",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            117
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-117",
+              "number": 1,
+              "title": "Một ngày làm cha",
+              "file": "novels/main/definitive/definitive-part-12/arc-117.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-118",
+          "number": 118,
+          "readingOrder": 107,
+          "title": "Ba học trò của Karashi",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            118
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-118",
+              "number": 1,
+              "title": "Ba học trò của Karashi",
+              "file": "novels/main/definitive/definitive-part-12/arc-118.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-119",
+          "number": 119,
+          "readingOrder": 108,
+          "title": "Bài học đầu tiên",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            119
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-119",
+              "number": 1,
+              "title": "Bài học đầu tiên",
+              "file": "novels/main/definitive/definitive-part-12/arc-119.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-120",
+          "number": 120,
+          "readingOrder": 109,
+          "title": "Những đồng tiền đầu tiên",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            120
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-120",
+              "number": 1,
+              "title": "Những đồng tiền đầu tiên",
+              "file": "novels/main/definitive/definitive-part-12/arc-120.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-121",
+          "number": 121,
+          "readingOrder": 110,
+          "title": "Cây cầu bị phá hủy",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            121
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-121",
+              "number": 1,
+              "title": "Cây cầu bị phá hủy",
+              "file": "novels/main/definitive/definitive-part-12/arc-121.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-122",
+          "number": 122,
+          "readingOrder": 111,
+          "title": "Mười bốn ngày rèn luyện",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            122
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-122",
+              "number": 1,
+              "title": "Mười bốn ngày rèn luyện",
+              "file": "novels/main/definitive/definitive-part-12/arc-122.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-123",
+          "number": 123,
+          "readingOrder": 112,
+          "title": "Nhiệm vụ vượt cấp",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            123
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-123",
+              "number": 1,
+              "title": "Nhiệm vụ vượt cấp",
+              "file": "novels/main/definitive/definitive-part-12/arc-123.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-124",
+          "number": 124,
+          "readingOrder": 113,
+          "title": "Đại họa mang tên đàn gà",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            124
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-124",
+              "number": 1,
+              "title": "Đại họa mang tên đàn gà",
+              "file": "novels/main/definitive/definitive-part-12/arc-124.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-13",
+      "number": 13,
+      "roman": "XIII",
+      "title": "Đôi mắt và những người kế thừa",
+      "summary": "6 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-125",
+          "number": 125,
+          "readingOrder": 114,
+          "title": "Tân Nguyệt thức giấc",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            125
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-125",
+              "number": 1,
+              "title": "Tân Nguyệt thức giấc",
+              "file": "novels/main/definitive/definitive-part-13/arc-125.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-126",
+          "number": 126,
+          "readingOrder": 115,
+          "title": "Đôi mắt của Sasuke",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            126
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-126",
+              "number": 1,
+              "title": "Đôi mắt của Sasuke",
+              "file": "novels/main/definitive/definitive-part-13/arc-126.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-127",
+          "number": 127,
+          "readingOrder": 116,
+          "title": "Đội 7 mới",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            127
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-127",
+              "number": 1,
+              "title": "Đội 7 mới",
+              "file": "novels/main/definitive/definitive-part-13/arc-127.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-128",
+          "number": 128,
+          "readingOrder": 117,
+          "title": "Trước cửa phòng thi",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            128
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-128",
+              "number": 1,
+              "title": "Trước cửa phòng thi",
+              "file": "novels/main/definitive/definitive-part-13/arc-128.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-129",
+          "number": 129,
+          "readingOrder": 118,
+          "title": "Bản lĩnh của một nhẫn giả",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            129
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-129",
+              "number": 1,
+              "title": "Bản lĩnh của một nhẫn giả",
+              "file": "novels/main/definitive/definitive-part-13/arc-129.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-130",
+          "number": 130,
+          "readingOrder": 119,
+          "title": "Năm ngày trong Rừng Chết",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            130
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-130",
+              "number": 1,
+              "title": "Năm ngày trong Rừng Chết",
+              "file": "novels/main/definitive/definitive-part-13/arc-130.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definitive-part-14",
+      "number": 14,
+      "roman": "XIV",
+      "title": "Những trận đấu của Đội 7",
+      "summary": "12 chương theo thứ tự bản biên tập.",
+      "arcs": [
+        {
+          "id": "definitive-source-131",
+          "number": 131,
+          "readingOrder": 120,
+          "title": "Haruto và Raiden",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            131
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-131",
+              "number": 1,
+              "title": "Haruto và Raiden",
+              "file": "novels/main/definitive/definitive-part-14/arc-131.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-132",
+          "number": 132,
+          "readingOrder": 121,
+          "title": "Nước gặp băng",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            132
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-132",
+              "number": 1,
+              "title": "Nước gặp băng",
+              "file": "novels/main/definitive/definitive-part-14/arc-132.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-133",
+          "number": 133,
+          "readingOrder": 122,
+          "title": "Nước cờ của Sōta",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            133
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-133",
+              "number": 1,
+              "title": "Nước cờ của Sōta",
+              "file": "novels/main/definitive/definitive-part-14/arc-133.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-134",
+          "number": 134,
+          "readingOrder": 123,
+          "title": "Ba mươi ngày cho hai tuyệt kỹ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            134
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-134",
+              "number": 1,
+              "title": "Ba mươi ngày cho hai tuyệt kỹ",
+              "file": "novels/main/definitive/definitive-part-14/arc-134.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-135",
+          "number": 135,
+          "readingOrder": 124,
+          "title": "Viêm Loa Toàn Hoàn",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            135
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-135",
+              "number": 1,
+              "title": "Viêm Loa Toàn Hoàn",
+              "file": "novels/main/definitive/definitive-part-14/arc-135.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-136",
+          "number": 136,
+          "readingOrder": 125,
+          "title": "Thiên Điểu trong sương",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            136
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-136",
+              "number": 1,
+              "title": "Thiên Điểu trong sương",
+              "file": "novels/main/definitive/definitive-part-14/arc-136.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-137",
+          "number": 137,
+          "readingOrder": 126,
+          "title": "Lửa và băng",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            137
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-137",
+              "number": 1,
+              "title": "Lửa và băng",
+              "file": "novels/main/definitive/definitive-part-14/arc-137.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-138",
+          "number": 138,
+          "readingOrder": 127,
+          "title": "Trong tầm mắt Byakugan",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            138
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-138",
+              "number": 1,
+              "title": "Trong tầm mắt Byakugan",
+              "file": "novels/main/definitive/definitive-part-14/arc-138.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-139",
+          "number": 139,
+          "readingOrder": 128,
+          "title": "Haruto đối đầu Daigo",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            139
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-139",
+              "number": 1,
+              "title": "Haruto đối đầu Daigo",
+              "file": "novels/main/definitive/definitive-part-14/arc-139.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-140",
+          "number": 140,
+          "readingOrder": 129,
+          "title": "Bão đuổi mặt trời",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            140
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-140",
+              "number": 1,
+              "title": "Bão đuổi mặt trời",
+              "file": "novels/main/definitive/definitive-part-14/arc-140.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-141",
+          "number": 141,
+          "readingOrder": 130,
+          "title": "Cánh cổng bị cấm",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            141
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-141",
+              "number": 1,
+              "title": "Cánh cổng bị cấm",
+              "file": "novels/main/definitive/definitive-part-14/arc-141.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-142",
+          "number": 142,
+          "readingOrder": 131,
+          "title": "Ngọn lửa tuổi trẻ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            142
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-142",
+              "number": 1,
+              "title": "Ngọn lửa tuổi trẻ",
+              "file": "novels/main/definitive/definitive-part-14/arc-142.md",
+              "status": "published",
+              "updated": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "extras": [
     {
       "id": "family",

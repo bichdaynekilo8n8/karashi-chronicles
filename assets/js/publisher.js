@@ -1,6 +1,6 @@
 import {indexCatalog, validId, validDate, two, root, currentSeries, validSeries, defaultSeries,
-  catalogPath, novelPath, seriesIndexPath, validateSeriesIndex, chapterDirectory, normalize} from './model.js?v=reading-batch-1';
-import {applyChanges, editStructure, editEpisode, storyFields, storyInput} from './edit-data.js?v=reading-batch-1';
+  catalogPath, novelPath, seriesIndexPath, validateSeriesIndex, chapterDirectory, normalize} from './model.js?v=definitive-1';
+import {applyChanges, editStructure, editEpisode, storyFields, storyInput} from './edit-data.js?v=definitive-1';
 import {deleteCatalogEntry, deletionLabels} from './delete-data.js';
 
 export const owner = 'bichdaynekilo8n8';

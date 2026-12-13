@@ -1,7 +1,7 @@
-import {currentSeries, episodeUrl, loadCatalog, two} from './model.js?v=reading-batch-1';
-import {esc} from './ui.js?v=reading-batch-1';
+import {currentSeries, episodeUrl, loadCatalog, two} from './model.js?v=definitive-1';
+import {esc} from './ui.js?v=definitive-1';
 import {appendEpisodes, groupIn, maxBatchBytes, maxBatchFiles, maxUploadBytes, prepareEpisode, suggestedId}
-  from './publisher.js?v=reading-batch-1';
+  from './publisher.js?v=definitive-1';
 
 export const batchUploadForm = `
   <details id="batch-upload" class="author-settings author-advanced">

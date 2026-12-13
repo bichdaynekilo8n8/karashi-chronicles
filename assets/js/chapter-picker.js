@@ -1,5 +1,5 @@
-import {episodeUrl, isPublished, normalize, two} from './model.js?v=reading-batch-1';
-import {esc, icon} from './ui.js?v=reading-batch-1';
+import {episodeUrl, isPublished, normalize, two} from './model.js?v=definitive-1';
+import {esc, icon} from './ui.js?v=definitive-1';
 
 export const chapterPickerDialog = `<dialog id="chapter-picker" class="chapter-picker" aria-labelledby="picker-heading">
   <div class="section-heading"><h2 id="picker-heading">Chọn tập</h2>

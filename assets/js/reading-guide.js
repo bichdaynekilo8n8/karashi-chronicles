@@ -1,4 +1,4 @@
-import {isPublished, publicationTime} from './model.js?v=reading-batch-1';
+import {isPublished, publicationTime, newestStoryFirst} from './model.js?v=definitive-1';
 
 export function newestEpisodes(books, catalogs, shelf, limit = 6) {
   return books.flatMap(book => {
@@ -6,6 +6,7 @@ export function newestEpisodes(books, catalogs, shelf, limit = 6) {
     const catalog = catalogs.get(book.id);
     return catalog ? [...catalog.main, ...catalog.extras].filter(isPublished).map(episode => ({book, episode})) : [];
   }).sort((a, b) => publicationTime(b.episode).localeCompare(publicationTime(a.episode)) ||
+    (a.book.id === b.book.id ? newestStoryFirst(a.episode, b.episode) : 0) ||
     b.episode.number - a.episode.number || a.book.title.localeCompare(b.book.title, 'vi')).slice(0, limit);
 }
 

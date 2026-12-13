@@ -1,5 +1,5 @@
-import {loadSeriesIndex, loadNovel, imageFile} from './model.js?v=reading-batch-1';
-import {main, esc, showError, icon} from './ui.js?v=reading-batch-1';
+import {loadSeriesIndex, loadNovel, imageFile} from './model.js?v=definitive-1';
+import {main, esc, showError, icon} from './ui.js?v=definitive-1';
 import {authorPage, storyPage} from './series-links.js';
 
 const query = new URLSearchParams(location.search);

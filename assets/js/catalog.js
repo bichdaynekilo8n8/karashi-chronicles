@@ -1,10 +1,11 @@
 import {storyPage} from './series-links.js';
-import {episodeUrl, inOrder, isPublished, loadCatalog, loadNovel, normalize, readingState, two, seriesPage, currentSeries} from './model.js?v=reading-batch-1';
-import {esc, icon, main, showError, latest, episodeList, groupName} from './ui.js?v=reading-batch-1';
+import {episodeUrl, inOrder, isPublished, loadCatalog, loadNovel, normalize, readingState, two, seriesPage, currentSeries} from './model.js?v=definitive-1';
+import {esc, icon, main, showError, latest, episodeList, groupName} from './ui.js?v=definitive-1';
 
 const params = new URLSearchParams(location.search);
 const batchSize = 40;
 const match = (words, value) => words.every(word => value.includes(word));
+const sourceTerms = arc => (Array.isArray(arc?.sourceArcs) ? arc.sourceArcs : []).map(n => ' ARC ' + String(n).padStart(3, '0') + ' ARC ' + n).join('');
 
 function resultList(results) {
   return `<ul class="result-list">${results.map(item => `
@@ -28,14 +29,14 @@ try {
     ...catalog.parts.flatMap(part => [
       {title: part.title, label: 'Phần ' + part.roman, href: '#' + part.id},
       ...inOrder(part.arcs).map(arc => ({
-        title: arc.title, label: 'Phần ' + part.roman + ' · ARC ' + two(arc.number), href: '#' + arc.id
+        title: arc.title, label: 'Phần ' + part.roman + ' · ARC ' + two(arc.number), sources: sourceTerms(arc), href: '#' + arc.id
       }))
     ]),
     ...catalog.groups.map(group => ({title: group.title, label: 'Nhóm ngoại truyện', href: seriesPage('extras.html', currentSeries, {}, group.id)}))
-  ].map(item => ({...item, search: normalize(item.title + ' ' + item.label)}));
+  ].map(item => ({...item, search: normalize(item.title + ' ' + item.label + (item.sources ?? ''))}));
   const searchEpisodes = published.map(episode => ({
     episode, search: normalize(episode.title + ' Tập ' + episode.number + ' ' + groupName(episode) + ' ' +
-      (episode.part ? 'Phần ' + episode.part.roman + ' ' + episode.part.title + ' ARC ' + two(episode.arc.number) : 'Ngoại truyện'))
+      (episode.part ? 'Phần ' + episode.part.roman + ' ' + episode.part.title + ' ARC ' + two(episode.arc.number) + sourceTerms(episode.arc) : 'Ngoại truyện'))
   }));
 
   main.innerHTML = `<section class="shell page-section">

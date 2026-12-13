@@ -1,5 +1,5 @@
-import {indexCatalog} from './model.js?v=reading-batch-1';
-import {structureEntries, structureLabels} from './edit-data.js?v=reading-batch-1';
+import {indexCatalog} from './model.js?v=definitive-1';
+import {structureEntries, structureLabels} from './edit-data.js?v=definitive-1';
 
 export const deletionLabels = {episode: 'Tập truyện', ...structureLabels, series: 'Toàn bộ truyện'};
 

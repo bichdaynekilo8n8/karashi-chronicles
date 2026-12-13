@@ -1,11 +1,15 @@
 {
   "title": "Karashi Chronicles",
-  "subtitle": "Biên niên sử Uchiha Karashi",
+  "subtitle": "Biên niên sử Uchiha Karashi · Bản biên tập",
   "author": "Nguyễn Tấn Bá Bích",
   "format": "Light novel · Naruto / Boruto UV",
-  "status": "Đang sáng tác",
-  "description": "Từ những ngày thơ ấu ở khu Uchiha đến thời của thế hệ Boruto, câu chuyện theo chân Karashi và gia đình anh qua những lựa chọn để lại dấu ấn lên cả hai thế hệ shinobi.",
-  "genres": ["Hành động", "Phiêu lưu", "Gia đình"],
+  "status": "Bản biên tập · đến ARC 142",
+  "description": "Bản biên tập từ ARC 001 đến ARC 142, gồm 131 chương chia thành 14 phần. Các ARC đầu được gộp theo mạch truyện. Đọc theo mục lục để theo chân Karashi và gia đình qua hai thế hệ shinobi.",
+  "genres": [
+    "Hành động",
+    "Phiêu lưu",
+    "Gia đình"
+  ],
   "banner": "assets/illustrations/karashi-moon.webp",
   "bannerLayout": "portrait-left",
   "readerBackground": "assets/illustrations/karashi-moon.webp",

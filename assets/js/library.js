@@ -1,8 +1,8 @@
 import {loadSeriesIndex, loadNovel, imageFile, normalize, episodeUrl,
-  validId, readingState, savedSeries, toggleSavedSeries, loadCatalog, publicationTime, two} from './model.js?v=reading-batch-1';
-import {main, esc, icon, showError} from './ui.js?v=reading-batch-1';
+  validId, readingState, savedSeries, toggleSavedSeries, loadCatalog, publicationTime, two} from './model.js?v=definitive-1';
+import {main, esc, icon, showError} from './ui.js?v=definitive-1';
 import {storyPage} from './series-links.js';
-import {newestEpisodes, readingGuide} from './reading-guide.js?v=reading-batch-1';
+import {newestEpisodes, readingGuide} from './reading-guide.js?v=definitive-1';
 
 const param = new URLSearchParams(location.search);
 const publicationDate = new Intl.DateTimeFormat('vi-VN', {dateStyle: 'medium', timeZone: 'Asia/Ho_Chi_Minh'});
@@ -10,7 +10,7 @@ const story = param.get('series');
 if (story && document.body.dataset.page === 'library' && !location.pathname.endsWith('/library.html')) {
   // Previous introductions used the home URL with a series query.
   document.body.dataset.page = 'story';
-  await import('./home.js?v=reading-batch-1');
+  await import('./home.js?v=definitive-1');
 } else try {
   const {series} = await loadSeriesIndex();
   const loaded = await Promise.allSettled(series.map(async item => ({...await loadNovel(item.id), ...item})));

@@ -26,8 +26,11 @@ export const episodeUrl = (id, series = currentSeries) => seriesPage('reader.htm
 export const chapterDirectory = (kind, series = currentSeries) =>
   (series === defaultSeries ? 'novels/' : 'novels/series/' + series + '/') + (kind === 'extra' ? 'extras' : 'main');
 export const statusLabels = { published: 'Đã xuất bản', draft: 'Bản nháp', sample: 'Bản mẫu' };
-export const inOrder = entries => [...entries].sort((a, b) => a.number - b.number);
-export const newestFirst = (a, b) => b.updated.localeCompare(a.updated);
+const readingOrder = entry => Number.isSafeInteger(entry.readingOrder) ? entry.readingOrder : entry.number;
+export const inOrder = entries => [...entries].sort((a, b) => readingOrder(a) - readingOrder(b));
+export const newestStoryFirst = (a, b) => Number.isSafeInteger(a.arc?.readingOrder) && Number.isSafeInteger(b.arc?.readingOrder)
+  ? b.arc.readingOrder - a.arc.readingOrder : 0;
+export const newestFirst = (a, b) => b.updated.localeCompare(a.updated) || newestStoryFirst(a, b);
 export const isPublished = episode => episode.status === 'published';
 export const publicationTime = episode => episode.publishedAt ?? episode.updated + 'T00:00:00.000Z';
 export const formatDate = value => new Intl.DateTimeFormat('vi-VN', {dateStyle: 'medium', timeZone: 'UTC'})

@@ -1,4 +1,4 @@
-import {indexCatalog, publicationTime, validDate} from './model.js?v=reading-batch-1';
+import {indexCatalog, publicationTime, validDate} from './model.js?v=definitive-1';
 
 export const storyStatuses = ['Đang sáng tác', 'Hoàn thành', 'Tạm dừng'];
 export const structureLabels = {part: 'Phần truyện', arc: 'ARC', extra: 'Nhóm ngoại truyện'};

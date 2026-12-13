@@ -1,5 +1,5 @@
-import {two} from './model.js?v=reading-batch-1';
-import {esc} from './ui.js?v=reading-batch-1';
+import {two} from './model.js?v=definitive-1';
+import {esc} from './ui.js?v=definitive-1';
 import {deletionEntries, deletionLabels} from './delete-data.js';
 
 export const deletionForm = `
