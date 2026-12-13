@@ -315,6 +315,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-03-tap-08.md",
               "sourcePage": 30
+            },
+            {
+              "id": "arc-03-tap-09",
+              "number": 9,
+              "title": "Mạng người và nhiệm vụ đầu tiên",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T14:34:51.936Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-03-tap-09.md",
+              "sourcePage": 31
             }
           ]
         }
