@@ -1504,6 +1504,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-10.md",
               "sourcePage": 139
+            },
+            {
+              "id": "arc-13-tap-11",
+              "number": 11,
+              "title": "Về nhà thôi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:05:33.785Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-11.md",
+              "sourcePage": 140
             }
           ]
         }
