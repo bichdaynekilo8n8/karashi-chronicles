@@ -1186,6 +1186,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-01.md",
               "sourcePage": 109
+            },
+            {
+              "id": "arc-11-tap-02",
+              "number": 2,
+              "title": "Vỡ bờ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:10:47.046Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-02.md",
+              "sourcePage": 110
             }
           ]
         }
