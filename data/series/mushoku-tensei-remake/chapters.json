@@ -842,6 +842,25 @@
               "sourcePage": 78
             }
           ]
+        },
+        {
+          "id": "arc-08",
+          "number": 8,
+          "title": "Thu phục các học viên đặc cách",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-08-tap-01",
+              "number": 1,
+              "title": "Sức mạnh ngoài tầm với – Phần trước",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:15:25.742Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-08-tap-01.md",
+              "sourcePage": 79
+            }
+          ]
         }
       ]
     }
