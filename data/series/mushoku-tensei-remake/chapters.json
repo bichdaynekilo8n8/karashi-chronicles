@@ -1355,6 +1355,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-04.md",
               "sourcePage": 125
+            },
+            {
+              "id": "arc-12-tap-05",
+              "number": 5,
+              "title": "Hành trình qua sa mạc",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:38:04.840Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-05.md",
+              "sourcePage": 126
             }
           ]
         }
