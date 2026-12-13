@@ -1342,6 +1342,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-53.md",
               "sourcePage": 130
+            },
+            {
+              "id": "arc-03-tap-54",
+              "number": 54,
+              "title": "Đàm phán liên minh",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:55:22.635Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-54.md",
+              "sourcePage": 131
             }
           ]
         }
