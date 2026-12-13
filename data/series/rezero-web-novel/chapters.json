@@ -1831,6 +1831,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-12.md",
               "sourcePage": 178
+            },
+            {
+              "id": "arc-04-tap-13",
+              "number": 13,
+              "title": "Toan tính của Roswaal",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:58:12.643Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-13.md",
+              "sourcePage": 179
             }
           ]
         }
