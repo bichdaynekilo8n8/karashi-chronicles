@@ -623,6 +623,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-35.md",
               "sourcePage": 59
+            },
+            {
+              "id": "arc-02-tap-36",
+              "number": 36,
+              "title": "Chuyến thăm làng sớm hơn dự kiến",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:28:01.193Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-36.md",
+              "sourcePage": 60
             }
           ]
         }
