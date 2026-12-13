@@ -1127,6 +1127,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-10-tap-03.md",
               "sourcePage": 104
+            },
+            {
+              "id": "arc-10-tap-04",
+              "number": 4,
+              "title": "Tiệc cưới: Chuẩn bị",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:08:39.786Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-10-tap-04.md",
+              "sourcePage": 105
             }
           ]
         }
