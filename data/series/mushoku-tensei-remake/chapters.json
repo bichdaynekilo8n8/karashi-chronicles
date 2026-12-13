@@ -1444,6 +1444,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-04.md",
               "sourcePage": 133
+            },
+            {
+              "id": "arc-13-tap-05",
+              "number": 5,
+              "title": "Tiến triển suôn sẻ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:43:34.382Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-05.md",
+              "sourcePage": 134
             }
           ]
         }
