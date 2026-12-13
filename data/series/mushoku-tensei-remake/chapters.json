@@ -104,6 +104,16 @@
           "status": "published",
           "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-10.md",
           "sourcePage": 115
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-11",
+          "number": 11,
+          "title": "Mài nanh",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T17:35:28.743Z",
+          "status": "published",
+          "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-11.md",
+          "sourcePage": 121
         }
       ]
     }
