@@ -66,6 +66,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-06.md",
           "sourcePage": 162
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-07",
+          "number": 7,
+          "title": "Natsuki Rem",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T21:30:50.771Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-07.md",
+          "sourcePage": 163
         }
       ]
     }
