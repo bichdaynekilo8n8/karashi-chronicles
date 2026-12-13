@@ -1731,6 +1731,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-02.md",
               "sourcePage": 159
+            },
+            {
+              "id": "arc-15-tap-03",
+              "number": 3,
+              "title": "Quá khứ, lời nguyền, triệu hồi và ghen tuông",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:33:55.612Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-03.md",
+              "sourcePage": 160
             }
           ]
         }
