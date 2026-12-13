@@ -663,6 +663,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-39.md",
               "sourcePage": 63
+            },
+            {
+              "id": "arc-02-tap-40",
+              "number": 40,
+              "title": "Nanh ma thú",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:30:10.403Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-40.md",
+              "sourcePage": 64
             }
           ]
         }
