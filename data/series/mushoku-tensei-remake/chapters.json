@@ -1434,6 +1434,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-03.md",
               "sourcePage": 132
+            },
+            {
+              "id": "arc-13-tap-04",
+              "number": 4,
+              "title": "Pháp sư bất khuất",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:42:59.334Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-04.md",
+              "sourcePage": 133
             }
           ]
         }
