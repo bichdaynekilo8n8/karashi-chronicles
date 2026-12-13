@@ -2806,6 +2806,25 @@
               "sourcePage": 260
             }
           ]
+        },
+        {
+          "id": "arc-23",
+          "number": 23,
+          "title": "Quyết chiến",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-23-tap-01",
+              "number": 1,
+              "title": "Họp bàn kế hoạch tác chiến",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:36:47.982Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-23-tap-01.md",
+              "sourcePage": 261
+            }
+          ]
         }
       ]
     }
