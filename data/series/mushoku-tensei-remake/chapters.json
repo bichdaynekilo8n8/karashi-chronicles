@@ -869,6 +869,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-08-tap-02.md",
               "sourcePage": 80
+            },
+            {
+              "id": "arc-08-tap-03",
+              "number": 3,
+              "title": "Vụ bắt cóc và giam giữ hai tiểu thư thú tộc – Phần trước",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:35:04.260Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-08-tap-03.md",
+              "sourcePage": 81
             }
           ]
         }
