@@ -2541,6 +2541,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-81.md",
               "sourcePage": 249
+            },
+            {
+              "id": "arc-04-tap-82",
+              "number": 82,
+              "title": "Lừa nhau",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T23:31:33.025Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-82.md",
+              "sourcePage": 250
             }
           ]
         }
