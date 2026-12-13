@@ -295,6 +295,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-03-tap-06.md",
               "sourcePage": 28
+            },
+            {
+              "id": "arc-03-tap-07",
+              "number": 7,
+              "title": "Hội Mạo hiểm giả",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T14:05:08.535Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-03-tap-07.md",
+              "sourcePage": 29
             }
           ]
         }
