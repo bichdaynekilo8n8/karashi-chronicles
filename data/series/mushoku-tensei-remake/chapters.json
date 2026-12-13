@@ -533,6 +533,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-05-tap-02.md",
               "sourcePage": 50
+            },
+            {
+              "id": "arc-05-tap-03",
+              "number": 3,
+              "title": "Cha con cãi nhau",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:33:50.061Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-05-tap-03.md",
+              "sourcePage": 51
             }
           ]
         }
