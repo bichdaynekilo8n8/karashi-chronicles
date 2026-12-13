@@ -1781,6 +1781,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-07.md",
               "sourcePage": 173
+            },
+            {
+              "id": "arc-04-tap-08",
+              "number": 8,
+              "title": "Cuộc hội ngộ mong đợi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:55:51.432Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-08.md",
+              "sourcePage": 174
             }
           ]
         }
