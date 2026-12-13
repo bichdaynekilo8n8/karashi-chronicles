@@ -503,6 +503,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-23.md",
               "sourcePage": 47
+            },
+            {
+              "id": "arc-02-tap-24",
+              "number": 24,
+              "title": "Buổi sáng hằng mong đợi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:03:45.111Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-24.md",
+              "sourcePage": 48
             }
           ]
         }
