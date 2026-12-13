@@ -2101,6 +2101,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-39.md",
               "sourcePage": 205
+            },
+            {
+              "id": "arc-04-tap-40",
+              "number": 40,
+              "title": "Người hợp tác",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T22:30:35.422Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-40.md",
+              "sourcePage": 206
             }
           ]
         }
