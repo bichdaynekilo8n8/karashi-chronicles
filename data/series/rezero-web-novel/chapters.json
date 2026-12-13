@@ -413,6 +413,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-14.md",
               "sourcePage": 38
+            },
+            {
+              "id": "arc-02-tap-15",
+              "number": 15,
+              "title": "Tính sai lần hai và kỳ vọng tan vỡ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:58:03.080Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-15.md",
+              "sourcePage": 39
             }
           ]
         }
