@@ -2883,6 +2883,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-23-tap-07.md",
               "sourcePage": 267
+            },
+            {
+              "id": "arc-23-tap-08",
+              "number": 8,
+              "title": "Thủ đô",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:39:55.570Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-23-tap-08.md",
+              "sourcePage": 268
             }
           ]
         }
