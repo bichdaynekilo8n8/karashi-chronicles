@@ -2267,6 +2267,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-02.md",
               "sourcePage": 209
+            },
+            {
+              "id": "arc-19-tap-03",
+              "number": 3,
+              "title": "Lễ nhập học và chủ tịch hội học sinh",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:41:24.006Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-03.md",
+              "sourcePage": 210
             }
           ]
         }
