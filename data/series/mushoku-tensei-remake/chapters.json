@@ -1662,6 +1662,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-08.md",
               "sourcePage": 153
+            },
+            {
+              "id": "arc-14-tap-09",
+              "number": 9,
+              "title": "Tiệc sinh nhật",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:13:36.240Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-09.md",
+              "sourcePage": 154
             }
           ]
         }
