@@ -988,6 +988,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-09-tap-01.md",
               "sourcePage": 91
+            },
+            {
+              "id": "arc-09-tap-02",
+              "number": 2,
+              "title": "Pháp sư hộ vệ Fitz xuất hiện",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:43:08.909Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-09-tap-02.md",
+              "sourcePage": 92
             }
           ]
         }
