@@ -454,6 +454,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-04-tap-05.md",
               "sourcePage": 43
+            },
+            {
+              "id": "arc-04-tap-06",
+              "number": 6,
+              "title": "Những đứa trẻ thú tộc",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:05:22.559Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-04-tap-06.md",
+              "sourcePage": 44
             }
           ]
         }
