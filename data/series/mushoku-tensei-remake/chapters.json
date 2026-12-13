@@ -3072,6 +3072,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-24-tap-03.md",
               "sourcePage": 285
+            },
+            {
+              "id": "arc-24-tap-04",
+              "number": 4,
+              "title": "Hậu truyện: Mở đầu số không",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T22:07:09.345Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-24-tap-04.md",
+              "sourcePage": 286
             }
           ]
         }
