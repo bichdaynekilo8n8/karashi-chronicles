@@ -922,6 +922,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-12.md",
               "sourcePage": 88
+            },
+            {
+              "id": "arc-03-tap-13",
+              "number": 13,
+              "title": "Đồng hương",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:04:52.098Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-13.md",
+              "sourcePage": 89
             }
           ]
         }
