@@ -820,6 +820,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-07-tap-04.md",
               "sourcePage": 76
+            },
+            {
+              "id": "arc-07-tap-05",
+              "number": 5,
+              "title": "Ngày đầu nhập học – Phần sau",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:14:27.398Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-07-tap-05.md",
+              "sourcePage": 77
             }
           ]
         }
