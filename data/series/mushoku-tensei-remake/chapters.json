@@ -2297,6 +2297,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-05.md",
               "sourcePage": 212
+            },
+            {
+              "id": "arc-19-tap-06",
+              "number": 6,
+              "title": "Khởi nghiệp",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:42:46.333Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-06.md",
+              "sourcePage": 213
             }
           ]
         }
