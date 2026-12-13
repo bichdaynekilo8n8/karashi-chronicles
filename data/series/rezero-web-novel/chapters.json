@@ -1222,6 +1222,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-41.md",
               "sourcePage": 118
+            },
+            {
+              "id": "arc-03-tap-42",
+              "number": 42,
+              "title": "Đêm đổ vỡ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:28:27.812Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-42.md",
+              "sourcePage": 119
             }
           ]
         }
