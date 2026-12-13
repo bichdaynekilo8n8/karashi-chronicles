@@ -1292,6 +1292,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-48.md",
               "sourcePage": 125
+            },
+            {
+              "id": "arc-03-tap-49",
+              "number": 49,
+              "title": "Con thú tận thế",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:34:21.023Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-49.md",
+              "sourcePage": 126
             }
           ]
         }
