@@ -123,6 +123,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-01-tap-10.md",
               "sourcePage": 10
+            },
+            {
+              "id": "arc-01-tap-11",
+              "number": 11,
+              "title": "Cái giá của một lời lỡ miệng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:22:53.889Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-01-tap-11.md",
+              "sourcePage": 11
             }
           ]
         }
