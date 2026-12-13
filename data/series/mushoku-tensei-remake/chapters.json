@@ -2704,6 +2704,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-22-tap-01.md",
               "sourcePage": 250
+            },
+            {
+              "id": "arc-22-tap-02",
+              "number": 2,
+              "title": "Nỗi lo của Tử Thần",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:11:40.715Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-22-tap-02.md",
+              "sourcePage": 251
             }
           ]
         }
