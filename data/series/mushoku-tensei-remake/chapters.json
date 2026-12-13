@@ -1397,6 +1397,25 @@
               "sourcePage": 129
             }
           ]
+        },
+        {
+          "id": "arc-13",
+          "number": 13,
+          "title": "Mê cung",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-13-tap-01",
+              "number": 1,
+              "title": "Nắm rõ tình hình",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:40:29.528Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-01.md",
+              "sourcePage": 130
+            }
+          ]
         }
       ]
     }
