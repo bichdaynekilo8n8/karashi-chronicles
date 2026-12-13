@@ -2337,6 +2337,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-09.md",
               "sourcePage": 216
+            },
+            {
+              "id": "arc-19-tap-10",
+              "number": 10,
+              "title": "Trận chiến tiếp theo",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:44:28.074Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-10.md",
+              "sourcePage": 217
             }
           ]
         }
