@@ -1731,6 +1731,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-02.md",
               "sourcePage": 168
+            },
+            {
+              "id": "arc-04-tap-03",
+              "number": 3,
+              "title": "Gặp lại mà chẳng hiểu nhau",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:35:20.276Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-03.md",
+              "sourcePage": 169
             }
           ]
         }
