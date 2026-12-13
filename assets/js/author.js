@@ -3,11 +3,12 @@ import {loadCatalog, loadNovel, loadSeriesIndex, indexCatalog, episodeFile, epis
 import {markdownFragment, countWords} from './markdown.js';
 import {esc, icon, showError, main} from './ui.js?v=reading-batch-1';
 import {appendEpisode, github, githubPublisher, groupIn, maxUploadBytes, onPublicPages, owner,
-  prepareEpisode, prepareSeries, suggestedId, tokenSetup} from './publisher.js?v=reading-batch-1';
+  prepareEpisode, prepareSeries, suggestedId, tokenSetup} from './publisher.js?v=content-delete-1';
 import {artworkFields, bindArtwork} from './artwork.js?v=series-artwork';
 import {authorPage, storyPage} from './series-links.js';
-import {editingForms, bindEditing} from './author-edit.js?v=reading-batch-1';
+import {editingForms, bindEditing} from './author-edit.js?v=content-delete-1';
 import {batchUploadForm, bindBatchUpload} from './author-batch.js?v=reading-batch-1';
+import {deletionForm, bindDeletion} from './author-delete.js';
 
 const tokenKey = 'karashi-chronicles:github-author';
 const numberFormat = new Intl.NumberFormat('vi');
@@ -36,7 +37,9 @@ function download(name, contents, type) {
 }
 
 try {
-  const [initialBase, registry] = await Promise.all([loadCatalog(), loadSeriesIndex()]);
+  const createOnly = new URLSearchParams(location.search).has('create');
+  const emptyCatalog = () => indexCatalog({version: 1, parts: [], extras: [], examples: []});
+  const [initialBase, registry] = await Promise.all([createOnly ? emptyCatalog() : loadCatalog(), loadSeriesIndex()]);
   let base = initialBase;
   const books = await Promise.all(registry.series.map(async entry => {
     try {
@@ -46,9 +49,8 @@ try {
       return {...entry, title: entry.id};
     }
   }));
-  const book = books.find(entry => entry.id === currentSeries);
+  const book = createOnly ? {id: currentSeries, title: ''} : books.find(entry => entry.id === currentSeries);
   if (!book) throw new Error('Truyện chưa có trong thư viện.');
-  const createOnly = new URLSearchParams(location.search).has('create');
   document.title = createOnly ? 'Tạo truyện UV · Thư viện' : 'Quản lý · ' + book.title;
   let client;
   let connectionBusy = false;
@@ -61,6 +63,7 @@ try {
   let seriesWatch = 0;
   let editing;
   let batch;
+  let deletion;
 
   main.innerHTML = `<section class="shell page-section manage-workspace">
     <a class="text-link manage-back" href="author.html">Danh sách quản lý truyện</a>
@@ -129,6 +132,7 @@ try {
           <p class="form-message" role="status"></p>
         </form>
       </details>
+      ${deletionForm}
       </div>
     </section>
     <div class="author-layout" ${createOnly ? 'hidden' : ''}>
@@ -249,7 +253,8 @@ try {
     connectionMessage.textContent = 'Đang kiểm tra GitHub…';
     try {
       const candidate = githubPublisher(token);
-      base = await candidate.authenticate();
+      const connected = await candidate.authenticate(createOnly ? null : currentSeries);
+      if (!createOnly) base = connected;
       client = candidate;
       sessionToken(token);
       tokenInput.value = '';
@@ -257,8 +262,7 @@ try {
       connection.open = false;
       renderGroups();
       renderParts();
-      editing?.refresh();
-      batch?.refresh();
+      refreshEditors();
     } catch (error) {
       sessionToken('');
       connectionMessage.textContent = error.message;
@@ -282,6 +286,19 @@ try {
     showConnection();
     tokenInput.focus();
   });
+  function refreshEditors() {
+    editing?.refresh();
+    batch?.refresh();
+    deletion?.refresh();
+  }
+
+  function updateCatalog(catalog) {
+    base = catalog;
+    renderParts();
+    renderGroups();
+    refreshEditors();
+  }
+
   const remembered = sessionToken();
   if (remembered) void connect(remembered);
   else connection.open = true;
@@ -407,9 +424,7 @@ try {
     showStatus('Đang lưu tập và cập nhật mục lục trên GitHub…');
     try {
       const result = await client.publish(source);
-      base = result.catalog;
-      editing?.refresh();
-      batch?.refresh();
+      updateCatalog(result.catalog);
       showStatus('Đã lưu lên GitHub. Đang đợi GitHub Pages cập nhật…', true);
       addLink('Xem commit', github + '/commit/' + result.sha);
       addLink('Tiến trình deploy', github + '/actions');
@@ -598,33 +613,19 @@ try {
       autoId = autoNumber = true;
       refreshIdentity();
     }
-    editing?.refresh();
-    batch?.refresh();
+    refreshEditors();
     status.textContent = 'Đã thêm ARC vào truyện. Bạn có thể soạn tập ngay.';
   });
 
   batch = bindBatchUpload({
     getCatalog: () => base, getClient: () => client, bindSave: bindStructure, addLink: structureLink, today,
-    canChange: () => !publishing && !savingStructure,
-    updateCatalog(catalog) {
-      base = catalog;
-      renderParts();
-      renderGroups();
-      editing?.refresh();
-      batch?.refresh();
-    }
+    canChange: () => !publishing && !savingStructure, updateCatalog
   });
 
   editing = bindEditing({
     book, series: currentSeries, getCatalog: () => base, getClient: () => client, bindSave: bindStructure,
     getBusy: () => publishing || savingStructure,
-    updateCatalog(catalog) {
-      base = catalog;
-      renderParts();
-      renderGroups();
-      editing?.refresh();
-      batch?.refresh();
-    },
+    updateCatalog,
     updateBook(novel) {
       book.title = novel.title;
       book.novel = novel;
@@ -632,6 +633,21 @@ try {
       document.querySelector('#manage-title').textContent = novel.title;
       document.querySelector('#artwork-story-title').textContent = novel.title;
       seriesSelect.selectedOptions[0].textContent = novel.title;
+      deletion?.refresh();
+    }
+  });
+  if (!createOnly) deletion = bindDeletion({
+    book, getCatalog: () => base, getClient: () => client, bindSave: bindStructure, updateCatalog,
+    addLink: (status, title, sha) => structureLink(status, title, github + '/commit/' + sha),
+    onSeriesDeleted(title, sha) {
+      ++watchSequence;
+      main.innerHTML = `<section class="shell page-section">
+        <div class="page-intro"><h1>Đã xóa truyện</h1>
+          <p>“${esc(title)}” đã được gỡ trên GitHub. Trang công khai sẽ cập nhật sau khi triển khai.</p></div>
+        <div class="actions"><a class="button primary" href="author.html">Về Quản lý truyện</a>
+          <a class="button" href="${github}/commit/${sha}">Xem commit</a></div>
+      </section>`;
+      main.focus();
     }
   });
   field('updated').value = today();

@@ -530,6 +530,12 @@ body[data-reader-font="sans"] { --reader-font: var(--sans); }
 .author-edit-preview { margin: 0 13px 14px; border: 1px solid var(--line); border-radius: 6px; }
 .author-edit-preview .prose { max-width: 72ch; padding: 0 13px 13px; }
 #episode-edit-visibility { margin: 0; }
+.delete-confirmation { width: min(520px, calc(100vw - 28px)); padding: 20px; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 9px; }
+.delete-confirmation::backdrop { background: #0009; }
+.delete-confirmation h2 { overflow-wrap: anywhere; }
+.delete-confirmation .actions { justify-content: end; padding: 0; }
+.delete-button { color: #fff; background: #992d3d; border-color: #992d3d; }
+.delete-button:hover { background: #792230; }
 .story-links { margin-top: 15px; gap: 19px; color: #edb4b5; }
 @media (max-width: 530px) {
   .manager-intro { flex-wrap: wrap; }

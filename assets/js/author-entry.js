@@ -4,7 +4,7 @@ import {authorPage, storyPage} from './series-links.js';
 
 const query = new URLSearchParams(location.search);
 if (query.has('series') || query.has('create') || query.has('edit')) {
-  await import('./author.js?v=reading-batch-1');
+  await import('./author.js?v=content-delete-1');
 } else try {
   const {series} = await loadSeriesIndex();
   const books = await Promise.all(series.map(async book => {

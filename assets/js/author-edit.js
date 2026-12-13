@@ -122,8 +122,9 @@ export function bindEditing({book, series, getCatalog, getClient, bindSave, upda
     const entries = structureEntries(getCatalog(), type.value);
     treeSelect.innerHTML = entries.map(entry => option(entry.id, (type.value === 'arc' ? 'ARC ' + two(entry.number) + ' · ' :
       type.value === 'part' ? 'Phần ' + entry.roman + ' · ' : '') + entry.title)).join('');
-    if (entries.some(entry => entry.id === previous)) treeSelect.value = previous;
-    if (selectLatest) showTreeItem();
+    const hasPrevious = entries.some(entry => entry.id === previous);
+    if (hasPrevious) treeSelect.value = previous;
+    if (selectLatest || !hasPrevious) showTreeItem();
   }
 
   function refreshEpisodes() {
@@ -269,7 +270,10 @@ export function bindEditing({book, series, getCatalog, getClient, bindSave, upda
     refresh() {
       refreshTree();
       refreshEpisodes();
-      if (selected) {
+      if (selected && !getCatalog().byId.has(selected.id)) {
+        episodeSelect.value = '';
+        void openEpisode('');
+      } else if (selected) {
         const group = input(editor, 'group');
         const previous = group.value;
         refreshDestinations();

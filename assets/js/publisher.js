@@ -1,6 +1,7 @@
 import {indexCatalog, validId, validDate, two, root, currentSeries, validSeries, defaultSeries,
   catalogPath, novelPath, seriesIndexPath, validateSeriesIndex, chapterDirectory, normalize} from './model.js?v=reading-batch-1';
 import {applyChanges, editStructure, editEpisode, storyFields, storyInput} from './edit-data.js?v=reading-batch-1';
+import {deleteCatalogEntry, deletionLabels} from './delete-data.js';
 
 export const owner = 'bichdaynekilo8n8';
 const repository = 'karashi-chronicles';
@@ -195,13 +196,13 @@ export function githubPublisher(token, request = fetch) {
     }
   }
 
-  async function authenticate() {
+  async function authenticate(series = currentSeries) {
     const account = await call('/user');
     if (account.login?.toLowerCase() !== owner) {
       throw new Error('Hãy dùng token của tài khoản GitHub ' + owner + '.');
     }
     const sha = await head();
-    return catalog(sha);
+    return series === null ? validateSeriesIndex(await readJson(seriesIndexPath, sha)) : catalog(sha, series);
   }
 
   async function branchChange(prepare) {
@@ -416,8 +417,70 @@ export function githubPublisher(token, request = fetch) {
     });
   }
 
+  async function prepareDeletion(series, type, id) {
+    if (!validSeries(series) || !Object.hasOwn(deletionLabels, type) ||
+        (type === 'series' ? id !== series : !validId(id))) {
+      throw new Error('Mục cần xóa không hợp lệ.');
+    }
+    const approvedHead = await head();
+    const registry = validateSeriesIndex(await readJson(seriesIndexPath, approvedHead));
+    if (!registry.series.some(entry => entry.id === series)) {
+      throw new Error('Truyện đã được gỡ khỏi thư viện.');
+    }
+    const current = await catalog(approvedHead, series);
+    const wholeSeries = type === 'series';
+    const {title, catalog: remaining} = wholeSeries ?
+      {title: (await readJson(novelPath(series), approvedHead)).title} : deleteCatalogEntry(current, type, id);
+    const episodes = [...current.byId.values()].filter(episode => !remaining?.byId.has(episode.id));
+    const markdown = new Set(episodes.map(episode => episode.file));
+    if (markdown.size) {
+      const otherCatalogs = await Promise.all(registry.series.filter(entry => entry.id !== series)
+        .map(entry => catalog(approvedHead, entry.id)));
+      for (const other of otherCatalogs) {
+        for (const episode of other.byId.values()) markdown.delete(episode.file);
+      }
+    }
+
+    const paths = new Set(markdown);
+    if (wholeSeries) {
+      paths.add(novelPath(series));
+      paths.add(catalogPath(series));
+      registry.series = registry.series.filter(entry => entry.id !== series);
+    }
+    let blobs = [];
+    if (paths.size) {
+      const parent = await get('/git/commits/' + approvedHead);
+      if (!revision(parent.tree?.sha)) throw new Error('Không đọc được cây tệp của nhánh main.');
+      const tree = await get('/git/trees/' + parent.tree.sha + '?recursive=1');
+      if (!Array.isArray(tree.tree) || tree.truncated) {
+        throw new Error('GitHub chưa trả đủ danh sách tệp để xác nhận thao tác xóa.');
+      }
+      blobs = tree.tree.filter(entry => entry.type === 'blob' && paths.has(entry.path))
+        .map(({path, mode, type}) => ({path, mode, type, sha: null}));
+    }
+
+    return {
+      title,
+      impact: {
+        parts: current.parts.length - (remaining?.parts.length ?? 0),
+        arcs: current.parts.flatMap(part => part.arcs).length - (remaining?.parts.flatMap(part => part.arcs).length ?? 0),
+        groups: current.groups.length - (remaining?.groups.length ?? 0),
+        episodes: episodes.length,
+        markdown: blobs.filter(entry => markdown.has(entry.path)).length
+      },
+      commit: () => branchChange(sha => {
+        if (sha !== approvedHead) {
+          throw new Error('Nhánh main đã thay đổi. Hãy kiểm tra lại nội dung cần xóa và xác nhận lại.');
+        }
+        const items = wholeSeries ? [[seriesIndexPath, jsonText(registry)]] :
+          [[catalogPath(series), jsonText(remaining.data)]];
+        return {catalog: remaining, message: 'Delete ' + type + ' ' + series + ' / ' + id, items, blobs};
+      })
+    };
+  }
+
   return {authenticate, publish, publishBatch, createSeries, createArc, updateArtwork, updateStory,
-    createExtraGroup, updateStructure, readEpisode, updateEpisode};
+    createExtraGroup, updateStructure, readEpisode, updateEpisode, prepareDeletion};
 }
 
 export async function onPublicPages(source, request = fetch) {
