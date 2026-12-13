@@ -46,6 +46,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-04.md",
           "sourcePage": 76
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-05",
+          "number": 5,
+          "title": "Toan tính của các kỵ sĩ",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T20:01:17.269Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-05.md",
+          "sourcePage": 102
         }
       ]
     }
