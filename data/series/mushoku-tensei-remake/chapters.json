@@ -2823,6 +2823,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-23-tap-01.md",
               "sourcePage": 261
+            },
+            {
+              "id": "arc-23-tap-02",
+              "number": 2,
+              "title": "Thứ tôi hằng tìm kiếm",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:37:08.080Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-23-tap-02.md",
+              "sourcePage": 262
             }
           ]
         }
