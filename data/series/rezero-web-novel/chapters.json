@@ -36,6 +36,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-03.md",
           "sourcePage": 75
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-04",
+          "number": 4,
+          "title": "Vụ náo loạn mayonnaise lần thứ nhất",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T18:58:46.710Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-04.md",
+          "sourcePage": 76
         }
       ]
     }
