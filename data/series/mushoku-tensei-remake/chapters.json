@@ -3042,6 +3042,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-24-tap-01.md",
               "sourcePage": 282
+            },
+            {
+              "id": "arc-24-tap-02",
+              "number": 2,
+              "title": "34 tuổi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T22:05:48.146Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-24-tap-02.md",
+              "sourcePage": 283
             }
           ]
         }
