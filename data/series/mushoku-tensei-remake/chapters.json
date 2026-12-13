@@ -2081,6 +2081,25 @@
               "sourcePage": 190
             }
           ]
+        },
+        {
+          "id": "arc-18",
+          "number": 18,
+          "title": "Vương quốc Asura",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-18-tap-01",
+              "number": 1,
+              "title": "Khởi hành đến Vương quốc Asura",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:15:59.609Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-18-tap-01.md",
+              "sourcePage": 193
+            }
+          ]
         }
       ]
     }
