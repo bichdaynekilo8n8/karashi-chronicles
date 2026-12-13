@@ -6,7 +6,18 @@
       "id": "ngoai-truyen",
       "number": 1,
       "title": "Ngoại truyện",
-      "episodes": []
+      "episodes": [
+        {
+          "id": "ngoai-ngoai-truyen-tap-01",
+          "number": 1,
+          "title": "Trăng đang dõi theo",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T17:29:55.893Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-01.md",
+          "sourcePage": 24
+        }
+      ]
     }
   ],
   "parts": [
