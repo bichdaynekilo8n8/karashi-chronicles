@@ -962,6 +962,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-16.md",
               "sourcePage": 92
+            },
+            {
+              "id": "arc-03-tap-17",
+              "number": 17,
+              "title": "Bài diễn thuyết ngạo mạn",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:55:51.753Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-17.md",
+              "sourcePage": 93
             }
           ]
         }
