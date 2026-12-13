@@ -2128,6 +2128,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-18-tap-04.md",
               "sourcePage": 196
+            },
+            {
+              "id": "arc-18-tap-05",
+              "number": 5,
+              "title": "Tristina",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:17:41.795Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-18-tap-05.md",
+              "sourcePage": 197
             }
           ]
         }
