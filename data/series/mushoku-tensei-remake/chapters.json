@@ -204,6 +204,16 @@
           "status": "published",
           "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-20.md",
           "sourcePage": 249
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-21",
+          "number": 21,
+          "title": "Chúng con đã kết hôn",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T21:13:22.455Z",
+          "status": "published",
+          "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-21.md",
+          "sourcePage": 255
         }
       ]
     }
