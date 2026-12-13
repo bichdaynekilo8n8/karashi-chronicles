@@ -1622,6 +1622,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-04.md",
               "sourcePage": 149
+            },
+            {
+              "id": "arc-14-tap-05",
+              "number": 5,
+              "title": "Người cha uy nghiêm",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:11:53.576Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-05.md",
+              "sourcePage": 150
             }
           ]
         }
