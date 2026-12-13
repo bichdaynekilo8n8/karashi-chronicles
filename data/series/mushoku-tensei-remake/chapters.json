@@ -3062,6 +3062,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-24-tap-02.md",
               "sourcePage": 283
+            },
+            {
+              "id": "arc-24-tap-03",
+              "number": 3,
+              "title": "Thế giới sau khi chết",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T22:06:45.275Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-24-tap-03.md",
+              "sourcePage": 285
             }
           ]
         }
