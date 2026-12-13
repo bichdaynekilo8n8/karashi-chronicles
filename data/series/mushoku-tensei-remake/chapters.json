@@ -1206,6 +1206,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-03.md",
               "sourcePage": 111
+            },
+            {
+              "id": "arc-11-tap-04",
+              "number": 4,
+              "title": "Nỗi hoài niệm và sự day dứt",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:12:01.875Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-04.md",
+              "sourcePage": 112
             }
           ]
         }
