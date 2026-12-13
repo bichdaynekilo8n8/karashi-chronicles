@@ -387,6 +387,25 @@
               "sourcePage": 36
             }
           ]
+        },
+        {
+          "id": "arc-04",
+          "number": 4,
+          "title": "Hành trình vượt biển",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-04-tap-01",
+              "number": 1,
+              "title": "Cảng Wen",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T14:38:07.432Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-04-tap-01.md",
+              "sourcePage": 38
+            }
+          ]
         }
       ]
     }
