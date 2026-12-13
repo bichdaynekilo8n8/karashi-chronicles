@@ -812,6 +812,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-01.md",
               "sourcePage": 77
+            },
+            {
+              "id": "arc-03-tap-02",
+              "number": 2,
+              "title": "Chuyện trà của người hầu",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:59:36.831Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-02.md",
+              "sourcePage": 78
             }
           ]
         }
