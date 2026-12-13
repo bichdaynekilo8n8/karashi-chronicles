@@ -403,6 +403,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-13.md",
               "sourcePage": 37
+            },
+            {
+              "id": "arc-02-tap-14",
+              "number": 14,
+              "title": "Tuyên ngôn phản kháng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:56:59.052Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-14.md",
+              "sourcePage": 38
             }
           ]
         }
