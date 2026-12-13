@@ -1090,6 +1090,25 @@
               "sourcePage": 101
             }
           ]
+        },
+        {
+          "id": "arc-10",
+          "number": 10,
+          "title": "Tân hôn",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-10-tap-01",
+              "number": 1,
+              "title": "Những thứ cần chuẩn bị trước khi cưới – Phần trước",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:07:14.637Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-10-tap-01.md",
+              "sourcePage": 102
+            }
+          ]
         }
       ]
     }
