@@ -1302,6 +1302,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-49.md",
               "sourcePage": 126
+            },
+            {
+              "id": "arc-03-tap-50",
+              "number": 50,
+              "title": "Tội lỗi ở đâu",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:34:45.423Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-50.md",
+              "sourcePage": 127
             }
           ]
         }
