@@ -1345,6 +1345,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-03.md",
               "sourcePage": 124
+            },
+            {
+              "id": "arc-12-tap-04",
+              "number": 4,
+              "title": "Hệ sinh thái sa mạc",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:37:37.459Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-04.md",
+              "sourcePage": 125
             }
           ]
         }
