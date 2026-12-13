@@ -971,6 +971,25 @@
               "sourcePage": 89
             }
           ]
+        },
+        {
+          "id": "arc-09",
+          "number": 9,
+          "title": "Sylphiette",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-09-tap-01",
+              "number": 1,
+              "title": "Quá khứ của Sylphi",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:42:47.252Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-09-tap-01.md",
+              "sourcePage": 91
+            }
+          ]
         }
       ]
     }
