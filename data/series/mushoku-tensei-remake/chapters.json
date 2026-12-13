@@ -2913,6 +2913,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-23-tap-10.md",
               "sourcePage": 270
+            },
+            {
+              "id": "arc-23-tap-11",
+              "number": 11,
+              "title": "Dưới đáy Thung lũng Địa Long",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:41:24.671Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-23-tap-11.md",
+              "sourcePage": 271
             }
           ]
         }
