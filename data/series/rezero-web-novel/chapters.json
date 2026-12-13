@@ -1801,6 +1801,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-09.md",
               "sourcePage": 175
+            },
+            {
+              "id": "arc-04-tap-10",
+              "number": 10,
+              "title": "Hiện thân của cơn khát tri thức",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:56:45.727Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-10.md",
+              "sourcePage": 176
             }
           ]
         }
