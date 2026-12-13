@@ -443,6 +443,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-17.md",
               "sourcePage": 41
+            },
+            {
+              "id": "arc-02-tap-18",
+              "number": 18,
+              "title": "Cuộc tái ngộ lần thứ ba",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:59:43.003Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-18.md",
+              "sourcePage": 42
             }
           ]
         }
