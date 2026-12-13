@@ -673,6 +673,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-40.md",
               "sourcePage": 64
+            },
+            {
+              "id": "arc-02-tap-41",
+              "number": 41,
+              "title": "Quỷ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:30:33.999Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-41.md",
+              "sourcePage": 65
             }
           ]
         }
