@@ -1514,6 +1514,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-11.md",
               "sourcePage": 140
+            },
+            {
+              "id": "arc-13-tap-12",
+              "number": 12,
+              "title": "Trở về",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:05:56.390Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-13-tap-12.md",
+              "sourcePage": 141
             }
           ]
         }
