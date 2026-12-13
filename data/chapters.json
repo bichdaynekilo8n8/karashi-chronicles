@@ -2932,6 +2932,147 @@
           ]
         }
       ]
+    },
+    {
+      "id": "definitive-part-15",
+      "number": 15,
+      "roman": "XV",
+      "title": "Mái nhà của Karashi",
+      "summary": "Sáu chương đời thường về gia đình Karashi.",
+      "arcs": [
+        {
+          "id": "definitive-source-145",
+          "number": 145,
+          "readingOrder": 134,
+          "title": "Một ngày làm nội trợ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            145
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-145",
+              "number": 1,
+              "title": "Một ngày làm nội trợ",
+              "file": "novels/main/definitive/definitive-part-15/arc-145.md",
+              "status": "published",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:40:02.501Z"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-146",
+          "number": 146,
+          "readingOrder": 135,
+          "title": "Trở về quê hương của Roxy",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            146
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-146",
+              "number": 1,
+              "title": "Trở về quê hương của Roxy",
+              "file": "novels/main/definitive/definitive-part-15/arc-146.md",
+              "status": "published",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:40:02.501Z"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-147",
+          "number": 147,
+          "readingOrder": 136,
+          "title": "Kỳ nghỉ của ba gia đình",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            147
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-147",
+              "number": 1,
+              "title": "Kỳ nghỉ của ba gia đình",
+              "file": "novels/main/definitive/definitive-part-15/arc-147.md",
+              "status": "published",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:40:02.501Z"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-148",
+          "number": 148,
+          "readingOrder": 137,
+          "title": "Tưởng nhớ cha mẹ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            148
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-148",
+              "number": 1,
+              "title": "Tưởng nhớ cha mẹ",
+              "file": "novels/main/definitive/definitive-part-15/arc-148.md",
+              "status": "published",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:40:02.501Z"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-149",
+          "number": 149,
+          "readingOrder": 138,
+          "title": "Một sinh mệnh mới",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            149
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-149",
+              "number": 1,
+              "title": "Một sinh mệnh mới",
+              "file": "novels/main/definitive/definitive-part-15/arc-149.md",
+              "status": "published",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:40:02.501Z"
+            }
+          ]
+        },
+        {
+          "id": "definitive-source-150",
+          "number": 150,
+          "readingOrder": 139,
+          "title": "Đón Himawari",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            150
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-150",
+              "number": 1,
+              "title": "Đón Himawari",
+              "file": "novels/main/definitive/definitive-part-15/arc-150.md",
+              "status": "published",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:40:02.501Z"
+            }
+          ]
+        }
+      ]
     }
   ],
   "extras": [
