@@ -1196,6 +1196,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-02.md",
               "sourcePage": 110
+            },
+            {
+              "id": "arc-11-tap-03",
+              "number": 3,
+              "title": "Ba người góp trí",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:11:27.890Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-03.md",
+              "sourcePage": 111
             }
           ]
         }
