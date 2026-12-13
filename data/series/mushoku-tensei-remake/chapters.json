@@ -1761,6 +1761,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-05.md",
               "sourcePage": 162
+            },
+            {
+              "id": "arc-15-tap-06",
+              "number": 6,
+              "title": "Đi tìm Kishirika",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:35:53.481Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-06.md",
+              "sourcePage": 163
             }
           ]
         }
