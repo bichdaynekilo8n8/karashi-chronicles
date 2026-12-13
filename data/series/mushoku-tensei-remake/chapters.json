@@ -2307,6 +2307,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-06.md",
               "sourcePage": 213
+            },
+            {
+              "id": "arc-19-tap-07",
+              "number": 7,
+              "title": "Khởi nghiệp trong công ty",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:43:11.200Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-07.md",
+              "sourcePage": 214
             }
           ]
         }
