@@ -523,6 +523,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-05-tap-01.md",
               "sourcePage": 49
+            },
+            {
+              "id": "arc-05-tap-02",
+              "number": 2,
+              "title": "Một năm rưỡi của Paul",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:33:06.328Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-05-tap-02.md",
+              "sourcePage": 50
             }
           ]
         }
