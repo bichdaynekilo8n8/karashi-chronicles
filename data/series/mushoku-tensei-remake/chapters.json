@@ -345,6 +345,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-03-tap-11.md",
               "sourcePage": 33
+            },
+            {
+              "id": "arc-03-tap-12",
+              "number": 12,
+              "title": "Đứa trẻ và chiến binh",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T14:36:10.594Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-03-tap-12.md",
+              "sourcePage": 34
             }
           ]
         }
