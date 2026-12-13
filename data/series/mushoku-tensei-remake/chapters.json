@@ -1602,6 +1602,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-02.md",
               "sourcePage": 147
+            },
+            {
+              "id": "arc-14-tap-03",
+              "number": 3,
+              "title": "Luyện tập cùng Norn",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:10:57.923Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-03.md",
+              "sourcePage": 148
             }
           ]
         }
