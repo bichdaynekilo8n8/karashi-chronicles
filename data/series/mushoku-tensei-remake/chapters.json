@@ -1989,6 +1989,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-17-tap-04.md",
               "sourcePage": 183
+            },
+            {
+              "id": "arc-17-tap-05",
+              "number": 5,
+              "title": "Buổi tụ họp của cánh đàn ông",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:12:20.347Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-17-tap-05.md",
+              "sourcePage": 184
             }
           ]
         }
