@@ -179,6 +179,15 @@
               "publishedAt": "2026-12-13T13:31:25.226Z",
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-02-tap-04.md"
+            },
+            {
+              "id": "arc-02-tap-05",
+              "number": 5,
+              "title": "Tiểu thư lên mười",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T13:32:01.097Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-02-tap-05.md"
             }
           ]
         }
