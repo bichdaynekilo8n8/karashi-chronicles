@@ -932,6 +932,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-13.md",
               "sourcePage": 89
+            },
+            {
+              "id": "arc-03-tap-14",
+              "number": 14,
+              "title": "Vương tuyển bắt đầu",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:05:25.046Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-14.md",
+              "sourcePage": 90
             }
           ]
         }
