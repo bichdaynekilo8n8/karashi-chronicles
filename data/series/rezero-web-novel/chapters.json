@@ -343,6 +343,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-07.md",
               "sourcePage": 31
+            },
+            {
+              "id": "arc-02-tap-08",
+              "number": 8,
+              "title": "Chuyện của vương quốc và chuyện của cô ấy",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:53:45.229Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-08.md",
+              "sourcePage": 32
             }
           ]
         }
