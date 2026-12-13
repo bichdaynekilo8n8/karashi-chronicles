@@ -683,6 +683,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-41.md",
               "sourcePage": 65
+            },
+            {
+              "id": "arc-02-tap-42",
+              "number": 42,
+              "title": "Khoai hấp",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:30:59.221Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-42.md",
+              "sourcePage": 66
             }
           ]
         }
