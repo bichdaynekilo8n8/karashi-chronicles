@@ -1959,6 +1959,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-17-tap-01.md",
               "sourcePage": 180
+            },
+            {
+              "id": "arc-17-tap-02",
+              "number": 2,
+              "title": "Lời giải thích",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:11:02.889Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-17-tap-02.md",
+              "sourcePage": 181
             }
           ]
         }
