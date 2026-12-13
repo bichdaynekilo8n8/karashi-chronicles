@@ -1568,6 +1568,34 @@
           ]
         }
       ]
+    },
+    {
+      "id": "part-4",
+      "number": 4,
+      "roman": "IV",
+      "title": "THỜI TRƯỞNG THÀNH",
+      "summary": "",
+      "arcs": [
+        {
+          "id": "arc-14",
+          "number": 14,
+          "title": "Cuộc sống thường ngày",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-14-tap-01",
+              "number": 1,
+              "title": "Roxy trở thành giáo viên",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:09:54.452Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-01.md",
+              "sourcePage": 146
+            }
+          ]
+        }
+      ]
     }
   ]
 }
