@@ -206,6 +206,16 @@
               "publishedAt": "2026-12-13T13:33:06.550Z",
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-02-tap-07.md"
+            },
+            {
+              "id": "arc-02-tap-08",
+              "number": 8,
+              "title": "Bước ngoặt",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T13:35:23.386Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-02-tap-08.md",
+              "sourcePage": 21
             }
           ]
         }
