@@ -543,6 +543,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-27.md",
               "sourcePage": 51
+            },
+            {
+              "id": "arc-02-tap-28",
+              "number": 28,
+              "title": "Quyết tâm và lời thổ lộ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:24:09.487Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-28.md",
+              "sourcePage": 52
             }
           ]
         }
