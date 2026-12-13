@@ -1402,6 +1402,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-59.md",
               "sourcePage": 136
+            },
+            {
+              "id": "arc-03-tap-60",
+              "number": 60,
+              "title": "Wilhelm van Astrea",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:58:12.209Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-60.md",
+              "sourcePage": 137
             }
           ]
         }
