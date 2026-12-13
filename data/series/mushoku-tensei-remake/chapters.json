@@ -2257,6 +2257,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-01.md",
               "sourcePage": 207
+            },
+            {
+              "id": "arc-19-tap-02",
+              "number": 2,
+              "title": "Cô mèo mượn về",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:40:50.677Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-19-tap-02.md",
+              "sourcePage": 209
             }
           ]
         }
