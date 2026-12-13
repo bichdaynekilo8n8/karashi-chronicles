@@ -213,6 +213,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-01-tap-19.md",
               "sourcePage": 19
+            },
+            {
+              "id": "arc-01-tap-20",
+              "number": 20,
+              "title": "Trận chiến của tinh linh thuật sư",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:27:31.426Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-01-tap-20.md",
+              "sourcePage": 20
             }
           ]
         }
