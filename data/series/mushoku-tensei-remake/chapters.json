@@ -1942,6 +1942,25 @@
               "sourcePage": 179
             }
           ]
+        },
+        {
+          "id": "arc-17",
+          "number": 17,
+          "title": "Vương quốc",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-17-tap-01",
+              "number": 1,
+              "title": "Lời triệu tập",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:10:38.420Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-17-tap-01.md",
+              "sourcePage": 180
+            }
+          ]
         }
       ]
     }
