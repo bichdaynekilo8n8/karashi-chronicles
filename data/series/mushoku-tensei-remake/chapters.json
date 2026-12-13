@@ -1612,6 +1612,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-03.md",
               "sourcePage": 148
+            },
+            {
+              "id": "arc-14-tap-04",
+              "number": 4,
+              "title": "Em nuôi nó đấy",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:11:23.212Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-14-tap-04.md",
+              "sourcePage": 149
             }
           ]
         }
