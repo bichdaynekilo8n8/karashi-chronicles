@@ -1811,6 +1811,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-10.md",
               "sourcePage": 167
+            },
+            {
+              "id": "arc-15-tap-11",
+              "number": 11,
+              "title": "Kết thúc và khởi đầu",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:38:13.177Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-15-tap-11.md",
+              "sourcePage": 168
             }
           ]
         }
