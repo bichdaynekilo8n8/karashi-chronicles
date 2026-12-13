@@ -1791,6 +1791,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-08.md",
               "sourcePage": 174
+            },
+            {
+              "id": "arc-04-tap-09",
+              "number": 9,
+              "title": "Lăng mộ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:56:16.256Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-09.md",
+              "sourcePage": 175
             }
           ]
         }
