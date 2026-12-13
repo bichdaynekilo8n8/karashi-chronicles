@@ -889,6 +889,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-08-tap-04.md",
               "sourcePage": 82
+            },
+            {
+              "id": "arc-08-tap-05",
+              "number": 5,
+              "title": "Bí mật của cậu thiếu niên thiên tài – Phần trước",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:35:56.825Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-08-tap-05.md",
+              "sourcePage": 83
             }
           ]
         }
