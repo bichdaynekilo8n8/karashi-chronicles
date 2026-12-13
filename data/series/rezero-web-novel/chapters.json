@@ -63,6 +63,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-01-tap-04.md",
               "sourcePage": 4
+            },
+            {
+              "id": "arc-01-tap-05",
+              "number": 5,
+              "title": "Đền ơn vì được gối đầu",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:56:47.718Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-01-tap-05.md",
+              "sourcePage": 5
             }
           ]
         }
