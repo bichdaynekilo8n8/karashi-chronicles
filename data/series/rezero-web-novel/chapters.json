@@ -1042,6 +1042,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-24.md",
               "sourcePage": 100
+            },
+            {
+              "id": "arc-03-tap-25",
+              "number": 25,
+              "title": "Một mình",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:00:51.492Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-25.md",
+              "sourcePage": 101
             }
           ]
         }
