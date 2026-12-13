@@ -605,6 +605,25 @@
               "sourcePage": 56
             }
           ]
+        },
+        {
+          "id": "arc-06",
+          "number": 6,
+          "title": "Về quê",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-06-tap-01",
+              "number": 1,
+              "title": "Chọn đường đi",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T15:37:39.013Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-06-tap-01.md",
+              "sourcePage": 58
+            }
+          ]
         }
       ]
     }
