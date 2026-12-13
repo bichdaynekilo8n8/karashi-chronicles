@@ -2349,6 +2349,25 @@
               "sourcePage": 217
             }
           ]
+        },
+        {
+          "id": "arc-20",
+          "number": 20,
+          "title": "Zanoba",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-20-tap-01",
+              "number": 1,
+              "title": "Quyết tâm của Zanoba",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:44:51.939Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-01.md",
+              "sourcePage": 218
+            }
+          ]
         }
       ]
     }
