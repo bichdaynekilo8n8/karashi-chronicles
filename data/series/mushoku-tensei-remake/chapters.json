@@ -1018,6 +1018,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-09-tap-04.md",
               "sourcePage": 94
+            },
+            {
+              "id": "arc-09-tap-05",
+              "number": 5,
+              "title": "Kẻ chậm hiểu mà tinh ý",
+              "updated": "2026-12-13",
+              "publishedAt": "2026-12-13T16:44:39.562Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-09-tap-05.md",
+              "sourcePage": 95
             }
           ]
         }
