@@ -703,6 +703,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-02-tap-43.md",
               "sourcePage": 67
+            },
+            {
+              "id": "arc-02-tap-44",
+              "number": 44,
+              "title": "Tận dụng tuyệt vọng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T18:31:53.852Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-02-tap-44.md",
+              "sourcePage": 68
             }
           ]
         }
