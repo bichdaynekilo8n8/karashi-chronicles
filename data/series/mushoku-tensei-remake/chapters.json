@@ -1308,6 +1308,25 @@
               "sourcePage": 120
             }
           ]
+        },
+        {
+          "id": "arc-12",
+          "number": 12,
+          "title": "Đại lục Begaritt",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-12-tap-01",
+              "number": 1,
+              "title": "Lời chào tạm biệt",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:36:03.096Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-12-tap-01.md",
+              "sourcePage": 122
+            }
+          ]
         }
       ]
     }
