@@ -2416,6 +2416,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-06.md",
               "sourcePage": 223
+            },
+            {
+              "id": "arc-20-tap-07",
+              "number": 7,
+              "title": "Chiến tranh",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:40:27.247Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-20-tap-07.md",
+              "sourcePage": 224
             }
           ]
         }
