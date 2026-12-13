@@ -1811,6 +1811,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-10.md",
               "sourcePage": 176
+            },
+            {
+              "id": "arc-04-tap-11",
+              "number": 11,
+              "title": "Cơn phẫn nộ kiêu ngạo và lười biếng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T21:57:16.712Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-11.md",
+              "sourcePage": 177
             }
           ]
         }
