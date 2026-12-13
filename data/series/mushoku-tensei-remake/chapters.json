@@ -1286,6 +1286,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-10.md",
               "sourcePage": 119
+            },
+            {
+              "id": "arc-11-tap-11",
+              "number": 11,
+              "title": "Bước ngoặt 3",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T17:34:57.936Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-11-tap-11.md",
+              "sourcePage": 120
             }
           ]
         }
