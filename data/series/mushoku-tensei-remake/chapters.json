@@ -2098,6 +2098,16 @@
               "status": "published",
               "file": "novels/series/mushoku-tensei-remake/main/arc-18-tap-01.md",
               "sourcePage": 193
+            },
+            {
+              "id": "arc-18-tap-02",
+              "number": 2,
+              "title": "Hàm trên Xích Long",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:16:30.103Z",
+              "status": "published",
+              "file": "novels/series/mushoku-tensei-remake/main/arc-18-tap-02.md",
+              "sourcePage": 194
             }
           ]
         }
