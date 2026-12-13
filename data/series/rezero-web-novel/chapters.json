@@ -852,6 +852,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-05.md",
               "sourcePage": 81
+            },
+            {
+              "id": "arc-03-tap-06",
+              "number": 6,
+              "title": "Hai người chông chênh",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T19:01:22.338Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-06.md",
+              "sourcePage": 82
             }
           ]
         }
