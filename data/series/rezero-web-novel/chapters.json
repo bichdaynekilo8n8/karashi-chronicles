@@ -1212,6 +1212,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-03-tap-40.md",
               "sourcePage": 117
+            },
+            {
+              "id": "arc-03-tap-41",
+              "number": 41,
+              "title": "Cuộc thương lượng non nớt",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-13T20:28:03.078Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-03-tap-41.md",
+              "sourcePage": 118
             }
           ]
         }
