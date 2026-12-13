@@ -96,6 +96,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-09.md",
           "sourcePage": 165
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-10",
+          "number": 10,
+          "title": "Nhà vua",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T21:34:00.768Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-10.md",
+          "sourcePage": 166
         }
       ]
     }
