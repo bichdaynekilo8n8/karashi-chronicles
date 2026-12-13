@@ -164,6 +164,16 @@
           "status": "published",
           "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-16.md",
           "sourcePage": 192
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-17",
+          "number": 17,
+          "title": "Một ca làm việc",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-13T19:40:20.862Z",
+          "status": "published",
+          "file": "novels/series/mushoku-tensei-remake/extras/ngoai-ngoai-truyen-tap-17.md",
+          "sourcePage": 208
         }
       ]
     }
