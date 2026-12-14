@@ -7186,6 +7186,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-09-tap-14.md",
               "sourcePage": 709
+            },
+            {
+              "id": "arc-09-tap-15",
+              "number": 15,
+              "title": "Kẻ chiến bại",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:11:01.695Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-15.md",
+              "sourcePage": 710
             }
           ]
         }
