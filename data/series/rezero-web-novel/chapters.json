@@ -7046,6 +7046,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-09-tap-01.md",
               "sourcePage": 695
+            },
+            {
+              "id": "arc-09-tap-02",
+              "number": 2,
+              "title": "Không ra vẻ phản diện",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T17:59:51.872Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-02.md",
+              "sourcePage": 696
             }
           ]
         }
