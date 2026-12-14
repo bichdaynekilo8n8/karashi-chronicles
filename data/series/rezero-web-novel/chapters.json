@@ -2791,6 +2791,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-105.md",
               "sourcePage": 274
+            },
+            {
+              "id": "arc-04-tap-106",
+              "number": 106,
+              "title": "Otto Suwen",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T00:25:52.559Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-106.md",
+              "sourcePage": 275
             }
           ]
         }
