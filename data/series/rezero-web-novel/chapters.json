@@ -4082,6 +4082,25 @@
               "sourcePage": 399
             }
           ]
+        },
+        {
+          "id": "arc-06",
+          "number": 6,
+          "title": "Hành lang ký ức",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-06-tap-01",
+              "number": 1,
+              "title": "Đường về trên long xa",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T03:31:46.003Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-01.md",
+              "sourcePage": 403
+            }
+          ]
         }
       ]
     }
