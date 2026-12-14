@@ -4359,6 +4359,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-26.md",
               "sourcePage": 429
+            },
+            {
+              "id": "arc-06-tap-27",
+              "number": 27,
+              "title": "Bức tường Electra",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T04:06:14.875Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-27.md",
+              "sourcePage": 430
             }
           ]
         }
