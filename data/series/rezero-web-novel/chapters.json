@@ -126,6 +126,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-12.md",
           "sourcePage": 247
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-13",
+          "number": 13,
+          "title": "Giấc mộng hóa bướm",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-14T00:00:26.722Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-13.md",
+          "sourcePage": 269
         }
       ]
     }
