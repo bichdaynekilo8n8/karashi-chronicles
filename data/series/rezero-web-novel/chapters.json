@@ -5258,6 +5258,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-07-tap-20.md",
               "sourcePage": 518
+            },
+            {
+              "id": "arc-07-tap-21",
+              "number": 21,
+              "title": "Zikr Osman",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T06:31:12.589Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-07-tap-21.md",
+              "sourcePage": 519
             }
           ]
         }
