@@ -5058,6 +5058,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-07-tap-01.md",
               "sourcePage": 498
+            },
+            {
+              "id": "arc-07-tap-02",
+              "number": 2,
+              "title": "Lần theo dấu vết",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T06:02:16.868Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-07-tap-02.md",
+              "sourcePage": 499
             }
           ]
         }
