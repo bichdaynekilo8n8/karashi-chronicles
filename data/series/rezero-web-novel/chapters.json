@@ -3310,6 +3310,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-09.md",
               "sourcePage": 325
+            },
+            {
+              "id": "arc-05-tap-10",
+              "number": 10,
+              "title": "Đường về ở thành phố nước",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:32:26.776Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-10.md",
+              "sourcePage": 326
             }
           ]
         }
