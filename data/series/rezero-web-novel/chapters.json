@@ -5118,6 +5118,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-07-tap-07.md",
               "sourcePage": 504
+            },
+            {
+              "id": "arc-07-tap-08",
+              "number": 8,
+              "title": "Cái tên",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T06:05:19.476Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-07-tap-08.md",
+              "sourcePage": 505
             }
           ]
         }
