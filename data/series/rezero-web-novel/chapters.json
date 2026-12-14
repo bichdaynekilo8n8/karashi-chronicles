@@ -4109,6 +4109,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-02.md",
               "sourcePage": 404
+            },
+            {
+              "id": "arc-06-tap-03",
+              "number": 3,
+              "title": "Chiếc lồng của cô bé",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T03:32:48.118Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-03.md",
+              "sourcePage": 405
             }
           ]
         }
