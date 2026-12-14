@@ -3630,6 +3630,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-41.md",
               "sourcePage": 357
+            },
+            {
+              "id": "arc-05-tap-42",
+              "number": 42,
+              "title": "Người anh hùng mới nhất và người anh hùng xưa nhất",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T02:26:42.911Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-42.md",
+              "sourcePage": 358
             }
           ]
         }
