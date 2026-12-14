@@ -5088,6 +5088,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-07-tap-04.md",
               "sourcePage": 501
+            },
+            {
+              "id": "arc-07-tap-05",
+              "number": 5,
+              "title": "Làm đàn ông thật khó",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T06:03:48.711Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-07-tap-05.md",
+              "sourcePage": 502
             }
           ]
         }
