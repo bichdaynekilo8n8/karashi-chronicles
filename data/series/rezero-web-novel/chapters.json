@@ -6267,6 +6267,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-08-tap-02.md",
               "sourcePage": 618
+            },
+            {
+              "id": "arc-08-tap-03",
+              "number": 3,
+              "title": "Ba lý do",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T16:01:44.014Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-03.md",
+              "sourcePage": 619
             }
           ]
         }
