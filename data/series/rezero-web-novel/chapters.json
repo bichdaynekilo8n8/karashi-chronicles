@@ -7146,6 +7146,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-09-tap-10.md",
               "sourcePage": 705
+            },
+            {
+              "id": "arc-09-tap-11",
+              "number": 11,
+              "title": "Người chẳng còn ở đâu nữa",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:08:29.362Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-11.md",
+              "sourcePage": 706
             }
           ]
         }
