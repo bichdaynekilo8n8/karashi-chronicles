@@ -39,6 +39,17 @@
           "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-03.md",
           "sourcePage": 87,
           "sourceUrl": "https://ncode.syosetu.com/n6316bn/87/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-04",
+          "number": 4,
+          "title": "Chuyện của Venom",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-14T22:13:34.378Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-04.md",
+          "sourcePage": 148,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/148/"
         }
       ]
     }
@@ -1680,6 +1691,215 @@
               "file": "novels/series/tensura-web-novel/main/arc-09-tap-04.md",
               "sourcePage": 144,
               "sourceUrl": "https://ncode.syosetu.com/n6316bn/144/"
+            },
+            {
+              "id": "arc-09-tap-05",
+              "number": 5,
+              "title": "Vị khách bất ngờ",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.368Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-05.md",
+              "sourcePage": 145,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/145/"
+            },
+            {
+              "id": "arc-09-tap-06",
+              "number": 6,
+              "title": "Tổ chức quân đội",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.378Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-06.md",
+              "sourcePage": 146,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/146/"
+            },
+            {
+              "id": "arc-09-tap-07",
+              "number": 7,
+              "title": "Quân đoàn đáng sợ",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.378Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-07.md",
+              "sourcePage": 147,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/147/"
+            },
+            {
+              "id": "arc-09-tap-08",
+              "number": 8,
+              "title": "Chinh phục mê cung ngầm – Tiểu đội Trinh sát Vũ trang",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.378Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-08.md",
+              "sourcePage": 149,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/149/"
+            },
+            {
+              "id": "arc-09-tap-09",
+              "number": 9,
+              "title": "Chinh phục mê cung ngầm – Tiến như chẻ tre",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-09.md",
+              "sourcePage": 150,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/150/"
+            },
+            {
+              "id": "arc-09-tap-10",
+              "number": 10,
+              "title": "Chinh phục mê cung ngầm – Thành quả và kết cục",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-10.md",
+              "sourcePage": 151,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/151/"
+            },
+            {
+              "id": "arc-09-tap-11",
+              "number": 11,
+              "title": "Đế quốc bắt đầu hành động",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-11.md",
+              "sourcePage": 152,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/152/"
+            },
+            {
+              "id": "arc-09-tap-12",
+              "number": 12,
+              "title": "Quyết định quá muộn",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-12.md",
+              "sourcePage": 153,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/153/"
+            },
+            {
+              "id": "arc-09-tap-13",
+              "number": 13,
+              "title": "Đêm trước khai chiến",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-13.md",
+              "sourcePage": 154,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/154/"
+            },
+            {
+              "id": "arc-09-tap-14",
+              "number": 14,
+              "title": "Toan tính thực sự",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-14.md",
+              "sourcePage": 155,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/155/"
+            },
+            {
+              "id": "arc-09-tap-15",
+              "number": 15,
+              "title": "Đại chiến bùng nổ – Khai chiến",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-15.md",
+              "sourcePage": 156,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/156/"
+            },
+            {
+              "id": "arc-09-tap-16",
+              "number": 16,
+              "title": "Đại chiến bùng nổ – Dao động và quyết tâm",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-16.md",
+              "sourcePage": 157,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/157/"
+            },
+            {
+              "id": "arc-09-tap-17",
+              "number": 17,
+              "title": "Đại chiến bùng nổ – Cuộc càn quét bắt đầu",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-17.md",
+              "sourcePage": 158,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/158/"
+            },
+            {
+              "id": "arc-09-tap-18",
+              "number": 18,
+              "title": "Đại chiến bùng nổ – Ác ma cười nhạo",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-18.md",
+              "sourcePage": 159,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/159/"
+            },
+            {
+              "id": "arc-09-tap-19",
+              "number": 19,
+              "title": "Thắng trận đầu và chủ lực địch",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-19.md",
+              "sourcePage": 160,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/160/"
+            },
+            {
+              "id": "arc-09-tap-20",
+              "number": 20,
+              "title": "Cuộc họp trong mê cung",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-20.md",
+              "sourcePage": 161,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/161/"
+            },
+            {
+              "id": "arc-09-tap-21",
+              "number": 21,
+              "title": "Trận công phòng trong mê cung",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-21.md",
+              "sourcePage": 162,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/162/"
+            },
+            {
+              "id": "arc-09-tap-22",
+              "number": 22,
+              "title": "Cường giả tuyệt đối của mê cung",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-22.md",
+              "sourcePage": 163,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/163/"
+            },
+            {
+              "id": "arc-09-tap-23",
+              "number": 23,
+              "title": "Trận phòng thủ thủ đô",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:13:34.379Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-23.md",
+              "sourcePage": 164,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/164/"
             }
           ]
         }
