@@ -3370,6 +3370,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-15.md",
               "sourcePage": 331
+            },
+            {
+              "id": "arc-05-tap-16",
+              "number": 16,
+              "title": "Vị khách không mời",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:56:20.637Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-16.md",
+              "sourcePage": 332
             }
           ]
         }
