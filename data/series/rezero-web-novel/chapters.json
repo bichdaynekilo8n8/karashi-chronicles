@@ -4119,6 +4119,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-03.md",
               "sourcePage": 405
+            },
+            {
+              "id": "arc-06-tap-04",
+              "number": 4,
+              "title": "Lý do đưa em đi cùng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T03:33:16.072Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-04.md",
+              "sourcePage": 406
             }
           ]
         }
