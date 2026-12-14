@@ -5148,6 +5148,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-07-tap-10.md",
               "sourcePage": 507
+            },
+            {
+              "id": "arc-07-tap-11",
+              "number": 11,
+              "title": "Nghi lễ Huyết Mệnh",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T06:06:43.402Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-07-tap-11.md",
+              "sourcePage": 508
             }
           ]
         }
