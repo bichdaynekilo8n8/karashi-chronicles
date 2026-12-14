@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "examples": [],
+  "extras": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "number": 1,
+      "roman": "I",
+      "title": "Chính truyện",
+      "summary": "",
+      "arcs": [
+        {
+          "id": "arc-01",
+          "number": 1,
+          "title": "Mở đầu",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-01-tap-01",
+              "number": 1,
+              "title": "Cái chết, rồi chuyển sinh",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:20:11.267Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-01-tap-01.md",
+              "sourcePage": 1,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/1/"
+            }
+          ]
+        },
+        {
+          "id": "arc-02",
+          "number": 2,
+          "title": "Nâng cao địa vị",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-02-tap-01",
+              "number": 1,
+              "title": "Thử xem mình làm được gì",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:20:11.267Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-01.md",
+              "sourcePage": 2,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/2/"
+            },
+            {
+              "id": "arc-02-tap-02",
+              "number": 2,
+              "title": "Cuộc chạm mặt đầu tiên",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:20:11.267Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-02.md",
+              "sourcePage": 3,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/3/"
+            },
+            {
+              "id": "arc-02-tap-03",
+              "number": 3,
+              "title": "Cuộc trò chuyện đầu tiên",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:20:11.267Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-03.md",
+              "sourcePage": 4,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/4/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
