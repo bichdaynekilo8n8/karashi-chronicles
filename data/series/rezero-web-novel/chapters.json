@@ -7246,6 +7246,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-09-tap-20.md",
               "sourcePage": 715
+            },
+            {
+              "id": "arc-09-tap-21",
+              "number": 21,
+              "title": "Valga Cromwell",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:27:47.192Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-21.md",
+              "sourcePage": 716
             }
           ]
         }
