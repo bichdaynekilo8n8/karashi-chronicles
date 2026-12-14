@@ -7236,6 +7236,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-09-tap-19.md",
               "sourcePage": 714
+            },
+            {
+              "id": "arc-09-tap-20",
+              "number": 20,
+              "title": "Dùng mạng sống thế nào",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:23:53.971Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-20.md",
+              "sourcePage": 715
             }
           ]
         }
