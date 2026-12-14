@@ -17,6 +17,17 @@
           "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-01.md",
           "sourcePage": 20,
           "sourceUrl": "https://ncode.syosetu.com/n6316bn/20/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-02",
+          "number": 2,
+          "title": "Bản đồ thời kỳ Orc xâm lược (thuyết minh)",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-14T19:43:50.878Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-02.md",
+          "sourcePage": 47,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/47/"
         }
       ]
     }
@@ -526,6 +537,224 @@
               "file": "novels/series/tensura-web-novel/main/arc-03-tap-16.md",
               "sourcePage": 44,
               "sourceUrl": "https://ncode.syosetu.com/n6316bn/44/"
+            },
+            {
+              "id": "arc-03-tap-17",
+              "number": 17,
+              "title": "Thu xếp hậu chiến",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.877Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-03-tap-17.md",
+              "sourcePage": 45,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/45/"
+            },
+            {
+              "id": "arc-03-tap-18",
+              "number": 18,
+              "title": "Và thị trấn thành hình",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.877Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-03-tap-18.md",
+              "sourcePage": 46,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/46/"
+            }
+          ]
+        },
+        {
+          "id": "arc-04",
+          "number": 4,
+          "title": "Cuộc sống ở Vương đô",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-04-tap-01",
+              "number": 1,
+              "title": "Những kẻ quan sát",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.878Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-01.md",
+              "sourcePage": 48,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/48/"
+            },
+            {
+              "id": "arc-04-tap-02",
+              "number": 2,
+              "title": "Tên đất nước và hai hiệp ước",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.878Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-02.md",
+              "sourcePage": 49,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/49/"
+            },
+            {
+              "id": "arc-04-tap-03",
+              "number": 3,
+              "title": "Đặc sản của thị trấn",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.878Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-03.md",
+              "sourcePage": 50,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/50/"
+            },
+            {
+              "id": "arc-04-tap-04",
+              "number": 4,
+              "title": "Ma vương ập đến",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.878Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-04.md",
+              "sourcePage": 51,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/51/"
+            },
+            {
+              "id": "arc-04-tap-05",
+              "number": 5,
+              "title": "Cơn lốc Milim",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.878Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-05.md",
+              "sourcePage": 52,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/52/"
+            },
+            {
+              "id": "arc-04-tap-06",
+              "number": 6,
+              "title": "Đội Cảnh vệ Biên cương",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.878Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-06.md",
+              "sourcePage": 53,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/53/"
+            },
+            {
+              "id": "arc-04-tap-07",
+              "number": 7,
+              "title": "Đến thị trấn của con người",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.879Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-07.md",
+              "sourcePage": 54,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/54/"
+            },
+            {
+              "id": "arc-04-tap-08",
+              "number": 8,
+              "title": "Đường đi",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.879Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-08.md",
+              "sourcePage": 55,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/55/"
+            },
+            {
+              "id": "arc-04-tap-09",
+              "number": 9,
+              "title": "Hiệp hội Tự do",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.879Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-09.md",
+              "sourcePage": 56,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/56/"
+            },
+            {
+              "id": "arc-04-tap-10",
+              "number": 10,
+              "title": "Giao dịch: Khởi đầu giao thương",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.879Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-10.md",
+              "sourcePage": 57,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/57/"
+            },
+            {
+              "id": "arc-04-tap-11",
+              "number": 11,
+              "title": "Đăng ký mạo hiểm giả",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.879Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-11.md",
+              "sourcePage": 58,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/58/"
+            },
+            {
+              "id": "arc-04-tap-12",
+              "number": 12,
+              "title": "Vương quốc Ingrassia",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.879Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-12.md",
+              "sourcePage": 59,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/59/"
+            },
+            {
+              "id": "arc-04-tap-13",
+              "number": 13,
+              "title": "Hướng tới việc học ma pháp",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.879Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-13.md",
+              "sourcePage": 60,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/60/"
+            },
+            {
+              "id": "arc-04-tap-14",
+              "number": 14,
+              "title": "Những người được triệu hồi, hay những người được gọi là Dũng Giả",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.879Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-14.md",
+              "sourcePage": 61,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/61/"
+            },
+            {
+              "id": "arc-04-tap-15",
+              "number": 15,
+              "title": "Thánh Giáo hội bắt đầu hành động",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.880Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-15.md",
+              "sourcePage": 62,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/62/"
+            },
+            {
+              "id": "arc-04-tap-16",
+              "number": 16,
+              "title": "Đột xuất nhé, chúng ta làm bài kiểm tra",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.880Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-16.md",
+              "sourcePage": 63,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/63/"
+            },
+            {
+              "id": "arc-04-tap-17",
+              "number": 17,
+              "title": "Chinh phục mê cung lần đầu",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:43:50.880Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-04-tap-17.md",
+              "sourcePage": 64,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/64/"
             }
           ]
         }
