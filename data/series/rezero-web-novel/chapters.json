@@ -7668,6 +7668,25 @@
               "sourcePage": 757
             }
           ]
+        },
+        {
+          "id": "arc-10",
+          "number": 10,
+          "title": "Vương quốc Sư Tử Vương",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-10-tap-01",
+              "number": 1,
+              "title": "Bạn bè",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:30:26.702Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-10-tap-01.md",
+              "sourcePage": 758
+            }
+          ]
         }
       ]
     }
