@@ -7029,6 +7029,25 @@
               "sourcePage": 694
             }
           ]
+        },
+        {
+          "id": "arc-09",
+          "number": 9,
+          "title": "Ánh sao vô danh",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-09-tap-01",
+              "number": 1,
+              "title": "Lời nguyện cầu như mây",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T17:59:14.633Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-01.md",
+              "sourcePage": 695
+            }
+          ]
         }
       ]
     }
