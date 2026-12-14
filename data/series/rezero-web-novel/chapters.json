@@ -6347,6 +6347,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-08-tap-10.md",
               "sourcePage": 626
+            },
+            {
+              "id": "arc-08-tap-11",
+              "number": 11,
+              "title": "Im đi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T16:06:47.821Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-11.md",
+              "sourcePage": 627
             }
           ]
         }
