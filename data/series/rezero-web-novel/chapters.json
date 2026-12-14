@@ -3360,6 +3360,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-14.md",
               "sourcePage": 330
+            },
+            {
+              "id": "arc-05-tap-15",
+              "number": 15,
+              "title": "Sự tĩnh lặng ồn ào",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:55:51.843Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-15.md",
+              "sourcePage": 331
             }
           ]
         }
