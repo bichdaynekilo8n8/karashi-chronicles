@@ -3710,6 +3710,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-49.md",
               "sourcePage": 365
+            },
+            {
+              "id": "arc-05-tap-50",
+              "number": 50,
+              "title": "Cái nêm của tình yêu",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T02:31:05.779Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-50.md",
+              "sourcePage": 366
             }
           ]
         }
