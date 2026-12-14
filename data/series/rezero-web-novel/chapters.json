@@ -6287,6 +6287,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-08-tap-04.md",
               "sourcePage": 620
+            },
+            {
+              "id": "arc-08-tap-05",
+              "number": 5,
+              "title": "Tha thứ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T16:02:51.868Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-05.md",
+              "sourcePage": 621
             }
           ]
         }
