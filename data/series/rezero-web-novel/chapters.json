@@ -7296,6 +7296,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-09-tap-24.md",
               "sourcePage": 720
+            },
+            {
+              "id": "arc-09-tap-25",
+              "number": 25,
+              "title": "Emilia nổi giận",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:31:24.771Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-25.md",
+              "sourcePage": 721
             }
           ]
         }
