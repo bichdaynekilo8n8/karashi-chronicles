@@ -216,6 +216,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-21.md",
           "sourcePage": 312
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-22",
+          "number": 22,
+          "title": "Một việc còn dang dở",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-14T01:25:50.160Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-22.md",
+          "sourcePage": 313
         }
       ]
     }
