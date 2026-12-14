@@ -6387,6 +6387,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-08-tap-14.md",
               "sourcePage": 630
+            },
+            {
+              "id": "arc-08-tap-15",
+              "number": 15,
+              "title": "Lời tán tụng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T16:09:16.392Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-15.md",
+              "sourcePage": 631
             }
           ]
         }
