@@ -7116,6 +7116,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-09-tap-07.md",
               "sourcePage": 702
+            },
+            {
+              "id": "arc-09-tap-08",
+              "number": 8,
+              "title": "Cách người ta hối tiếc",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:05:34.052Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-08.md",
+              "sourcePage": 703
             }
           ]
         }
