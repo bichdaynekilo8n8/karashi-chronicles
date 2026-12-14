@@ -4099,6 +4099,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-01.md",
               "sourcePage": 403
+            },
+            {
+              "id": "arc-06-tap-02",
+              "number": 2,
+              "title": "Cách tiếp đón của riêng ông",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T03:32:13.239Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-02.md",
+              "sourcePage": 404
             }
           ]
         }
