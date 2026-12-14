@@ -3350,6 +3350,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-13.md",
               "sourcePage": 329
+            },
+            {
+              "id": "arc-05-tap-14",
+              "number": 14,
+              "title": "Kiếm Quỷ dưới trăng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:34:06.529Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-14.md",
+              "sourcePage": 330
             }
           ]
         }
