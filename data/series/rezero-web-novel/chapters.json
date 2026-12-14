@@ -2741,6 +2741,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-100.md",
               "sourcePage": 268
+            },
+            {
+              "id": "arc-04-tap-101",
+              "number": 101,
+              "title": "θ, phần 1",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T00:00:54.868Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-101.md",
+              "sourcePage": 270
             }
           ]
         }
