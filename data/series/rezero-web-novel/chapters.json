@@ -4129,6 +4129,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-04.md",
               "sourcePage": 406
+            },
+            {
+              "id": "arc-06-tap-05",
+              "number": 5,
+              "title": "Nỗi lo của mỗi người",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T03:33:38.257Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-05.md",
+              "sourcePage": 407
             }
           ]
         }
