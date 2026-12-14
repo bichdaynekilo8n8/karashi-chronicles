@@ -3500,6 +3500,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-28.md",
               "sourcePage": 344
+            },
+            {
+              "id": "arc-05-tap-29",
+              "number": 29,
+              "title": "Chú hổ bảnh bao",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T02:02:49.785Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-29.md",
+              "sourcePage": 345
             }
           ]
         }
