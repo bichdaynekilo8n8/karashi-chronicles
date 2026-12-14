@@ -6377,6 +6377,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-08-tap-13.md",
               "sourcePage": 629
+            },
+            {
+              "id": "arc-08-tap-14",
+              "number": 14,
+              "title": "Vương quốc và Đế quốc",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T16:08:40.007Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-14.md",
+              "sourcePage": 630
             }
           ]
         }
