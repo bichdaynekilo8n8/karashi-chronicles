@@ -3390,6 +3390,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-17.md",
               "sourcePage": 333
+            },
+            {
+              "id": "arc-05-tap-18",
+              "number": 18,
+              "title": "Giữa điệu múa và tiếng hát",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:57:19.089Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-18.md",
+              "sourcePage": 334
             }
           ]
         }
