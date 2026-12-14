@@ -5168,6 +5168,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-07-tap-12.md",
               "sourcePage": 509
+            },
+            {
+              "id": "arc-07-tap-13",
+              "number": 13,
+              "title": "Không phải thần",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T06:07:30.742Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-07-tap-13.md",
+              "sourcePage": 510
             }
           ]
         }
