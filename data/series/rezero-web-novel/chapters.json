@@ -6317,6 +6317,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-08-tap-07.md",
               "sourcePage": 623
+            },
+            {
+              "id": "arc-08-tap-08",
+              "number": 8,
+              "title": "Viễn cảnh tương lai",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T16:04:44.945Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-08.md",
+              "sourcePage": 624
             }
           ]
         }
