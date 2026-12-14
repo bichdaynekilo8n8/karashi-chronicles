@@ -10,9 +10,10 @@
     "Hài lãng mạn",
     "Truyện ngắn"
   ],
-  "coverAlt": "Bìa minh họa chữ với quyển vở và hai lời nhắn",
+  "coverAlt": "Ảnh đại diện của Alya bàn bên",
   "footer": "Nguyên tác: Sunsunsun (燦々SUN). Tuyển tập dịch tiếng Việt từ n2778gf, n8730gf và n7911gt; không phải ấn phẩm chính thức.",
-  "cover": "assets/illustrations/series/alya-ban-ben/cover.webp",
-  "banner": "assets/illustrations/series/alya-ban-ben/banner.webp",
-  "bannerLayout": "full"
+  "cover": "assets/illustrations/series/alya-ban-ben/cover-dd8abe403a90.webp",
+  "banner": "assets/illustrations/series/alya-ban-ben/banner-d367d1cf8ba6.webp",
+  "bannerLayout": "full",
+  "readerBackground": "assets/illustrations/series/alya-ban-ben/banner-d367d1cf8ba6.webp"
 }
