@@ -1,0 +1,59 @@
+Nào, đến nhân vật đáng nói: Diablo. Chắc chắn lần tiến hóa này sẽ đưa cậu ta lên hàng mạnh nhất nước ma vật. Không phải chỉ mạnh nhất trong số thuộc hạ của tôi, mà có lẽ sẽ mạnh ngang tôi. Diablo đã mạnh hơn lúc đấu trận chung kết với Benimaru. Ngay trận thua đó cũng một phần do bất lợi: cậu ta chưa hồi phục hoàn toàn sau những trận liên tiếp. Tức là ngay lúc này, cậu ta đã là thuộc hạ mạnh nhất của tôi. Trí Tuệ Vương cũng xác nhận, nên chuyện đó là chắc chắn. Kế tiếp là Benimaru, Shion và Zegion. Sau đó là ba vị Công tước Ác Ma. Sức mạnh của Zegion làm tôi kinh ngạc, nhưng Diablo rõ ràng vẫn nhỉnh hơn một bậc.
+
+Và tôi sắp cho Diablo tiến hóa thức tỉnh. Cậu ta vốn đã mạnh hơn tôi vào lúc tôi thức tỉnh, nên thật đáng để xem rốt cuộc sẽ tiến hóa thế nào.
+
+— Danh hiệu hợp với cậu hẳn là «Ma Thần Vương». Từ nay vẫn hãy làm cánh tay đắc lực của ta và thống lĩnh các ác ma nhé!
+
+— Hừ hừ hừ hừ, xin cứ giao cho thần, ngài Rimuru!
+
+Và rồi một Ma Thần ra đời. Diablo tiến hóa, trở thành một trong những tồn tại mạnh nhất thế gian. Khi quá trình tiến hóa của Benimaru và Shion chưa phát huy kết quả, cậu ta thực sự đã mạnh ngang tôi. Có vẻ tiến hóa kết thúc chỉ trong chớp mắt. Tôi đã tưởng nó không có tác dụng, như trường hợp Shion, nhưng không phải. Cậu ta chỉ kiểm soát toàn bộ năng lượng hoàn hảo đến mức không để lộ ra ngoài chút nào. Quả không hổ là Diablo, thật xuất sắc. Tôi cảm thấy lượng ma lực khủng khiếp bên trong cậu, ngang bằng hoặc thậm chí hơn Ma vương Dagruel mà tôi từng gặp. Quá trình tiến hóa đã hoàn tất, nhưng hình như bên trong cậu vẫn đang có thêm năng lực mới. Lần tới hay là đánh thử một trận nghiêm túc nhỉ? Chuyện tôi nghĩ thế thì xin giữ bí mật.
+
+Phúc lành của Diablo được ban cho phó quan Venom và một trăm thuộc hạ. Venom tiến hóa thành Công tước Ác Ma. Tuy nhiên, so với Testarossa hay Carrera, sức uy hiếp của cậu ta hình như vẫn chưa đủ. Đồng là Công tước Ác Ma, hẳn cũng có chênh lệch đẳng cấp. Giống như cùng là quý tộc nhưng công tước đứng trên những người cấp thấp hơn như nam tước hay kỵ sĩ. Vốn trong số những người Diablo đưa về, ba vị ấy từng ngang hàng với Diablo. Đã đứng trên đỉnh sức mạnh suốt bao năm, họ đâu dễ thua một người mới. Không thể chỉ nhờ may mắn mà thắng, lượng ma tố tăng cũng đâu khiến hiểu biết tăng theo. Chênh lệch về độ thuần thục tích lũy theo thời gian tạo ra khoảng cách sức mạnh áp đảo.
+
+Còn một chuyện chỉ là linh cảm của tôi: hình như Diablo hạn chế phần năng lượng dành cho phúc lành. Tôi không biết có làm được thế không, chỉ thấy mang máng như vậy thôi. Với Diablo, nếu làm được thì cũng chẳng lạ. Việc tiến hóa của Venom và đồng đội có giới hạn, không đạt mức tôi dự kiến, cũng là một lý do khiến tôi nghĩ thế. Với tính Diablo, chắc cậu ấy sẽ nghĩ sức mạnh không phải thứ được ban cho mà là thứ phải tự mình giành lấy.
+
+Dù vậy, Venom có triển vọng. Nói gì thì nói, cậu ta đã thành Công tước Ác Ma. Đó là một bước tiến hóa đủ lớn. Sau khi tiến hóa, cậu cũng không tự đắc cho rằng mình ngang hàng với nhóm Testarossa. Hình như cậu kiểm tra lại sức mạnh của mình và nhận ra khoảng cách thực lực còn xa. Quả là tâm phúc của Diablo. Mà nếu cậu ta lỡ tự đắc, có khi đã bị Diablo giết rồi. Với kẻ yếu, Diablo không nương tay ngay cả khi đó là thuộc hạ của mình.
+
+Ngoài ra còn có những người khác được ban phúc. Một trăm thuộc hạ của Venom đang tạo hình cơ thể bằng cách nhập vào ma nhân ngẫu nuôi cấy trong buồng nuôi sẽ ra đời dưới dạng Kỵ Sĩ Ác Ma Thượng Cấp. Dù không sánh với ma tướng cấp cao, họ là những kỵ sĩ ác ma có sức mạnh vượt cấp ma nhân. Ác ma thượng cấp cũng có thể bị họ hạ chỉ bằng một đòn. Nói thẳng ra là ngoài mọi tiêu chuẩn. Quả là Diablo, sức mạnh thật quá mức. Nhưng bản thân Diablo có vẻ chẳng hứng thú. Cậu định giao toàn bộ Kỵ Sĩ Ác Ma cho Venom, ưu tiên việc hành động linh hoạt với tư cách thuộc hạ trực tiếp của tôi. Dù mạnh lên đến đâu thì Diablo vẫn là Diablo.
+
+---
+
+Tiếp theo là những người lập công trong mê cung: Zegion, Kumara và Adalmann, thuộc số những người được gọi là Thập Kiệt Mê Cung. Đến họ, tôi nghĩ chẳng phải lo mất kiểm soát. Nhưng vẫn cứ tiến hóa từng người một.
+
+Trước tiên là Kumara. Danh hiệu mới của cô là «Huyễn Thú Vương» Kumara. Khi nhặt được, cô chỉ là một con cáo con màu bạc, vậy mà lúc tôi để ý thì cô đã là chủ của nhiều ma thú. Tôi tưởng mình đã cách ly cô trong mê cung, lấy danh nghĩa bảo vệ, nào ngờ cô đã trở thành một trong những hộ vệ tầng, cai quản các trùm tầng. Đám trùm ấy tôi cũng nhận ra.
+
+Vì cô là cáo chín đuôi, tôi đặt tên cô là Kumara. Nghĩ chẳng có mạo hiểm giả nào tới, tôi để cô ở tầng chín mươi vừa xây xong. Ở đó, cô nhờ tôi đặt tên cho cả bạn mình. Chắc mọi người hiểu tôi không có động cơ mờ ám kiểu thấy một đứa trẻ nhờ là nhận lời. Tôi nhận lời một cách thoải mái thôi. Tôi hiểu việc đặt tên cho ma vật có rủi ro lớn, nhưng với ma thú thì nguy hiểm có phần thấp hơn. Đằng này chúng còn là những con thú nhỏ như trẻ con, nên đặt tên xong chẳng có vấn đề gì.
+
+Vậy mà kết quả thành ra như thế đấy. Trước và sau khác đến phát hoảng. Ai cũng sẽ ngạc nhiên, tôi cũng vậy. Chuyện đã rồi thì đành chịu. Đặt tên cho các ma thú vốn là một phần của Kumara chẳng khác nào trao cho cô chín cái tên. Chúng đã hấp thu ma tố đậm đặc rồi trưởng thành, suy cho cùng cũng dễ hiểu vì sao cô mạnh đến thế. Không còn giống lúc bé; bây giờ chúng đã xếp hàng trước mặt tôi với tư cách Bát Bộ Chúng. Chỉ liếc qua cũng thấy từng cá thể đều có sức mạnh đáng kể.
+
+Kumara tiến hóa thức tỉnh thành Ma vương thành công. Một số chiếc đuôi của cô chuyển sang màu vàng óng, bộ lông mượt đẹp; mái tóc dài pha vàng và bạc lấp lánh, suôn dài sau lưng. Thứ tiến hóa là vẻ ngoài à? Không, hiển nhiên lượng ma tố cũng tăng. Bản thể Kumara vốn đã có sức chiến đấu khá cao. Nhưng tất nhiên, chỉ khi hợp nhất toàn bộ Bát Bộ Chúng thành dạng thú tổng hợp, cô mới phát huy được sức mạnh lớn nhất. Lượng ma tố không đồng nghĩa với sức mạnh, nhưng hợp thể vẫn gia tăng sức mạnh ở một mức nào đó. Ngược lại, Kumara mạnh lên cũng tức là Bát Bộ Chúng mạnh lên. Quan trọng nhất, phúc lành chỉ ban cho Bát Bộ Chúng, những linh hồn đã kết nối với cô qua việc tôi đặt tên. Cứ như cô khéo quá, gom hết về phần mình. Vẻ ngoài đẹp đẽ, trong sáng ấy chẳng cho thấy chút gì về những toan tính sâu xa mà tôi cảm nhận được. Thảo nào không hợp với một người bộc trực đến mức nghĩ gì nói nấy như Apito.
+
+Chỉ xét lượng ma tố, cô chắc dễ dàng vượt Gabiru. Không, phải nói lượng ma tố khổng lồ ấy xem ra vẫn đang tăng. Cô gắng hết sức để giữ ý thức, tránh mất kiểm soát.
+
+— Có thể lui về nghỉ rồi!
+
+Nghe tôi ra lệnh, cô có vẻ hơi tiếc. Chỗ ấy vẫn còn trẻ con lắm. Tôi đoán dù không để mắt tới thì cô cũng không mất kiểm soát, nên cho Kumara quay về nghỉ. Có lẽ cô sẽ ngủ như Ranga để đón nhận sức mạnh đang tăng lên. Tóm lại, tôi mong được thấy cô trưởng thành thế nào. Tuyệt đối không phải háo hức vì nghĩ cô sẽ thành mỹ nhân, xin đừng hiểu nhầm. Dù chuyện sau này cô trở thành một mỹ nhân làm xiêu cả nước có vẻ đã được định sẵn. Dù sao, Kumara đã rời đi, trở về khu vực của mình.
+
+---
+
+Nào, tiếp theo là Zegion, tồn tại mạnh nhất trong mê cung. Lượng ma tố cao đến mức ngang Benimaru. Đã thiên hẳn về võ thuật, lại luyện cùng Veldora thì mạnh là đương nhiên. Trong trận vừa qua, cậu đã đánh bại cả bảy người thuộc lực lượng mạnh nhất bên đế quốc mà chẳng mấy khó khăn. Thế đủ chứng minh thực lực rồi.
+
+Mà nghĩ lại thì đây là hàng loạt Ma vương được tạo ra... Giờ mới nghĩ thì đã muộn. Tôi đã ban linh hồn cho sáu người, trong số đó có hai người tiến hóa hoàn tất. Một vài người còn đang trong Lễ Thu Hoạch để thức tỉnh, và từ nãy tôi đã cảm thấy sức mạnh chảy vào mình. Tiếp tục ban linh hồn liệu có sao không? Tôi nghĩ thế, nhưng cơ thể lại tiếp nhận sức mạnh tuôn vào mà không gặp vấn đề gì, cứ như trước đó đã cạn nhiên liệu. Cũng có một vài trường hợp thức tỉnh không thành, chắc không sao. Tự nhiên tôi thấy thông suốt, muốn làm tiếp luôn. Đừng sợ, cứ tiến lên! Tâm trạng tôi đúng là như vậy. Zegion có thể mạnh đến đâu? Nghĩ chuyện ấy còn khiến tôi phấn chấn hơn. Có khả năng cậu vượt qua tôi, nhưng chỉ cần còn «Chuỗi Thức Ăn» thì ưu thế của tôi không thể bị lật ngược hẳn. Thôi cứ thúc đẩy thức tỉnh mà không lo nghĩ nữa.
+
+— Mạnh thật đấy. Ta không tưởng cậu sẽ mạnh đến thế. Thành quả của những nỗ lực không ngừng ấy rất đáng khen! Hãy tiếp tục trau dồi sức mạnh đó vì ta. Và từ hôm nay, ta cho phép cậu nhận danh hiệu «U Huyễn Vương».
+
+— Vâng, thần xin đội ơn!
+
+Zegion vẫn ít lời như thường lệ, nhưng có vẻ xúc động đến run người. Tôi nói cũng khá qua loa, vậy mà với Zegion, chắc cậu nghe như lời vàng ngọc. Có vẻ cậu nhìn tôi qua lớp kính sùng bái dày hơn tôi tưởng. Nhưng khi được mến tới mức đó, tôi cũng không thấy tệ. Tôi cứ tưởng mình chỉ bảo vệ một con côn trùng quý hiếm, nào ngờ cậu đã trưởng thành đến mức quay lại bảo vệ tôi. Có lẽ sự tiến bộ đó không chỉ nhờ nỗ lực, mà nhờ thiên phú quá mức, lượng ma tố dồi dào và người luyện tập cùng mạnh hơn cậu... Mà thôi, đó chỉ là chuyện nhỏ. Rốt cuộc cậu đã mạnh lên, vậy là được.
+
+Tôi trao linh hồn. Zegion run lên trong thoáng chốc, rồi nén dòng sức mạnh cuồn cuộn bằng tinh thần. Cậu thực sự đã kiểm soát được nó. Chắc chắn đây không phải chuyện chỉ có cố gắng là làm được... Thế mà giống Diablo, cậu đã dùng ý chí kiềm hãm và điều khiển quá trình tiến hóa một cách tuyệt vời. Có điều hình như cậu không hoàn tất trong chớp mắt như Diablo. Quá trình tiến hóa vẫn đang tiếp diễn, chỉ là cậu không biểu hiện ra ngoài.
+
+Sự tiến hóa ấy thật đáng sợ. Bằng ý chí, cậu đã có thể biến đổi một phần lớp vỏ ngoài thành kim loại tối thượng. Bản thân cơ thể cậu đã là một thứ vũ khí. Cơ thể có thể chi phối và vận dụng đủ loại quy luật ấy được phủ bộ xương ngoài mạnh ngang cấp Thần Thoại. Chỉ xét cận chiến thì cậu chắc chắn đã đạt hàng mạnh nhất. Với những sinh mệnh tinh thần, sức mạnh cận chiến không quyết định hơn thua, nhưng không nghi ngờ gì rằng cậu là một mối đe dọa. Hình như cậu còn nhận thêm các năng lực khác, nhưng quá trình tiến hóa vẫn chưa xong. Cậu đang kiềm chế bằng ý chí, song cơ thể chắc vẫn không ngừng biến đổi. Có lẽ nên đợi rồi dành thời gian kiểm tra xem rốt cuộc cậu tiến hóa thế nào.
+
+Vì vậy, Lễ Thu Hoạch chắc chắn đang diễn ra. Người duy nhất nhận phúc lành là Apito. Chỉ có Zegion và Apito từng được đích thân tôi sửa đổi, coi như giúp đỡ, rồi ban tên. Có lẽ vì vậy mà trong lòng Zegion, chỉ Apito là em gái của mình. Các tầng côn trùng có những chủng nguy hiểm khác, nhưng không ai trong số đó chịu ảnh hưởng.
+
+Apito sẽ quay về dạng kén rồi tái sinh, sau khi ăn hết đàn ong thuộc hạ của mình. Cô một mình đón nhận lượng năng lượng khổng lồ từ phúc lành, khiến cơ thể sụp đổ. Nhưng cô sẽ tái sinh, ngự trị với tư cách nữ vương đích thực. Sau khi tái sinh, cô sinh ra vài ma nhân côn trùng thuộc những chủng khác nhau. Một cộng đồng với các ma nhân ấy đứng đầu rồi sẽ hình thành trên tầng của cô. Apito có được năng lực «Sùng Bái Nữ Vương», cho phép tiếp nhận đặc tính của những côn trùng cô ăn rồi sinh chúng ra dưới dạng ma nhân. Dù là một thành viên Thập Kiệt, cô sẽ phục tùng Zegion.
+
+Diablo có vẻ cố ý hạn chế phúc lành, còn Zegion trao cho Apito không chút dè sẻn, nên việc cô tiến hóa khác thường cũng dễ hiểu. Mà Apito chỉ là người nhận phúc đã mạnh đến thế, còn chính Zegion thì cứ thế mà suy. Tuy nhiên đó là chuyện sau buổi mừng chiến thắng. Apito cũng không để lộ chút khổ sở nào trong lúc buổi lễ diễn ra. Cô đã cho thấy phong thái nữ vương, quả không kém Zegion.
+
+Sau buổi mừng, Zegion và Apito hóa kén bên trong mê cung và hoàn tất tiến hóa. Nhờ tiến hóa, Zegion có được một năng lực. «Sùng Bái Nữ Vương» của Apito vượt năng lực đặc biệt nhưng chưa tới Năng lực Tối thượng, cùng cấp với «Phòng Ngự Tuyệt Đối». Nó đã đủ mạnh rồi, nhưng Zegion ở đẳng cấp khác. Cậu có được một Năng lực Tối thượng thực thụ: «Huyễn Tưởng Vương». Quả là một năng lực hợp với học trò Veldora. Có được năng lực ấy, Zegion đạt một vị trí không thể lay chuyển bên trong mê cung.

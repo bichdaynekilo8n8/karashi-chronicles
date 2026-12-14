@@ -50,6 +50,17 @@
           "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-04.md",
           "sourcePage": 148,
           "sourceUrl": "https://ncode.syosetu.com/n6316bn/148/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-05",
+          "number": 5,
+          "title": "Chuyện của Shinji",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-14T22:42:01.819Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-05.md",
+          "sourcePage": 167,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/167/"
         }
       ]
     }
@@ -1900,6 +1911,224 @@
               "file": "novels/series/tensura-web-novel/main/arc-09-tap-23.md",
               "sourcePage": 164,
               "sourceUrl": "https://ncode.syosetu.com/n6316bn/164/"
+            },
+            {
+              "id": "arc-09-tap-24",
+              "number": 24,
+              "title": "Trận truy quét",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.807Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-24.md",
+              "sourcePage": 165,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/165/"
+            },
+            {
+              "id": "arc-09-tap-25",
+              "number": 25,
+              "title": "Việc làm của một Ma Vương, không phải thần",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.819Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-09-tap-25.md",
+              "sourcePage": 166,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/166/"
+            }
+          ]
+        },
+        {
+          "id": "arc-10",
+          "number": 10,
+          "title": "Long Ma giao chiến",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-10-tap-01",
+              "number": 1,
+              "title": "Phần thưởng và tiến hóa (Phần 1)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.819Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-01.md",
+              "sourcePage": 168,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/168/"
+            },
+            {
+              "id": "arc-10-tap-02",
+              "number": 2,
+              "title": "Phần thưởng và tiến hóa (Phần 2)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.819Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-02.md",
+              "sourcePage": 169,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/169/"
+            },
+            {
+              "id": "arc-10-tap-03",
+              "number": 3,
+              "title": "Phần thưởng và tiến hóa (Phần 3)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-03.md",
+              "sourcePage": 170,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/170/"
+            },
+            {
+              "id": "arc-10-tap-04",
+              "number": 4,
+              "title": "Những bánh răng bắt đầu lệch nhịp",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-04.md",
+              "sourcePage": 171,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/171/"
+            },
+            {
+              "id": "arc-10-tap-05",
+              "number": 5,
+              "title": "Đảo chính ở đế đô",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-05.md",
+              "sourcePage": 172,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/172/"
+            },
+            {
+              "id": "arc-10-tap-06",
+              "number": 6,
+              "title": "Bước ngoặt thời đại",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-06.md",
+              "sourcePage": 173,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/173/"
+            },
+            {
+              "id": "arc-10-tap-07",
+              "number": 7,
+              "title": "Guy Crimson",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-07.md",
+              "sourcePage": 174,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/174/"
+            },
+            {
+              "id": "arc-10-tap-08",
+              "number": 8,
+              "title": "Thương lượng với Guy",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-08.md",
+              "sourcePage": 175,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/175/"
+            },
+            {
+              "id": "arc-10-tap-09",
+              "number": 9,
+              "title": "Buổi trà yên ả",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-09.md",
+              "sourcePage": 176,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/176/"
+            },
+            {
+              "id": "arc-10-tap-10",
+              "number": 10,
+              "title": "Đụng độ! Bạo Phong Long đấu với Chước Nhiệt Long – Phần đầu",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-10.md",
+              "sourcePage": 177,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/177/"
+            },
+            {
+              "id": "arc-10-tap-11",
+              "number": 11,
+              "title": "Đụng độ! Bạo Phong Long đấu với Chước Nhiệt Long – Phần sau",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-11.md",
+              "sourcePage": 178,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/178/"
+            },
+            {
+              "id": "arc-10-tap-12",
+              "number": 12,
+              "title": "Cơn thịnh nộ",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-12.md",
+              "sourcePage": 179,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/179/"
+            },
+            {
+              "id": "arc-10-tap-13",
+              "number": 13,
+              "title": "Rimuru đấu Bạo Phong Long và Chước Nhiệt Long",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-13.md",
+              "sourcePage": 180,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/180/"
+            },
+            {
+              "id": "arc-10-tap-14",
+              "number": 14,
+              "title": "Giải thoát Veldora",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-14.md",
+              "sourcePage": 181,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/181/"
+            },
+            {
+              "id": "arc-10-tap-15",
+              "number": 15,
+              "title": "Kiếm Bạo Phong",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-15.md",
+              "sourcePage": 182,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/182/"
+            },
+            {
+              "id": "arc-10-tap-16",
+              "number": 16,
+              "title": "Binh đoàn Đen",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-16.md",
+              "sourcePage": 183,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/183/"
+            },
+            {
+              "id": "arc-10-tap-17",
+              "number": 17,
+              "title": "Binh đoàn Đen đối đầu quân Đế quốc (Phần đầu)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T22:42:01.820Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-10-tap-17.md",
+              "sourcePage": 184,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/184/"
             }
           ]
         }
