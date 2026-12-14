@@ -2721,6 +2721,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-04-tap-99.md",
               "sourcePage": 267
+            },
+            {
+              "id": "arc-04-tap-100",
+              "number": 100,
+              "title": "Ký ức vùi trong bụi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T00:00:00.293Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-04-tap-100.md",
+              "sourcePage": 268
             }
           ]
         }
