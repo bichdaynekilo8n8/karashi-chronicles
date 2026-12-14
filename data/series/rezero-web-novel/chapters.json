@@ -4139,6 +4139,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-05.md",
               "sourcePage": 407
+            },
+            {
+              "id": "arc-06-tap-06",
+              "number": 6,
+              "title": "Cái tên Juukulius",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T03:34:05.745Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-06.md",
+              "sourcePage": 408
             }
           ]
         }
