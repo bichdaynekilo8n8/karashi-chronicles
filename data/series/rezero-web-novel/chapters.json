@@ -166,6 +166,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-16.md",
           "sourcePage": 307
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-17",
+          "number": 17,
+          "title": "Chuyện của hai chị em",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-14T01:05:16.950Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-17.md",
+          "sourcePage": 308
         }
       ]
     }
