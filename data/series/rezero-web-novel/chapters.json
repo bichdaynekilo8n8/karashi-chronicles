@@ -5041,6 +5041,25 @@
               "sourcePage": 497
             }
           ]
+        },
+        {
+          "id": "arc-07",
+          "number": 7,
+          "title": "Đất nước của sói",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-07-tap-01",
+              "number": 1,
+              "title": "Lễ rửa tội",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T06:01:47.733Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-07-tap-01.md",
+              "sourcePage": 498
+            }
+          ]
         }
       ]
     }
