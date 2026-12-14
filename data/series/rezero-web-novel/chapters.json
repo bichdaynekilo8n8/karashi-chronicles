@@ -6257,6 +6257,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-08-tap-01.md",
               "sourcePage": 617
+            },
+            {
+              "id": "arc-08-tap-02",
+              "number": 2,
+              "title": "Hiềm khích",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T16:01:00.290Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-02.md",
+              "sourcePage": 618
             }
           ]
         }
