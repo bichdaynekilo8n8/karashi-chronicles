@@ -3073,6 +3073,37 @@
           ]
         }
       ]
+    },
+    {
+      "id": "definitive-part-16",
+      "number": 16,
+      "roman": "XVI",
+      "title": "Người bảo hộ trở lại",
+      "summary": "Karashi trở lại làm nhiệm vụ sau những ngày ở bên gia đình.",
+      "arcs": [
+        {
+          "id": "definitive-source-151",
+          "number": 151,
+          "readingOrder": 140,
+          "title": "Sự trở lại của người bảo hộ",
+          "theme": "",
+          "summary": "",
+          "sourceArcs": [
+            151
+          ],
+          "episodes": [
+            {
+              "id": "definitive-arc-151",
+              "number": 1,
+              "title": "Sự trở lại của người bảo hộ",
+              "file": "novels/main/definitive/definitive-part-16/arc-151.md",
+              "status": "published",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T02:59:10.919Z"
+            }
+          ]
+        }
+      ]
     }
   ],
   "extras": [
