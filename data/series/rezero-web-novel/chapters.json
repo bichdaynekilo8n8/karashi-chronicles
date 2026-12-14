@@ -3510,6 +3510,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-29.md",
               "sourcePage": 345
+            },
+            {
+              "id": "arc-05-tap-30",
+              "number": 30,
+              "title": "Hổ và mèo dưới trăng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T02:03:13.831Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-30.md",
+              "sourcePage": 346
             }
           ]
         }
