@@ -7715,6 +7715,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-10-tap-04.md",
               "sourcePage": 761
+            },
+            {
+              "id": "arc-10-tap-05",
+              "number": 5,
+              "title": "Kết cục của chuyến ghé ngang",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:33:12.821Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-10-tap-05.md",
+              "sourcePage": 762
             }
           ]
         }
