@@ -4149,6 +4149,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-06.md",
               "sourcePage": 408
+            },
+            {
+              "id": "arc-06-tap-07",
+              "number": 7,
+              "title": "Hướng về biển cát",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T03:34:38.035Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-07.md",
+              "sourcePage": 409
             }
           ]
         }
