@@ -256,6 +256,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-25.md",
           "sourcePage": 316
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-26",
+          "number": 26,
+          "title": "Học viện Re:Zero! Tiết 1!",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-14T02:55:36.296Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-26.md",
+          "sourcePage": 372
         }
       ]
     }
