@@ -426,6 +426,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-42.md",
           "sourcePage": 701
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-43",
+          "number": 43,
+          "title": "Re:Zero EX: Cuộc sống lừa dối ở dị giới từ số không",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-14T18:29:34.014Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-43.md",
+          "sourcePage": 719
         }
       ]
     }
