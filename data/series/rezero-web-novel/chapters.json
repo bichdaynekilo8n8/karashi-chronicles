@@ -4289,6 +4289,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-20.md",
               "sourcePage": 422
+            },
+            {
+              "id": "arc-06-tap-21",
+              "number": 21,
+              "title": "Lời thách thức của Monolith",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T04:01:17.751Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-21.md",
+              "sourcePage": 423
             }
           ]
         }
