@@ -7326,6 +7326,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-09-tap-27.md",
               "sourcePage": 723
+            },
+            {
+              "id": "arc-09-tap-28",
+              "number": 28,
+              "title": "Một khúc truyền thuyết",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:33:16.312Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-28.md",
+              "sourcePage": 724
             }
           ]
         }
