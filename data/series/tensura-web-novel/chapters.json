@@ -1222,6 +1222,235 @@
               "file": "novels/series/tensura-web-novel/main/arc-07-tap-03.md",
               "sourcePage": 104,
               "sourceUrl": "https://ncode.syosetu.com/n6316bn/104/"
+            },
+            {
+              "id": "arc-07-tap-04",
+              "number": 4,
+              "title": "Kế hoạch tiến triển suôn sẻ",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.311Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-04.md",
+              "sourcePage": 105,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/105/"
+            },
+            {
+              "id": "arc-07-tap-05",
+              "number": 5,
+              "title": "Ma vật đến yết kiến",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.312Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-05.md",
+              "sourcePage": 106,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/106/"
+            },
+            {
+              "id": "arc-07-tap-06",
+              "number": 6,
+              "title": "Nô lệ ma vật",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.312Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-06.md",
+              "sourcePage": 107,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/107/"
+            },
+            {
+              "id": "arc-07-tap-07",
+              "number": 7,
+              "title": "Tiệc trước ngày khai hội",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.312Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-07.md",
+              "sourcePage": 108,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/108/"
+            },
+            {
+              "id": "arc-07-tap-08",
+              "number": 8,
+              "title": "Đại hội Võ thuật: Vòng loại",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.312Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-08.md",
+              "sourcePage": 109,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/109/"
+            },
+            {
+              "id": "arc-07-tap-09",
+              "number": 9,
+              "title": "Đại hội Võ thuật: Vòng chính (Phần 1)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.312Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-09.md",
+              "sourcePage": 110,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/110/"
+            },
+            {
+              "id": "arc-07-tap-10",
+              "number": 10,
+              "title": "Đại hội Võ thuật: Vòng chính (Phần 2)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.312Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-10.md",
+              "sourcePage": 111,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/111/"
+            },
+            {
+              "id": "arc-07-tap-11",
+              "number": 11,
+              "title": "Đại hội Võ thuật: Vòng chính (Phần 3)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.312Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-11.md",
+              "sourcePage": 112,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/112/"
+            },
+            {
+              "id": "arc-07-tap-12",
+              "number": 12,
+              "title": "Đại hội Võ thuật: Vòng chính (Phần 4)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.312Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-12.md",
+              "sourcePage": 113,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/113/"
+            },
+            {
+              "id": "arc-07-tap-13",
+              "number": 13,
+              "title": "Đại hội Võ thuật: Vòng chính (Phần 5)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.313Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-13.md",
+              "sourcePage": 114,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/114/"
+            },
+            {
+              "id": "arc-07-tap-14",
+              "number": 14,
+              "title": "Đại hội Võ thuật: Vòng chính (Phần 6)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.313Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-14.md",
+              "sourcePage": 115,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/115/"
+            },
+            {
+              "id": "arc-07-tap-15",
+              "number": 15,
+              "title": "Đại hội Võ thuật: Vòng chính (Phần 7)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.313Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-15.md",
+              "sourcePage": 116,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/116/"
+            },
+            {
+              "id": "arc-07-tap-16",
+              "number": 16,
+              "title": "Đại hội Võ thuật: Vòng chính (Phần 8)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.313Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-16.md",
+              "sourcePage": 117,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/117/"
+            },
+            {
+              "id": "arc-07-tap-17",
+              "number": 17,
+              "title": "Đại hội Võ thuật: Vòng chính (Phần 9)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.313Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-17.md",
+              "sourcePage": 118,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/118/"
+            },
+            {
+              "id": "arc-07-tap-18",
+              "number": 18,
+              "title": "Buổi tham quan mê cung ngầm",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.313Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-18.md",
+              "sourcePage": 119,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/119/"
+            },
+            {
+              "id": "arc-07-tap-19",
+              "number": 19,
+              "title": "Buổi họp rút kinh nghiệm",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.313Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-19.md",
+              "sourcePage": 120,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/120/"
+            },
+            {
+              "id": "arc-07-tap-20",
+              "number": 20,
+              "title": "Vận hành suôn sẻ",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.313Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-20.md",
+              "sourcePage": 121,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/121/"
+            },
+            {
+              "id": "arc-07-tap-21",
+              "number": 21,
+              "title": "Mê cung và lòng tin",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.313Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-21.md",
+              "sourcePage": 122,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/122/"
+            },
+            {
+              "id": "arc-07-tap-22",
+              "number": 22,
+              "title": "Cách tận hưởng việc vận hành mê cung",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.313Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-22.md",
+              "sourcePage": 123,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/123/"
+            }
+          ]
+        },
+        {
+          "id": "arc-08",
+          "number": 8,
+          "title": "Ma nhân ngầm hành động",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-08-tap-01",
+              "number": 1,
+              "title": "Những người bắt đầu hành động",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T21:13:00.314Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-08-tap-01.md",
+              "sourcePage": 124,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/124/"
             }
           ]
         }
