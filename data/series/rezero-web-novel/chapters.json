@@ -3230,6 +3230,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-01.md",
               "sourcePage": 317
+            },
+            {
+              "id": "arc-05-tap-02",
+              "number": 2,
+              "title": "Dòng máu cáo già",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:28:29.271Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-02.md",
+              "sourcePage": 318
             }
           ]
         }
