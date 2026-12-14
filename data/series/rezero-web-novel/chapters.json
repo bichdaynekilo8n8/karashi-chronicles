@@ -3250,6 +3250,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-03.md",
               "sourcePage": 319
+            },
+            {
+              "id": "arc-05-tap-04",
+              "number": 4,
+              "title": "Dọc đường",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:29:27.296Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-04.md",
+              "sourcePage": 320
             }
           ]
         }
