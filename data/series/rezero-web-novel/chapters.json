@@ -6277,6 +6277,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-08-tap-03.md",
               "sourcePage": 619
+            },
+            {
+              "id": "arc-08-tap-04",
+              "number": 4,
+              "title": "Bản năng chiến binh",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T16:02:21.663Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-04.md",
+              "sourcePage": 620
             }
           ]
         }
