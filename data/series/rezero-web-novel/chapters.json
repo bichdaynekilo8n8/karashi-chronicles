@@ -7685,6 +7685,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-10-tap-01.md",
               "sourcePage": 758
+            },
+            {
+              "id": "arc-10-tap-02",
+              "number": 2,
+              "title": "Bí tích của Giáo hội",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:31:07.766Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-10-tap-02.md",
+              "sourcePage": 759
             }
           ]
         }
