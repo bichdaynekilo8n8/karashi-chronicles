@@ -4159,6 +4159,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-07.md",
               "sourcePage": 409
+            },
+            {
+              "id": "arc-06-tap-08",
+              "number": 8,
+              "title": "Thử thách đầu tiên nơi cồn cát",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T03:35:02.641Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-08.md",
+              "sourcePage": 410
             }
           ]
         }
