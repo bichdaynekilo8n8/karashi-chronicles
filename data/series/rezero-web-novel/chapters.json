@@ -6240,6 +6240,25 @@
               "sourcePage": 615
             }
           ]
+        },
+        {
+          "id": "arc-08",
+          "number": 8,
+          "title": "Vincent Vollachia",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-08-tap-01",
+              "number": 1,
+              "title": "Thay đổi điều kiện chiến thắng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T16:00:22.894Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-01.md",
+              "sourcePage": 617
+            }
+          ]
         }
       ]
     }
