@@ -3300,6 +3300,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-08.md",
               "sourcePage": 324
+            },
+            {
+              "id": "arc-05-tap-09",
+              "number": 9,
+              "title": "Giá trị của Ca Cơ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:31:51.653Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-09.md",
+              "sourcePage": 325
             }
           ]
         }
