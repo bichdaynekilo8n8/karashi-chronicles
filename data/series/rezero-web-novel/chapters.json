@@ -6397,6 +6397,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-08-tap-15.md",
               "sourcePage": 631
+            },
+            {
+              "id": "arc-08-tap-16",
+              "number": 16,
+              "title": "Thảm họa tử thi",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T16:09:53.682Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-16.md",
+              "sourcePage": 632
             }
           ]
         }
