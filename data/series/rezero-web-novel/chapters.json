@@ -7066,6 +7066,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-09-tap-03.md",
               "sourcePage": 697
+            },
+            {
+              "id": "arc-09-tap-04",
+              "number": 4,
+              "title": "Đồ cà tím ngốc nghếch",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:01:00.997Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-04.md",
+              "sourcePage": 698
             }
           ]
         }
