@@ -3440,6 +3440,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-22.md",
               "sourcePage": 338
+            },
+            {
+              "id": "arc-05-tap-23",
+              "number": 23,
+              "title": "Tình thế rối tung",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:59:46.122Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-23.md",
+              "sourcePage": 339
             }
           ]
         }
