@@ -28,6 +28,17 @@
           "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-02.md",
           "sourcePage": 47,
           "sourceUrl": "https://ncode.syosetu.com/n6316bn/47/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-03",
+          "number": 3,
+          "title": "Giới thiệu nhân vật",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-14T20:46:01.263Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-03.md",
+          "sourcePage": 87,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/87/"
         }
       ]
     }
@@ -984,6 +995,233 @@
               "file": "novels/series/tensura-web-novel/main/arc-05-tap-17.md",
               "sourcePage": 84,
               "sourceUrl": "https://ncode.syosetu.com/n6316bn/84/"
+            },
+            {
+              "id": "arc-05-tap-18",
+              "number": 18,
+              "title": "Cái chết bình đẳng",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.262Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-05-tap-18.md",
+              "sourcePage": 85,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/85/"
+            },
+            {
+              "id": "arc-05-tap-19",
+              "number": 19,
+              "title": "Bát Tinh Ma Vương",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.263Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-05-tap-19.md",
+              "sourcePage": 86,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/86/"
+            }
+          ]
+        },
+        {
+          "id": "arc-06",
+          "number": 6,
+          "title": "Thánh và Ma đối đầu",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-06-tap-01",
+              "number": 1,
+              "title": "Sự diệt vong của vương quốc Falmuth",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.263Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-01.md",
+              "sourcePage": 88,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/88/"
+            },
+            {
+              "id": "arc-06-tap-02",
+              "number": 2,
+              "title": "Lời nhắn được gửi tới",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.263Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-02.md",
+              "sourcePage": 89,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/89/"
+            },
+            {
+              "id": "arc-06-tap-03",
+              "number": 3,
+              "title": "Kẻ hành động trong bóng tối",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.263Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-03.md",
+              "sourcePage": 90,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/90/"
+            },
+            {
+              "id": "arc-06-tap-04",
+              "number": 4,
+              "title": "Thánh đô",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.263Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-04.md",
+              "sourcePage": 91,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/91/"
+            },
+            {
+              "id": "arc-06-tap-05",
+              "number": 5,
+              "title": "Hướng tới cuộc gặp lần thứ hai",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.263Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-05.md",
+              "sourcePage": 92,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/92/"
+            },
+            {
+              "id": "arc-06-tap-06",
+              "number": 6,
+              "title": "Kế hoạch đổi khác",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.263Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-06.md",
+              "sourcePage": 93,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/93/"
+            },
+            {
+              "id": "arc-06-tap-07",
+              "number": 7,
+              "title": "Đối đầu Thánh Kỵ Sĩ (Phần 1)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.263Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-07.md",
+              "sourcePage": 94,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/94/"
+            },
+            {
+              "id": "arc-06-tap-08",
+              "number": 8,
+              "title": "Đối đầu Thánh Kỵ Sĩ (Phần 2)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.263Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-08.md",
+              "sourcePage": 95,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/95/"
+            },
+            {
+              "id": "arc-06-tap-09",
+              "number": 9,
+              "title": "Đối đầu Thánh Kỵ Sĩ (Phần 3)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.263Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-09.md",
+              "sourcePage": 96,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/96/"
+            },
+            {
+              "id": "arc-06-tap-10",
+              "number": 10,
+              "title": "Đối đầu Thánh Kỵ Sĩ (Phần 4)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.263Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-10.md",
+              "sourcePage": 97,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/97/"
+            },
+            {
+              "id": "arc-06-tap-11",
+              "number": 11,
+              "title": "Kẻ đứng sau",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.264Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-11.md",
+              "sourcePage": 98,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/98/"
+            },
+            {
+              "id": "arc-06-tap-12",
+              "number": 12,
+              "title": "Thắng lợi hoàn toàn",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.264Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-12.md",
+              "sourcePage": 99,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/99/"
+            },
+            {
+              "id": "arc-06-tap-13",
+              "number": 13,
+              "title": "Một câu nói khơi mào",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.264Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-13.md",
+              "sourcePage": 100,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/100/"
+            },
+            {
+              "id": "arc-06-tap-14",
+              "number": 14,
+              "title": "Bồi thường và quan hệ từ nay về sau",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.264Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-06-tap-14.md",
+              "sourcePage": 101,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/101/"
+            }
+          ]
+        },
+        {
+          "id": "arc-07",
+          "number": 7,
+          "title": "Khai quốc Ma đô",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-07-tap-01",
+              "number": 1,
+              "title": "Thư mời",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.264Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-01.md",
+              "sourcePage": 102,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/102/"
+            },
+            {
+              "id": "arc-07-tap-02",
+              "number": 2,
+              "title": "Chuẩn bị đại hội võ thuật",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.264Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-02.md",
+              "sourcePage": 103,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/103/"
+            },
+            {
+              "id": "arc-07-tap-03",
+              "number": 3,
+              "title": "Mê cung dưới lòng đất",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:46:01.264Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-07-tap-03.md",
+              "sourcePage": 104,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/104/"
             }
           ]
         }
