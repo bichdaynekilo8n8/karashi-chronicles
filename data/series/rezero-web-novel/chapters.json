@@ -4369,6 +4369,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-27.md",
               "sourcePage": 430
+            },
+            {
+              "id": "arc-06-tap-28",
+              "number": 28,
+              "title": "Julius Juukulius",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T04:22:22.036Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-28.md",
+              "sourcePage": 431
             }
           ]
         }
