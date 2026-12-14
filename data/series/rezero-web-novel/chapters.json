@@ -6737,6 +6737,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-08-tap-48.md",
               "sourcePage": 665
+            },
+            {
+              "id": "arc-08-tap-49",
+              "number": 49,
+              "title": "Vua Gai",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T17:07:02.375Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-49.md",
+              "sourcePage": 666
             }
           ]
         }
