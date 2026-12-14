@@ -3213,6 +3213,25 @@
               "sourcePage": 304
             }
           ]
+        },
+        {
+          "id": "arc-05",
+          "number": 5,
+          "title": "Những vì sao ghi dấu lịch sử",
+          "theme": "",
+          "summary": "",
+          "episodes": [
+            {
+              "id": "arc-05-tap-01",
+              "number": 1,
+              "title": "Mọi chuyện luôn bắt đầu từ một vị khách",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:27:54.262Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-01.md",
+              "sourcePage": 317
+            }
+          ]
         }
       ]
     }
