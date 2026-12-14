@@ -7865,6 +7865,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-10-tap-17.md",
               "sourcePage": 776
+            },
+            {
+              "id": "arc-10-tap-18",
+              "number": 18,
+              "title": "Một giấc mơ",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T20:02:32.785Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-10-tap-18.md",
+              "sourcePage": 777
             }
           ]
         }
