@@ -6427,6 +6427,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-08-tap-18.md",
               "sourcePage": 634
+            },
+            {
+              "id": "arc-08-tap-19",
+              "number": 19,
+              "title": "Kế sách của Valga Cromwell",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T16:26:53.570Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-08-tap-19.md",
+              "sourcePage": 635
             }
           ]
         }
