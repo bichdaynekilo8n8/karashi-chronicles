@@ -4209,6 +4209,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-12.md",
               "sourcePage": 414
+            },
+            {
+              "id": "arc-06-tap-13",
+              "number": 13,
+              "title": "Tiếng cười nhạo của cát",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T03:57:03.531Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-13.md",
+              "sourcePage": 415
             }
           ]
         }
