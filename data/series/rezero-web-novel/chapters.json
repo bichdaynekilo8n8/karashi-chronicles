@@ -3340,6 +3340,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-12.md",
               "sourcePage": 328
+            },
+            {
+              "id": "arc-05-tap-13",
+              "number": 13,
+              "title": "Bữa tối êm đềm",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:33:42.251Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-13.md",
+              "sourcePage": 329
             }
           ]
         }
