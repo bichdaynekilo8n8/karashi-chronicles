@@ -4199,6 +4199,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-11.md",
               "sourcePage": 413
+            },
+            {
+              "id": "arc-06-tap-12",
+              "number": 12,
+              "title": "Thử thách đầu tiên nơi tháp canh",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T03:56:34.727Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-12.md",
+              "sourcePage": 414
             }
           ]
         }
