@@ -7056,6 +7056,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-09-tap-02.md",
               "sourcePage": 696
+            },
+            {
+              "id": "arc-09-tap-03",
+              "number": 3,
+              "title": "Mỗi người một cách tưởng nhớ nàng",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:00:26.468Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-03.md",
+              "sourcePage": 697
             }
           ]
         }
