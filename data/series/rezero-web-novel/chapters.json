@@ -3290,6 +3290,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-07.md",
               "sourcePage": 323
+            },
+            {
+              "id": "arc-05-tap-08",
+              "number": 8,
+              "title": "Bạn đồng hành của người say sóng",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T01:31:15.680Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-08.md",
+              "sourcePage": 324
             }
           ]
         }
