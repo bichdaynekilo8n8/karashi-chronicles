@@ -5198,6 +5198,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-07-tap-14.md",
               "sourcePage": 512
+            },
+            {
+              "id": "arc-07-tap-15",
+              "number": 15,
+              "title": "Điều muốn bảo vệ",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T06:25:55.615Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-07-tap-15.md",
+              "sourcePage": 513
             }
           ]
         }
