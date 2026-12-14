@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "examples": [],
+  "extras": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "number": 1,
+      "roman": "I",
+      "title": "Ba truyện ngắn",
+      "summary": "Ba truyện ngắn của Sunsunsun. ARC 02 kể lại từ góc nhìn Alya.",
+      "arcs": [
+        {
+          "id": "arc-01",
+          "number": 1,
+          "title": "Alya bàn bên đôi lúc thủ thỉ bằng tiếng Nga",
+          "theme": "Tình cảm học đường",
+          "summary": "Câu chuyện đầu tiên từ góc nhìn Himuro.",
+          "episodes": [
+            {
+              "id": "arc-01-tap-01",
+              "number": 1,
+              "title": "Alya bàn bên đôi lúc thủ thỉ bằng tiếng Nga",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:06:29.548Z",
+              "status": "published",
+              "file": "novels/series/alya-ban-ben/main/arc-01-tap-01.md",
+              "sourcePage": 1,
+              "sourceUrl": "https://ncode.syosetu.com/n2778gf/"
+            }
+          ]
+        },
+        {
+          "id": "arc-02",
+          "number": 2,
+          "title": "Himuro bàn bên chẳng biết tôi đang thổ lộ bằng tiếng Nga",
+          "theme": "Tình cảm học đường",
+          "summary": "Bản kể đảo góc nhìn từ phía Alya, không phải phần nối tiếp ARC 01.",
+          "episodes": [
+            {
+              "id": "arc-02-tap-01",
+              "number": 1,
+              "title": "Himuro bàn bên chẳng biết tôi đang thổ lộ bằng tiếng Nga",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:06:29.548Z",
+              "status": "published",
+              "file": "novels/series/alya-ban-ben/main/arc-02-tap-01.md",
+              "sourcePage": 2,
+              "sourceUrl": "https://ncode.syosetu.com/n8730gf/"
+            }
+          ]
+        },
+        {
+          "id": "arc-03",
+          "number": 3,
+          "title": "Himuro và Alya chỉ thổ lộ bằng tiếng Nga",
+          "theme": "Tình cảm học đường",
+          "summary": "Hai người gặp lại vào kỳ nghỉ hè.",
+          "episodes": [
+            {
+              "id": "arc-03-tap-01",
+              "number": 1,
+              "title": "Himuro và Alya chỉ thổ lộ bằng tiếng Nga",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:06:29.548Z",
+              "status": "published",
+              "file": "novels/series/alya-ban-ben/main/arc-03-tap-01.md",
+              "sourcePage": 3,
+              "sourceUrl": "https://ncode.syosetu.com/n7911gt/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
