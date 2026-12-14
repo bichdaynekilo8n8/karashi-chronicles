@@ -7695,6 +7695,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-10-tap-02.md",
               "sourcePage": 759
+            },
+            {
+              "id": "arc-10-tap-03",
+              "number": 3,
+              "title": "Tia sáng le lói",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:31:49.350Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-10-tap-03.md",
+              "sourcePage": 760
             }
           ]
         }
