@@ -3460,6 +3460,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-05-tap-24.md",
               "sourcePage": 340
+            },
+            {
+              "id": "arc-05-tap-25",
+              "number": 25,
+              "title": "Nhà hát Sư Tử",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T02:00:48.779Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-05-tap-25.md",
+              "sourcePage": 341
             }
           ]
         }
