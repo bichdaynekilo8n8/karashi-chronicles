@@ -156,6 +156,16 @@
           "status": "published",
           "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-15.md",
           "sourcePage": 306
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-16",
+          "number": 16,
+          "title": "Tái lâm",
+          "updated": "2026-12-14",
+          "publishedAt": "2026-12-14T01:04:50.262Z",
+          "status": "published",
+          "file": "novels/series/rezero-web-novel/extras/ngoai-ngoai-truyen-tap-16.md",
+          "sourcePage": 307
         }
       ]
     }
