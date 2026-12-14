@@ -4229,6 +4229,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-06-tap-14.md",
               "sourcePage": 416
+            },
+            {
+              "id": "arc-06-tap-15",
+              "number": 15,
+              "title": "Tan vào cát",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T03:58:01.644Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-06-tap-15.md",
+              "sourcePage": 417
             }
           ]
         }
