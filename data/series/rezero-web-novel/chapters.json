@@ -5078,6 +5078,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-07-tap-03.md",
               "sourcePage": 500
+            },
+            {
+              "id": "arc-07-tap-04",
+              "number": 4,
+              "title": "Lựa chọn can đảm",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T06:03:14.796Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-07-tap-04.md",
+              "sourcePage": 501
             }
           ]
         }
