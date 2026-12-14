@@ -1,7 +1,26 @@
 {
   "version": 1,
   "examples": [],
-  "extras": [],
+  "extras": [
+    {
+      "id": "ngoai-truyen",
+      "number": 1,
+      "title": "Ngoại truyện và chương xen kẽ",
+      "episodes": [
+        {
+          "id": "ngoai-ngoai-truyen-tap-01",
+          "number": 1,
+          "title": "Gobta trong kén sâu túi",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-14T18:45:42.125Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-01.md",
+          "sourcePage": 20,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/20/"
+        }
+      ]
+    }
+  ],
   "parts": [
     {
       "id": "part-1",
@@ -157,6 +176,127 @@
               "file": "novels/series/tensura-web-novel/main/arc-02-tap-11.md",
               "sourcePage": 12,
               "sourceUrl": "https://ncode.syosetu.com/n6316bn/12/"
+            },
+            {
+              "id": "arc-02-tap-12",
+              "number": 12,
+              "title": "Cải thiện điều kiện sống",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:45:42.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-12.md",
+              "sourcePage": 13,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/13/"
+            },
+            {
+              "id": "arc-02-tap-13",
+              "number": 13,
+              "title": "Đến vương quốc người lùn",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:45:42.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-13.md",
+              "sourcePage": 14,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/14/"
+            },
+            {
+              "id": "arc-02-tap-14",
+              "number": 14,
+              "title": "Rắc rối",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:45:42.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-14.md",
+              "sourcePage": 15,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/15/"
+            },
+            {
+              "id": "arc-02-tap-15",
+              "number": 15,
+              "title": "Giao dịch với đội cảnh vệ",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:45:42.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-15.md",
+              "sourcePage": 16,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/16/"
+            },
+            {
+              "id": "arc-02-tap-16",
+              "number": 16,
+              "title": "Người thợ rèn tộc người lùn",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:45:42.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-16.md",
+              "sourcePage": 17,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/17/"
+            },
+            {
+              "id": "arc-02-tap-17",
+              "number": 17,
+              "title": "Lời hứa được thực hiện ra sao",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:45:42.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-17.md",
+              "sourcePage": 18,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/18/"
+            },
+            {
+              "id": "arc-02-tap-18",
+              "number": 18,
+              "title": "Kết cục của vụ náo loạn",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:45:42.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-18.md",
+              "sourcePage": 19,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/19/"
+            },
+            {
+              "id": "arc-02-tap-19",
+              "number": 19,
+              "title": "Trở về làng",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:45:42.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-19.md",
+              "sourcePage": 21,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/21/"
+            },
+            {
+              "id": "arc-02-tap-20",
+              "number": 20,
+              "title": "Hướng tới việc khôi phục ngôi làng",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:45:42.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-20.md",
+              "sourcePage": 22,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/22/"
+            },
+            {
+              "id": "arc-02-tap-21",
+              "number": 21,
+              "title": "Những động thái mới",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:45:42.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-21.md",
+              "sourcePage": 23,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/23/"
+            },
+            {
+              "id": "arc-02-tap-22",
+              "number": 22,
+              "title": "Những mạo hiểm giả ghé thăm",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:45:42.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-02-tap-22.md",
+              "sourcePage": 24,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/24/"
             }
           ]
         }
