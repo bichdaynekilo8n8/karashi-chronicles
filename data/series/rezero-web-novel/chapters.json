@@ -7795,6 +7795,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-10-tap-11.md",
               "sourcePage": 769
+            },
+            {
+              "id": "arc-10-tap-12",
+              "number": 12,
+              "title": "Tiếng rên",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T19:39:29.313Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-10-tap-12.md",
+              "sourcePage": 770
             }
           ]
         }
