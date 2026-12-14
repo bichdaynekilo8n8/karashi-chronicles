@@ -7346,6 +7346,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-09-tap-29.md",
               "sourcePage": 725
+            },
+            {
+              "id": "arc-09-tap-30",
+              "number": 30,
+              "title": "Phương án B",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-14T18:34:29.494Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-09-tap-30.md",
+              "sourcePage": 726
             }
           ]
         }
