@@ -5138,6 +5138,16 @@
               "status": "published",
               "file": "novels/series/rezero-web-novel/main/arc-07-tap-09.md",
               "sourcePage": 506
+            },
+            {
+              "id": "arc-07-tap-10",
+              "number": 10,
+              "title": "Người Shudrak",
+              "updated": "2026-12-14",
+              "publishedAt": "2026-12-14T06:06:15.681Z",
+              "status": "published",
+              "file": "novels/series/rezero-web-novel/main/arc-07-tap-10.md",
+              "sourcePage": 507
             }
           ]
         }
