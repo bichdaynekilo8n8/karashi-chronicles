@@ -3142,6 +3142,32 @@
       "number": 6,
       "title": "Hậu truyện",
       "episodes": []
+    },
+    {
+      "id": "anbu-shinigami",
+      "number": 7,
+      "title": "ANBU: Shinigami",
+      "summary": "Ngoại truyện hồi tưởng về những năm Karashi phục vụ ANBU trực thuộc Hokage.",
+      "episodes": [
+        {
+          "id": "anbu-arc-001",
+          "number": 1,
+          "title": "Lời mời gia nhập ANBU",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-15T16:25:10.776Z",
+          "status": "published",
+          "file": "novels/series/karashi-anbu-shinigami/main/anbu-arc-001.md"
+        },
+        {
+          "id": "anbu-arc-002",
+          "number": 2,
+          "title": "Giải cứu gia tộc Hyūga",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-15T16:41:18.747Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-002.md"
+        }
+      ]
     }
   ],
   "examples": [
