@@ -3247,6 +3247,15 @@
           "publishedAt": "2026-12-15T21:08:06.676Z",
           "status": "published",
           "file": "novels/extras/anbu-shinigami/anbu-arc-011.md"
+        },
+        {
+          "id": "anbu-arc-012",
+          "number": 12,
+          "title": "Những lá thư xuyên qua bóng tối",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-15T21:36:52.204Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-012.md"
         }
       ]
     }
