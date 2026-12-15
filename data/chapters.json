@@ -3184,6 +3184,15 @@
           "publishedAt": "2026-12-15T17:38:21.665Z",
           "status": "published",
           "file": "novels/extras/anbu-shinigami/anbu-arc-004.md"
+        },
+        {
+          "id": "anbu-arc-005",
+          "number": 5,
+          "title": "Tình báo tuyệt mật của Hokage",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-15T18:08:55.157Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-005.md"
         }
       ]
     }
