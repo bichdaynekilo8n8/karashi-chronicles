@@ -3166,6 +3166,15 @@
           "publishedAt": "2026-12-15T16:41:18.747Z",
           "status": "published",
           "file": "novels/extras/anbu-shinigami/anbu-arc-002.md"
+        },
+        {
+          "id": "anbu-arc-003",
+          "number": 3,
+          "title": "Cuộc chạm trán Thất Kiếm Làng Sương Mù",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-15T17:09:30.341Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-003.md"
         }
       ]
     }
