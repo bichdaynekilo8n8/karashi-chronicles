@@ -3229,6 +3229,15 @@
           "publishedAt": "2026-12-15T20:06:48.284Z",
           "status": "published",
           "file": "novels/extras/anbu-shinigami/anbu-arc-009.md"
+        },
+        {
+          "id": "anbu-arc-010",
+          "number": 10,
+          "title": "Cái bóng của tổ chức Root",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-15T20:36:54.754Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-010.md"
         }
       ]
     }
