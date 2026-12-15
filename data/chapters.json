@@ -3256,6 +3256,15 @@
           "publishedAt": "2026-12-15T21:36:52.204Z",
           "status": "published",
           "file": "novels/extras/anbu-shinigami/anbu-arc-012.md"
+        },
+        {
+          "id": "anbu-arc-013",
+          "number": 13,
+          "title": "Khi Tử Thần tháo mặt nạ",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-15T22:08:48.175Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-013.md"
         }
       ]
     }
