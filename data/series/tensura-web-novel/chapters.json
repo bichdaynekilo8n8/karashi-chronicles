@@ -72,6 +72,94 @@
           "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-06.md",
           "sourcePage": 192,
           "sourceUrl": "https://ncode.syosetu.com/n6316bn/192/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-07",
+          "number": 7,
+          "title": "Cuộc đào tẩu tao nhã của Rimuru (Phần 01)",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-15T00:59:41.125Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-07.md",
+          "sourcePage": 257,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/257/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-08",
+          "number": 8,
+          "title": "Cuộc đào tẩu tao nhã của Rimuru (Phần 02)",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-15T00:59:41.125Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-08.md",
+          "sourcePage": 258,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/258/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-09",
+          "number": 9,
+          "title": "Cuộc đào tẩu tao nhã của Rimuru (Phần 03)",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-15T00:59:41.125Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-09.md",
+          "sourcePage": 259,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/259/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-10",
+          "number": 10,
+          "title": "Cuộc đào tẩu tao nhã của Rimuru (Phần 04)",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-15T00:59:41.125Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-10.md",
+          "sourcePage": 260,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/260/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-11",
+          "number": 11,
+          "title": "Cuộc đào tẩu tao nhã của Rimuru (Phần 05)",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-15T00:59:41.125Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-11.md",
+          "sourcePage": 261,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/261/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-12",
+          "number": 12,
+          "title": "Cuộc đào tẩu tao nhã của Rimuru (Phần 06)",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-15T00:59:41.126Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-12.md",
+          "sourcePage": 262,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/262/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-13",
+          "number": 13,
+          "title": "Cuộc đào tẩu tao nhã của Rimuru (Phần 07)",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-15T00:59:41.126Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-13.md",
+          "sourcePage": 263,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/263/"
+        },
+        {
+          "id": "ngoai-ngoai-truyen-tap-14",
+          "number": 14,
+          "title": "Cuộc đào tẩu tao nhã của Rimuru (Phần 08)",
+          "updated": "2026-12-15",
+          "publishedAt": "2026-12-15T00:59:41.126Z",
+          "status": "published",
+          "file": "novels/series/tensura-web-novel/extras/ngoai-ngoai-truyen-tap-14.md",
+          "sourcePage": 264,
+          "sourceUrl": "https://ncode.syosetu.com/n6316bn/264/"
         }
       ]
     }
@@ -2798,6 +2886,138 @@
               "file": "novels/series/tensura-web-novel/main/arc-11-tap-52.md",
               "sourcePage": 244,
               "sourceUrl": "https://ncode.syosetu.com/n6316bn/244/"
+            },
+            {
+              "id": "arc-11-tap-53",
+              "number": 53,
+              "title": "Chính nghĩa và mâu thuẫn",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.123Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-53.md",
+              "sourcePage": 245,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/245/"
+            },
+            {
+              "id": "arc-11-tap-54",
+              "number": 54,
+              "title": "Bức tường sừng sững",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.124Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-54.md",
+              "sourcePage": 246,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/246/"
+            },
+            {
+              "id": "arc-11-tap-55",
+              "number": 55,
+              "title": "Quyết chiến đỉnh cao (Phần 1)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.124Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-55.md",
+              "sourcePage": 247,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/247/"
+            },
+            {
+              "id": "arc-11-tap-56",
+              "number": 56,
+              "title": "Quyết chiến đỉnh cao (Phần 2)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.124Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-56.md",
+              "sourcePage": 248,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/248/"
+            },
+            {
+              "id": "arc-11-tap-57",
+              "number": 57,
+              "title": "Quyết chiến đỉnh cao (Phần 3)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.124Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-57.md",
+              "sourcePage": 249,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/249/"
+            },
+            {
+              "id": "arc-11-tap-58",
+              "number": 58,
+              "title": "Quyết chiến đỉnh cao (Phần 4)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-58.md",
+              "sourcePage": 250,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/250/"
+            },
+            {
+              "id": "arc-11-tap-59",
+              "number": 59,
+              "title": "Quyết chiến đỉnh cao (Phần 5)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-59.md",
+              "sourcePage": 251,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/251/"
+            },
+            {
+              "id": "arc-11-tap-60",
+              "number": 60,
+              "title": "Quyết chiến đỉnh cao (Phần 6)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-60.md",
+              "sourcePage": 252,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/252/"
+            },
+            {
+              "id": "arc-11-tap-61",
+              "number": 61,
+              "title": "Rimuru đấu với Yuuki (Phần đầu)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-61.md",
+              "sourcePage": 253,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/253/"
+            },
+            {
+              "id": "arc-11-tap-62",
+              "number": 62,
+              "title": "Rimuru đấu với Yuuki (Phần giữa)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-62.md",
+              "sourcePage": 254,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/254/"
+            },
+            {
+              "id": "arc-11-tap-63",
+              "number": 63,
+              "title": "Rimuru đấu với Yuuki (Phần cuối)",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-63.md",
+              "sourcePage": 255,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/255/"
+            },
+            {
+              "id": "arc-11-tap-64",
+              "number": 64,
+              "title": "Nếu chuyển sinh thì…",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T00:59:41.125Z",
+              "status": "published",
+              "file": "novels/series/tensura-web-novel/main/arc-11-tap-64.md",
+              "sourcePage": 256,
+              "sourceUrl": "https://ncode.syosetu.com/n6316bn/256/"
             }
           ]
         }
