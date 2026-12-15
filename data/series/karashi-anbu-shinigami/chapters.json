@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "examples": [],
+  "extras": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "number": 1,
+      "roman": "I",
+      "title": "Sự ra đời của Tử Thần",
+      "summary": "Karashi gia nhập ANBU dưới quyền Hokage.",
+      "arcs": [
+        {
+          "id": "arc-001",
+          "number": 1,
+          "title": "Lời mời gia nhập ANBU",
+          "theme": "Hồi tưởng ANBU",
+          "summary": "Hiruzen trực tiếp mời Karashi gia nhập ANBU.",
+          "episodes": [
+            {
+              "id": "anbu-arc-001",
+              "number": 1,
+              "title": "Lời mời gia nhập ANBU",
+              "updated": "2026-12-15",
+              "publishedAt": "2026-12-15T16:25:10.776Z",
+              "status": "published",
+              "file": "novels/series/karashi-anbu-shinigami/main/anbu-arc-001.md"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
