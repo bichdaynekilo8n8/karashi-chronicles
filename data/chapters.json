@@ -3175,6 +3175,15 @@
           "publishedAt": "2026-12-15T17:09:30.341Z",
           "status": "published",
           "file": "novels/extras/anbu-shinigami/anbu-arc-003.md"
+        },
+        {
+          "id": "anbu-arc-004",
+          "number": 4,
+          "title": "Cái bóng của Hokage",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-15T17:38:21.665Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-004.md"
         }
       ]
     }
