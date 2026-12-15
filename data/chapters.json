@@ -3265,6 +3265,15 @@
           "publishedAt": "2026-12-15T22:08:48.175Z",
           "status": "published",
           "file": "novels/extras/anbu-shinigami/anbu-arc-013.md"
+        },
+        {
+          "id": "anbu-arc-014",
+          "number": 14,
+          "title": "Mệnh lệnh cuối cùng của Hokage Đệ Tam",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-15T22:37:38.316Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-014.md"
         }
       ]
     }
