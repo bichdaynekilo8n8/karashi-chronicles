@@ -3211,6 +3211,15 @@
           "publishedAt": "2026-12-15T19:07:52.876Z",
           "status": "published",
           "file": "novels/extras/anbu-shinigami/anbu-arc-007.md"
+        },
+        {
+          "id": "anbu-arc-008",
+          "number": 8,
+          "title": "Kẻ săn đuổi trở thành con mồi",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-15T19:36:43.957Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-008.md"
         }
       ]
     }
