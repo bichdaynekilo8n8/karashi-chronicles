@@ -3220,6 +3220,15 @@
           "publishedAt": "2026-12-15T19:36:43.957Z",
           "status": "published",
           "file": "novels/extras/anbu-shinigami/anbu-arc-008.md"
+        },
+        {
+          "id": "anbu-arc-009",
+          "number": 9,
+          "title": "Chiếc mặt nạ không cảm xúc",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-15T20:06:48.284Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-009.md"
         }
       ]
     }
