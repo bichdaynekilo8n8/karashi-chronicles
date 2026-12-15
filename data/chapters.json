@@ -3202,6 +3202,15 @@
           "publishedAt": "2026-12-15T18:36:41.914Z",
           "status": "published",
           "file": "novels/extras/anbu-shinigami/anbu-arc-006.md"
+        },
+        {
+          "id": "anbu-arc-007",
+          "number": 7,
+          "title": "Nhà tù của những huyết kế giới hạn",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-15T19:07:52.876Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-007.md"
         }
       ]
     }
