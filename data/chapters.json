@@ -3238,6 +3238,15 @@
           "publishedAt": "2026-12-15T20:36:54.754Z",
           "status": "published",
           "file": "novels/extras/anbu-shinigami/anbu-arc-010.md"
+        },
+        {
+          "id": "anbu-arc-011",
+          "number": 11,
+          "title": "Cô gái trong mê cung",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-15T21:08:06.676Z",
+          "status": "published",
+          "file": "novels/extras/anbu-shinigami/anbu-arc-011.md"
         }
       ]
     }
