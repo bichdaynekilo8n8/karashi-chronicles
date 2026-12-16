@@ -3285,6 +3285,23 @@
           "file": "novels/extras/anbu-shinigami/anbu-arc-015.md"
         }
       ]
+    },
+    {
+      "id": "roxy-gaiden",
+      "number": 8,
+      "title": "Roxy Gaiden: Lá thư không được gửi",
+      "summary": "Những năm Roxy làm cố vấn Mizukage và bí mật của các lá thư gửi về Làng Lá.",
+      "episodes": [
+        {
+          "id": "roxy-gaiden-arc-001",
+          "number": 1,
+          "title": "Dấu niêm phong",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-16T16:28:07.331Z",
+          "status": "published",
+          "file": "novels/extras/roxy-gaiden/roxy-gaiden-arc-001.md"
+        }
+      ]
     }
   ],
   "examples": [
