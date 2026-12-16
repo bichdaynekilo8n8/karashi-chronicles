@@ -3346,6 +3346,23 @@
           "file": "novels/extras/himawari-hai-cuon-so/himawari-arc-002.md"
         }
       ]
+    },
+    {
+      "id": "karashi-ngay-nghi",
+      "number": 10,
+      "title": "Một ngày Karashi không được dùng nhẫn thuật",
+      "summary": "Hiroshi và Himawari bắt cha giữ lời hứa nghỉ một ngày, không dùng nhẫn thuật để làm việc nhà.",
+      "episodes": [
+        {
+          "id": "karashi-ngay-nghi-arc-001",
+          "number": 1,
+          "title": "Một ngày Karashi không được dùng nhẫn thuật",
+          "updated": "2026-12-17",
+          "publishedAt": "2026-12-16T18:13:55.995Z",
+          "status": "published",
+          "file": "novels/extras/karashi-ngay-nghi/karashi-ngay-nghi-arc-001.md"
+        }
+      ]
     }
   ],
   "examples": [
