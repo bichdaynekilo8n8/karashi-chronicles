@@ -3335,6 +3335,15 @@
           "publishedAt": "2026-12-16T17:12:37.220Z",
           "status": "published",
           "file": "novels/extras/himawari-hai-cuon-so/himawari-arc-001.md"
+        },
+        {
+          "id": "himawari-arc-002",
+          "number": 2,
+          "title": "Chỗ trống trong biên bản",
+          "updated": "2026-12-17",
+          "publishedAt": "2026-12-16T17:43:58.803Z",
+          "status": "published",
+          "file": "novels/extras/himawari-hai-cuon-so/himawari-arc-002.md"
         }
       ]
     }
