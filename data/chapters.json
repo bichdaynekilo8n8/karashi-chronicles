@@ -3300,6 +3300,15 @@
           "publishedAt": "2026-12-16T16:28:07.331Z",
           "status": "published",
           "file": "novels/extras/roxy-gaiden/roxy-gaiden-arc-001.md"
+        },
+        {
+          "id": "roxy-gaiden-arc-002",
+          "number": 2,
+          "title": "Bản sao lưu hành",
+          "updated": "2026-12-16",
+          "publishedAt": "2026-12-16T16:43:37.890Z",
+          "status": "published",
+          "file": "novels/extras/roxy-gaiden/roxy-gaiden-arc-002.md"
         }
       ]
     }
