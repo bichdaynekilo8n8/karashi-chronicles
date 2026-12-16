@@ -3320,6 +3320,23 @@
           "file": "novels/extras/roxy-gaiden/roxy-gaiden-arc-003.md"
         }
       ]
+    },
+    {
+      "id": "himawari-hai-cuon-so",
+      "number": 9,
+      "title": "Himawari: Người cha trong hai cuốn sổ",
+      "summary": "Himawari lần theo hai lời kể về ông nội Koutarou.",
+      "episodes": [
+        {
+          "id": "himawari-arc-001",
+          "number": 1,
+          "title": "Hai cuốn sổ",
+          "updated": "2026-12-17",
+          "publishedAt": "2026-12-16T17:12:37.220Z",
+          "status": "published",
+          "file": "novels/extras/himawari-hai-cuon-so/himawari-arc-001.md"
+        }
+      ]
     }
   ],
   "examples": [
